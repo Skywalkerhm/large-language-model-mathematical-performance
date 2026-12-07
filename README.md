@@ -2,7 +2,7 @@
 
 **Min Huang, Mingyan Liu**
 
-Data, original model outputs and analysis code supporting the [preprint](https://arxiv.org/abs/2611.11102) and the [current journal-submission manuscript](paper/Manuscript_PLOS_ONE_v28.md). This release reanalyses existing calls; it adds no model experiments.
+Data, original model outputs and analysis code supporting the [preprint](https://arxiv.org/abs/2611.11102) and the [current journal-submission manuscript](paper/Manuscript_PLOS_ONE_v29.md). This release reanalyses existing calls; it adds no model experiments.
 
 ## Reproduce the paper offline
 
