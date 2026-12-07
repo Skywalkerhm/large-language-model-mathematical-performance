@@ -1,0 +1,68 @@
+{
+  "study_recovery_core_v2/development/completion_runs.jsonl": {
+    "records": 650,
+    "correct": 210,
+    "parseable": 649,
+    "format_valid": 650
+  },
+  "study_recovery_confirm_v1/development/primary_runs.jsonl": {
+    "records": 792,
+    "correct": 295,
+    "parseable": 789,
+    "format_valid": 792
+  },
+  "study_recovery_confirm_v1/development/sensitivity_runs.jsonl": {
+    "records": 12,
+    "correct": 6,
+    "parseable": 10,
+    "format_valid": 12
+  },
+  "study_retention_full_v1/raw/completion_runs.jsonl": {
+    "records": 792,
+    "correct": 422,
+    "parseable": 792,
+    "format_valid": 792
+  },
+  "study_supplementary/e1/raw/e1_runs.jsonl": {
+    "records": 792,
+    "correct": 443,
+    "parseable": 787,
+    "format_valid": 792
+  },
+  "study_supplementary/e12/raw/e12_runs.jsonl": {
+    "records": 388,
+    "correct": 149,
+    "parseable": 387,
+    "format_valid": 386
+  },
+  "study_supplementary/e2/raw/e2_runs.jsonl": {
+    "records": 800,
+    "correct": 560,
+    "parseable": 798,
+    "format_valid": 800
+  },
+  "study_supplementary/e4/raw/e4_runs.jsonl": {
+    "records": 792,
+    "correct": 295,
+    "parseable": 791,
+    "format_valid": 792
+  },
+  "study_supplementary/e5/raw/e5_runs.jsonl": {
+    "records": 194,
+    "correct": 101,
+    "parseable": 194,
+    "format_valid": 194
+  },
+  "study_supplementary/e6/raw/e6_runs.jsonl": {
+    "records": 180,
+    "correct": 108,
+    "parseable": 180,
+    "format_valid": 180
+  },
+  "study_supplementary/e7/raw/e7_runs.jsonl": {
+    "records": 396,
+    "correct": 85,
+    "parseable": 395,
+    "format_valid": 396
+  }
+}

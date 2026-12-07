@@ -1,0 +1,26 @@
+[
+  {
+    "source": "study_recovery_core_v2/development/completion_runs.jsonl",
+    "raw_output": "Final answer: 8 kPa",
+    "question_id": "paired_math_v2/algebra/23.json",
+    "condition": "DRAFT_NOOPT_512",
+    "scorer_version": "recovery_v2_restored_20261207",
+    "correct": true,
+    "parseable": true,
+    "submission_valid": true,
+    "archived_correct": false,
+    "archived_parseable": false
+  },
+  {
+    "source": "study_recovery_core_v2/development/completion_runs.jsonl",
+    "raw_output": "Final answer: 8 kPa",
+    "question_id": "paired_math_v2/algebra/23.json",
+    "condition": "DRAFT_NOOPT_32",
+    "scorer_version": "recovery_v2_restored_20261207",
+    "correct": true,
+    "parseable": true,
+    "submission_valid": true,
+    "archived_correct": false,
+    "archived_parseable": false
+  }
+]

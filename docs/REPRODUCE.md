@@ -1,64 +1,25 @@
-# Reproduction Guide
+# Reproduce recorded results
 
-## Hardware and software
+## Supported offline entry point
 
-- NVIDIA GPU with at least 16 GB VRAM (the 4B backbone is loaded in bf16).
-- Python 3.11+; CUDA 12.x; PyTorch 2.7+.
-- Windows was used for the reported runs; Linux should work with the same commands.
+Install `requirements-analysis.txt` in a clean virtual environment, then run `python code/reproduce.py --output reproduced` from the repository root. Output directories must be new. No API calls, downloads of model weights, training or model inference occur.
 
-## 1. Get the base model
+The entry point creates a separate workspace, copies archived data/results and code, restores the original relative layout, and rewrites only the copied Windows-specific ROOT constants. It does not modify source data, recorded responses or their original scoring flags. Historical scripts should be used through this entry point, not run directly against the reorganized repository layout.
 
-```bash
-huggingface-cli download Qwen/Qwen3.5-4B --revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a --local-dir models/4b
-```
+The scorer's historical mathematical parser and native runtime dependencies were recovered from the authors' earlier research archive. `RESTORED_DEPENDENCIES.json` identifies the archive, source members and checksums. Lazy package imports permit CPU-only scoring without importing torch or loading a model. The scoring algorithm and statistical tests have not been redesigned.
 
-The scripts expect the model at `multi_question_decision_v1_20261014/runtime/models/4b` in the original workspace. Either recreate that path or set `SEMSTATE_MATH_MODEL_DIR` / edit the `MODEL` constant in the scripts to point at your download.
+## Outputs and acceptance
 
-## 2. Main recovery experiment (198 problems)
+- `rescored/`: each recorded response's final score, parseability, format validity and original flags.
+- `scoring_differences.json`: two known development-stage changes for `8 kPa`, at 32 and 512 tokens. No primary or supplementary scoring changes are expected.
+- `scoring_summary.json`: per-file counts.
+- `workspace/readerplus/`: regenerated original tables.
+- `verification.json`: comparisons of regenerated JSON tables to archived tables, plus source-data checksum preservation. Integers/strings must match exactly; floating values allow relative tolerance 1e-12 and absolute tolerance 1e-15 for platform arithmetic. This is not a tolerance on effect size or scoring.
 
-```bash
-cd code/readerplus
-python scripts/run_recovery_confirmation.py --mode smoke
-python scripts/run_recovery_confirmation.py --mode primary
-python scripts/run_recovery_confirmation.py --mode sensitivity
-python scripts/analyze_recovery_confirmation.py
-```
+Bootstrap uses the archived Python random algorithm, seed 2026103104 and 10,000 paired resamples. Primary comparisons use Holm across two tests; retention reporting uses Holm across six. Supplementary archived JSON may contain raw p-values: manuscript-adjusted values are documented in the table map. Interaction uses paired per-question differences and a one-sample t test, as in the manuscript.
 
-Outputs: `results/readerplus/study_recovery_confirm_v1/development/primary_runs.jsonl` (792 records) and `tables/results.json`.
+## Optional historical inference code
 
-## 3. Retention experiment (198 problems, four policies)
+Original `run_*.py` scripts are preserved for methodological inspection. They require a CUDA environment, original data layout and model weights; DeepSeek E1 additionally needs an independently supplied credential. They are not part of the offline reproduction command. The restored `demo/native_qwen.py` and `demo/model_profile.py` support `SEMSTATE_MATH_MODEL_DIR` for a local checkpoint. Historical key-file references are not credentials and should be replaced locally if a researcher elects to run new calls. No inference rerun was performed or claimed for this release.
 
-```bash
-cd code/readerplus
-python scripts/run_retention_full_198.py
-python scripts/analyze_retention_full_198.py
-```
-
-Outputs: `results/readerplus/study_retention_full_v1/raw/completion_runs.jsonl` (792 records) and `tables/retention_198_results.json`.
-
-## 4. Supplementary experiments E1–E12
-
-See `results/readerplus/study_supplementary/CONCLUSIONS.md` for the exact commands and findings. The main entry points:
-
-```bash
-cd code/readerplus
-python scripts/run_suppl_e1_deepseek_2x2.py        # DeepSeek 2x2 (requires DEEPSEEK key)
-python scripts/run_suppl_e2_nontrigger_2x2.py      # non-trigger cohort
-python scripts/run_suppl_e4_budget.py --budgets 256
-python scripts/run_suppl_e5_position.py
-python scripts/run_suppl_e6_mechanism.py
-python scripts/run_suppl_e7_openended.py
-python scripts/run_suppl_e12_language.py
-python scripts/analyze_suppl_e3_localize.py
-python scripts/analyze_suppl_e8_noninferior.py
-python scripts/analyze_suppl_e10_overlap.py
-python scripts/analyze_suppl_e11_scoring.py
-```
-
-DeepSeek is only used for E1. The key is read from `key.rtf` in the original workspace; substitute your own key file or environment variable.
-
-## 5. Notes
-
-- All model runs are greedy (`do_sample=False`) with thinking disabled.
-- The scoring function is `code/readerplus/scripts/recovery_v2_scoring.py::score_final_answer`.
-- The statistical protocol is exact McNemar + paired percentile bootstrap (seed 2026103104, 10,000 resamples) + Holm correction.
+The base model is Qwen3.5-4B; the previously documented download revision is `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a`. Recorded runs also contain local model/tokenizer hashes. A repository revision and local artifact hashes describe different objects; no equality between them is implied. See the paper for greedy decoding, thinking disabled and output allowances. Analysis dependency pins describe the validated reanalysis environment, not a retroactive claim about the original inference environment.

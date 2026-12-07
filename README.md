@@ -1,99 +1,44 @@
-# Task presentation and execution paths shape LLM mathematical performance
+# Task presentation and execution paths shape large language model mathematical performance
 
-Reproducibility package for the paper **"Task presentation and execution paths shape LLM mathematical performance"** (Mingyan Liu, Min Huang).
+**Min Huang, Mingyan Liu**
 
-## What this repository contains
+Data, original model outputs and analysis code supporting the [preprint](https://arxiv.org/abs/2611.11102) and the [current journal-submission manuscript](paper/Manuscript_PLOS_ONE_v28.md). This release reanalyses existing calls; it adds no model experiments.
 
-This release covers three lines of work that share one frozen Qwen3.5-4B backbone:
+## Reproduce the paper offline
 
-1. **Recovery experiments** — how submission instructions, drafts, and candidate answers shape mathematical accuracy.
-2. **Retention experiments** — which part of a draft (leading vs trailing excerpt) preserves the benefit.
-3. **Supplementary robustness experiments** — multi-model replication (DeepSeek), non-trigger cohort, budget, language, candidate order, and scoring audit.
-
-```
-paper/     manuscript (DOCX + PDF)
-code/      readerplus experiments
-data/      processed question sets (JSONL; no private data)
-results/   aggregate tables and per-question outputs
-docs/      reproduction guide, data notes, license notes
-```
-
-## Key results
-
-**Main 2×2 (198 problems, frozen Qwen3.5-4B, 32-token brief submission)**
-
-| Condition | Accuracy |
-|---|---:|
-| Question only | 9.09% |
-| Question + draft | 33.84% |
-| Question + candidates | 46.46% |
-| Question + draft + candidates | 59.60% |
-
-Draft gain with candidates fixed **+13.13 pp** (p = 0.00041); candidate gain with draft fixed **+25.76 pp** (p ≈ 1.1e-11); interaction **−11.62 pp** (p = 0.003).
-
-**Retention (same 198 problems)**
-
-| Material | Accuracy |
-|---|---:|
-| Full draft | 59.60% |
-| Trailing excerpt (~582 tokens) | 58.59% |
-| Leading excerpt (~584 tokens) | 48.48% |
-| No draft | 46.46% |
-
-Trailing − leading **+10.10 pp** (Holm-adjusted p = 0.027 across six comparisons).
-
-**Supplementary replication (DeepSeek, 198 problems)**
-
-Draft **+9.60 pp**, candidates **+30.30 pp**, interaction **−11.62 pp** — the factorial structure replicates on a second, stronger model.
-
-## Reproduction
-
-### 1. Environment
+Python 3.11–3.14 is recommended. No GPU, model weights or API key is needed to re-score the recorded answers and recompute the tables.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+# Activate .venv using your platform's activation command.
+python -m pip install -r requirements-analysis.txt
+python code/reproduce.py --output reproduced
 ```
 
-The experiments use a frozen **Qwen/Qwen3.5-4B** checkpoint (Apache-2.0). Model weights are not included; download the pinned revision from Hugging Face (see `docs/REPRODUCE.md`).
+Use a new output directory for each run. The command preserves `data/` and `results/`, reconstructs the original folder layout in a disposable copy, re-scores 5,788 recorded outputs and reruns the archived statistical analyses. Outputs include `verification.json`, `scoring_summary.json`, `scoring_differences.json`, per-record final scores under `rescored/`, and reconstructed tables under `workspace/readerplus/`. See [reproduction guide](docs/REPRODUCE.md), [table map](docs/PAPER_TABLE_MAP.md) and [validation report](docs/VALIDATION_20261207.md).
 
-### 2. Main recovery and retention experiments
+## What the records support
 
-```bash
-cd code/readerplus
-python scripts/run_recovery_confirmation.py --mode smoke
-python scripts/run_recovery_confirmation.py --mode primary
-python scripts/run_retention_full_198.py
-python scripts/analyze_recovery_confirmation.py
-```
+On the same 198 failed-initial-submission problems, correct counts are 18 with the question alone, 67 with its draft, 92 with candidate answers, and 118 with both. With candidates fixed, drafts add 13.13 percentage points; with drafts fixed, candidates add 25.76 points. The corresponding Holm-adjusted exact McNemar p-values are 0.00040954 and 1.1291e-11. The accuracy-scale interaction is −11.62 points.
 
-### 3. Supplementary experiments E1–E12
+Retaining a trailing excerpt yields 116 correct answers, compared with 96 for a leading excerpt; the paired difference is 10.10 points (six-comparison Holm p=0.02722). Full drafts yield 118 and no draft 92. These are conditional recovery results, not estimates of general mathematical accuracy or proof of a unique internal reasoning mechanism.
 
-```bash
-cd code/readerplus
-python scripts/run_suppl_e1_deepseek_2x2.py
-python scripts/run_suppl_e2_nontrigger_2x2.py
-python scripts/run_suppl_e4_budget.py --budgets 256
-python scripts/run_suppl_e5_position.py
-python scripts/run_suppl_e6_mechanism.py
-python scripts/run_suppl_e7_openended.py
-python scripts/run_suppl_e12_language.py
-python scripts/analyze_suppl_e3_localize.py
-python scripts/analyze_suppl_e8_noninferior.py
-python scripts/analyze_suppl_e10_overlap.py
-python scripts/analyze_suppl_e11_scoring.py
-```
+The second completion model uses the same fixed original drafts. Non-triggering-cohort, budget, candidate-order and instruction-language checks are provided in the supplementary materials.
 
-See `results/readerplus/study_supplementary/CONCLUSIONS.md` for the consolidated findings.
+## Scoring versions
 
-## Data and licensing
+Raw development records retain the original parser flags. Final scoring accepts `Final answer: 8 kPa` under the documented numeric unit-suffix rule. This produces 389/390 parseable short-output calls, while all 390 are format-valid. The reproduction command exports both original and final fields and reports the two affected development records (one each at 32 and 512 tokens); raw outputs are never rewritten.
 
-- Code: **Apache-2.0** (`LICENSE`).
-- Processed data and results: **CC-BY-4.0** (`DATA_LICENSE.md`).
-- Question sources: Hendrycks MATH (MIT), GLUE RTE (CC-BY-4.0). See `THIRD_PARTY_NOTICES.md`.
-- No private consumer-complaint (CFPB) text, API keys, or raw model weights are included.
+## Repository scope
 
-## Citation
+- `paper/`: current manuscript and supplementary appendix; old v19 in `paper/archive/`.
+- `data/readerplus/` and `results/readerplus/`: archived questions, materials, calls and analyses.
+- `code/readerplus/`: original experiment and analysis scripts.
+- `code/semstate_math_lab/`: recovered source dependencies, with [archive provenance](docs/RESTORED_DEPENDENCIES.json).
+- `code/reproduce.py`: supported portable offline entry point.
 
-See `CITATION.cff`.
+Only the recovery, retention and supplementary analyses used by this paper belong to this release. Earlier unrelated studies have been removed from the current tree and remain in Git history.
+
+## Licensing and citation
+
+Code is Apache-2.0. Author-produced processed data/results are offered under CC-BY-4.0, subject to underlying third-party rights; see [data license](DATA_LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Citation metadata is in [CITATION.cff](CITATION.cff). The preprint is [arXiv:2611.11102](https://arxiv.org/abs/2611.11102).

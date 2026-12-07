@@ -1,0 +1,18 @@
+{
+  "study_recovery_core_v2/development/tables/results.json": true,
+  "study_recovery_confirm_v1/development/tables/results.json": true,
+  "study_retention_full_v1/tables/retention_198_results.json": true,
+  "study_supplementary/e1/e1_results.json": true,
+  "study_supplementary/e2/e2_results.json": true,
+  "study_supplementary/e3/e3_localization.json": true,
+  "study_supplementary/e4/e4_256_results.json": true,
+  "study_supplementary/e5/e5_results.json": true,
+  "study_supplementary/e6/e6_orig_vs_para.json": true,
+  "study_supplementary/e6/e6_orig_vs_mut.json": true,
+  "study_supplementary/e7/e7_results.json": true,
+  "study_supplementary/e8/e8_noninferior.json": true,
+  "study_supplementary/e10/e10_overlap.json": true,
+  "study_supplementary/e11/e11_scoring.json": true,
+  "study_supplementary/e12/e12_results.json": true,
+  "archived_sources_unchanged": true
+}

@@ -9,8 +9,7 @@ This repository builds on the following third-party assets and data. Their licen
 
 ## Datasets
 
-- **Hendrycks MATH** (EleutherAI `hendrycks_math` mirror), **MIT License**. The processed question set in `data/readerplus/paired_math_v2` is a derivative of this dataset.
-- **GLUE RTE**, **CC-BY-4.0**. The 277 RTE dev questions were used for the judgment-base comparison.
+- **Hendrycks MATH** (EleutherAI `hendrycks_math` mirror), **MIT License**. The processed question sets in `data/readerplus/paired_math_*` are derivatives of this dataset.
 
 ## Libraries
 
@@ -18,5 +17,4 @@ PyTorch, Hugging Face Transformers, safetensors, NumPy, SciPy, and related packa
 
 ## Excluded assets
 
-- The CFPB complaint dataset is not redistributed; only aggregate and paired results are included.
 - No API keys, credentials, or private user data are included.

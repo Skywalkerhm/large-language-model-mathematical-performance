@@ -1,22 +1,25 @@
 cff-version: 1.2.0
-title: "Task presentation and execution paths shape LLM mathematical performance"
-message: "If you use this code or data, please cite the paper and this repository."
+message: "Please cite the paper and the version of this reproducibility package used."
 type: software
+title: "Task presentation and execution paths shape large language model mathematical performance: reproducibility package"
 authors:
-  - family-names: Liu
-    given-names: Mingyan
-    email: msfocus@gmail.com
   - family-names: Huang
     given-names: Min
-    email: minhuang1@link.cuhk.edu.cn
-version: "1.0.0"
+  - family-names: Liu
+    given-names: Mingyan
+version: "1.1.0"
 date-released: "2026-12-07"
 license: Apache-2.0
 repository-code: "https://github.com/Skywalkerhm/large-language-model-mathematical-performance"
-abstract: "Reproducibility package for the paper on task presentation, execution paths, and draft retention."
-keywords:
-  - large language models
-  - mathematical reasoning
-  - task presentation
-  - execution paths
-  - intermediate text
+preferred-citation:
+  type: article
+  title: "Task presentation and execution paths shape LLM mathematical performance"
+  authors:
+    - family-names: Huang
+      given-names: Min
+    - family-names: Liu
+      given-names: Mingyan
+  year: 2026
+  journal: "arXiv"
+  url: "https://arxiv.org/abs/2611.11102"
+  doi: "10.48550/arXiv.2611.11102"

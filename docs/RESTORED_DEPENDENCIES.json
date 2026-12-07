@@ -1,0 +1,36 @@
+{
+  "source_archive": "readerplus_nrn_independent_1024_20261021_light.zip",
+  "archive_sha256": "888786ae5a1fb6190dadfa8b07064dadd6ccc6dd1496e4e45290b977a951aa28",
+  "files": [
+    {
+      "path": "code/semstate_math_lab/src/expression.py",
+      "sha256": "832dfa20342fc0e7a4cb00358877047d66ea81b048f89f173eebcb84b88cf4e5",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/src/expression.py"
+    },
+    {
+      "path": "code/semstate_math_lab/src/math_objects.py",
+      "sha256": "dec5dde25ada379e02b9001b9b3fbc020ee5f3bec2b75b8cfbc53f54fb2a5916",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/src/math_objects.py"
+    },
+    {
+      "path": "code/semstate_math_lab/src/operator_catalog.py",
+      "sha256": "56cf511151b630b7e126e15e664997717cabcf070a44a3cbdefcfb563e8628b4",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/src/operator_catalog.py"
+    },
+    {
+      "path": "code/semstate_math_lab/demo/native_qwen.py",
+      "sha256": "d4f580b86619120d21143eec7ee3a1358aac1605d18a068e24491f15831e75da",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/demo/native_qwen.py"
+    },
+    {
+      "path": "code/semstate_math_lab/demo/model_profile.py",
+      "sha256": "d49f8b414dc10993ae0f375ec9db5a403069bdfe886b0893bbbfd2fdd4435b0e",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/demo/model_profile.py"
+    },
+    {
+      "path": "code/semstate_math_lab/demo/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_member": "readerplus_nrn_independent_1024_20261021_light/math/semstate_math_lab/demo/__init__.py"
+    }
+  ]
+}

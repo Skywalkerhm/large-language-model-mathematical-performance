@@ -31,3 +31,5 @@ Question sets built from Hendrycks MATH test problems with four numeric candidat
 - `correct`: boolean correctness against the reference answer.
 - `condition`: one of `DRAFT_OPT_32`, `DRAFT_NOOPT_32`, `EMPTY_OPT_32`, `EMPTY_NOOPT_32` (2×2) or `OFULL_OPT_32`, `O600_OPT_32`, `OTAIL_OPT_32`, `EMPTY_OPT_32` (retention).
 - `stop_reason`: `eos` or `length`.
+
+Final-scoring version changes are documented in REPRODUCE.md; preserve original per-call flags when reading historical data.

@@ -9,6 +9,7 @@ import sympy as sp
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT.parent / "semstate_math_lab"))
 
 from readerplus.open_math import (  # noqa: E402
     ParsedMathAnswer,
