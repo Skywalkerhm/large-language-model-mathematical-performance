@@ -8,12 +8,12 @@ This release covers three lines of work that share one frozen Qwen3.5-4B backbon
 
 1. **Recovery experiments** — how submission instructions, drafts, and candidate answers shape mathematical accuracy.
 2. **Retention experiments** — which part of a draft (leading vs trailing excerpt) preserves the benefit.
-3. **Supplementary robustness experiments** — multi-model replication (DeepSeek), non-trigger cohort, budget, language, candidate order, scoring audit, and a latent-reasoning judgment base.
+3. **Supplementary robustness experiments** — multi-model replication (DeepSeek), non-trigger cohort, budget, language, candidate order, and scoring audit.
 
 ```
 paper/     manuscript (DOCX + PDF)
-code/      readerplus experiments, latent-reasoning judgment base
-data/      processed question sets and hidden states (JSONL; no private data)
+code/      readerplus experiments
+data/      processed question sets (JSONL; no private data)
 results/   aggregate tables and per-question outputs
 docs/      reproduction guide, data notes, license notes
 ```
@@ -45,10 +45,6 @@ Trailing − leading **+10.10 pp** (Holm-adjusted p = 0.027 across six compariso
 **Supplementary replication (DeepSeek, 198 problems)**
 
 Draft **+9.60 pp**, candidates **+30.30 pp**, interaction **−11.62 pp** — the factorial structure replicates on a second, stronger model.
-
-**Latent-reasoning judgment base (MATH 4-way, 402 held-out samples)**
-
-Direct readout 48.01%; 4 latent reasoning rounds 49.00% (Δ +1.00 pp, 95% CI [−2.74, 4.73]). On GLUE RTE dev 277 the same base reaches 92.42%.
 
 ## Reproduction
 
@@ -90,17 +86,6 @@ python scripts/analyze_suppl_e11_scoring.py
 ```
 
 See `results/readerplus/study_supplementary/CONCLUSIONS.md` for the consolidated findings.
-
-### 4. Latent-reasoning judgment base
-
-```bash
-cd code/latent_judgment
-python scripts/extract_hidden.py --shuffles 2
-python scripts/train.py
-python scripts/evaluate.py
-```
-
-The selected checkpoint (`k=4`) is in `results/latent_judgment/model/latent_k4.pt`. See `code/latent_judgment/README.md`.
 
 ## Data and licensing
 

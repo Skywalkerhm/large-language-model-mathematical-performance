@@ -1,7 +1,0 @@
-{
-  "confidence_threshold": 0.60,
-  "margin_threshold": 0.10,
-  "alpha": 0.90,
-  "samples_per_order": 1,
-  "note": "ReaderPlus v0 smoke-test defaults. Tune thresholds on MATH-train validation only."
-}

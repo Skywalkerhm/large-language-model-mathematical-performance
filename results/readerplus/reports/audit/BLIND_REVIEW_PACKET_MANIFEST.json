@@ -1,9 +1,0 @@
-{
-  "seed": "20261030-blind-review",
-  "total": 218,
-  "by_class": {
-    "native_correct_reader_wrong": 120,
-    "reader_correct_native_wrong": 98
-  },
-  "note": "System names hidden per record via seeded flip; _hidden_mapping is for later unblinding only."
-}

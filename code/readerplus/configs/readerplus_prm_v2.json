@@ -1,8 +1,0 @@
-{
-  "samples": 4,
-  "alpha": 0.90,
-  "confidence_threshold": 0.50,
-  "margin_threshold": 0.10,
-  "prm_checkpoint": "checkpoints/rationale_prm_v2_generated_4b.pt",
-  "note": "v1.1 pilot settings. PRM v2 AUC 0.764; slow path still hurt. Next: candidate-conditioned verification."
-}

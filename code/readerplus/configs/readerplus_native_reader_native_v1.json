@@ -1,7 +1,0 @@
-{
-  "mode": "native_reader_native",
-  "analysis_max_tokens": 96,
-  "solution_max_tokens": 768,
-  "conflict_confidence_threshold": 0.55,
-  "note": "v3 N-R-N pilot. Analysis can hurt Reader; Native final answer is often correct when parsed. Threshold 0.55 is a hypothesis from a 16-question pilot, not validated."
-}

@@ -13,11 +13,10 @@ version: "1.0.0"
 date-released: "2026-12-07"
 license: Apache-2.0
 repository-code: "https://github.com/Skywalkerhm/large-language-model-mathematical-performance"
-abstract: "Reproducibility package for the paper on task presentation, execution paths, draft retention, and a latent-reasoning judgment base."
+abstract: "Reproducibility package for the paper on task presentation, execution paths, and draft retention."
 keywords:
   - large language models
   - mathematical reasoning
   - task presentation
   - execution paths
   - intermediate text
-  - judgment base

@@ -1,7 +1,0 @@
-{
-  "samples": 4,
-  "alpha": 0.70,
-  "confidence_threshold": 0.60,
-  "margin_threshold": 0.10,
-  "note": "ReaderPlus v1 PRM pilot settings. The pilot showed distribution mismatch; v1.1 should train PRM on generated rationales and use alpha 0.9-0.95."
-}

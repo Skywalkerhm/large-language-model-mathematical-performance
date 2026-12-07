@@ -57,25 +57,7 @@ python scripts/analyze_suppl_e11_scoring.py
 
 DeepSeek is only used for E1. The key is read from `key.rtf` in the original workspace; substitute your own key file or environment variable.
 
-## 5. Latent-reasoning judgment base
-
-```bash
-cd code/latent_judgment
-python scripts/extract_hidden.py --shuffles 2
-python scripts/train.py
-python scripts/evaluate.py
-```
-
-Expected: 1,600 examples (800 questions × 2 shuffles), 599 train / 201 validation questions. Results are written to `results/latent_judgment/reports/`.
-
-The selected checkpoint is `results/latent_judgment/model/latent_k4.pt`. To serve it:
-
-```bash
-python scripts/serve.py --port 8793
-curl -X POST http://127.0.0.1:8793/evaluate -H "Content-Type: application/json" -d '{"context":"What is 2+2?","questions":[{"id":"q1","question":"Which option gives the correct final answer?","options":["3","4","5","6"]}]}'
-```
-
-## 6. Notes
+## 5. Notes
 
 - All model runs are greedy (`do_sample=False`) with thinking disabled.
 - The scoring function is `code/readerplus/scripts/recovery_v2_scoring.py::score_final_answer`.
