@@ -1,0 +1,22 @@
+study_version: "study_recovery_confirm_v1"
+status: "built_not_run"
+purpose: "fresh-trigger confirmation of draft and option effects"
+development_reference: "study_recovery_core_v2"
+model_path_or_id: "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b"
+model_revision_hash: "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d"
+tokenizer_revision_hash: "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+chat_template_hash: "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+backend_and_version: "transformers/torch, torch=2.7.0+cu128"
+reasoning_mode: "enable_thinking=false"
+prompt_version: "v2-terse-final-answer"
+conditions: ["DRAFT_OPT_32", "DRAFT_NOOPT_32", "EMPTY_OPT_32", "EMPTY_NOOPT_32"]
+strict_trigger_count: 201
+primary_count: 198
+sensitivity_count: 3
+class_counts: {"explicit_conclusion_unparsed": 3, "intermediate_only_truncated": 198}
+development_overlap: 0
+seeds: {"run_order": 2026110301, "smoke": 2026110302, "bootstrap": 2026103104}
+primary_hypotheses: ["A-C draft effect", "A-B option effect"]
+alpha: 0.05
+correction: "Holm over 2 primary tests"
+prompt_sha256: {"system": "c0fb4ddec76fafc9b156e43f8a4647a65b3caa0f9011f343d33459e7bc666146", "initial": "d04af7feacb1f42307d8d16a3a3aeedb763accbd533cb107ac3bc013c107687e", "completion": "fbdfcda01a8bb57865b9f790c79fe1ca1a1dbabc636f549d0adae1fc64174271"}

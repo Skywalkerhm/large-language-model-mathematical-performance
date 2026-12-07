@@ -1,0 +1,6 @@
+question_id,subject,original_correct,paraphrase_correct,mutated_correct,original_prediction,paraphrase_prediction,mutated_prediction,mutation_before,mutation_after
+paired_math_v2/counting_and_probability/184.json,counting_and_probability,False,True,False,\frac{11}{60},\frac{37}{819},\frac{11}{60},"The condition ""at least two"" means the group can contain exactly 2 top students or exactly 3 top students.","The condition ""at least three"" means the group can contain exactly 3 top students."
+paired_math_v2/geometry/201.json,geometry,True,False,True,300,525,300,"So $C = (5, h)$.","So $C = (h, 5)$."
+paired_math_v2/intermediate_algebra/407.json,intermediate_algebra,False,True,False,12,8,12,\frac{8a}{3b} + \frac{8b}{3c} + \frac{8c}{3a} = \frac{8}{3} \left( \frac{a}{b} + \frac{b}{c} + \frac{c}{a} \right),\frac{8a}{3b} + \frac{8b}{3c} + \frac{8c}{3a} = \frac{8}{3} \left( \frac{a}{b} + \frac{b}{c} + \frac{c}{b} \right)
+paired_math_v2/intermediate_algebra/458.json,intermediate_algebra,True,True,False,336,336,214,14 p(8) = 0 \implies p(8) = 0,14 p(8) = 14 \implies p(8) = 1
+paired_math_v2/intermediate_algebra/836.json,intermediate_algebra,False,True,False,53,49,53,$$k \le \frac{2002}{n} < k+1$$,$$k < \frac{2002}{n} \le k+1$$

@@ -1,0 +1,23 @@
+{
+  "status": "automated_pass_human_review_pending",
+  "checks": {
+    "cohort_201": true,
+    "cohort_classes_198_3": true,
+    "cohort_id_overlap_zero": true,
+    "cohort_hash_overlap_zero": true,
+    "scorer_rescored_804": true,
+    "p2_runs_180": true,
+    "p2_pairs_60": true,
+    "p2_format_180": true,
+    "p2_parse_180": true,
+    "p2_no_retry": true,
+    "p1_transitions_180": true,
+    "human_dual_review_pending": true
+  },
+  "human_review_complete": false,
+  "human_review_pending": {
+    "cohort_dual_review": 201,
+    "material_semantic_review": 60,
+    "error_target_disagreements": 14
+  }
+}

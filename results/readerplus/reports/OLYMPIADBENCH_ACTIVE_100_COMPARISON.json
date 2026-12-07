@@ -1,0 +1,689 @@
+{
+  "title": "OlympiadBench 100 open-answer active-solve comparison",
+  "date": "2026-10-24",
+  "task": "Open-answer active solve on 100 frozen strict-clean single-answer Numerical OlympiadBench questions",
+  "protocol": {
+    "questions": 100,
+    "subject_counts": {
+      "algebra": 36,
+      "combinatorics": 22,
+      "geometry": 23,
+      "number_theory": 19
+    },
+    "drafts_per_question": 4,
+    "reasoning_token_cap": 512,
+    "finalization_token_cap": 32,
+    "native_and_readerplus_share_drafts": true,
+    "operator_selection_blind_to_gold": true,
+    "no_options_provided": true,
+    "grading": "Symbolic final-answer equivalence after parsing the last boxed answer; missing or unparsed final answers count as incorrect.",
+    "data_sha256": "bba4dfa3615e771345fefc4a5402e29da4f9b1aef9ec388ae50377b0994dbb09",
+    "native_prediction_sha256": "67997be4e0e25ba2d1a30231d8713934407c5f60f748630f45c692cb0beb3077",
+    "deepseek_prediction_sha256": "61cec2b2574b0b73330aa3fdd72edbb6d0ff9c325746bbf9dc5686fddc6e2836"
+  },
+  "reasoning_output": {
+    "native_drafts_with_direct_final": 53,
+    "native_drafts_total": 400,
+    "native_direct_final_rate": 0.1325,
+    "native_truncated_drafts": 347,
+    "native_truncation_rate": 0.8675,
+    "native_finalization_calls": 400,
+    "deepseek_drafts_with_direct_final": 109,
+    "deepseek_drafts_total": 400,
+    "deepseek_direct_final_rate": 0.2725,
+    "deepseek_truncated_drafts": 296,
+    "deepseek_truncation_rate": 0.74,
+    "deepseek_finalization_calls": 291
+  },
+  "arms": {
+    "native": {
+      "correct": 28,
+      "accuracy": 0.28,
+      "wilson_95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "answered": 80,
+      "answered_rate": 0.8,
+      "conditional_accuracy": 0.35,
+      "abstained": 20,
+      "input_tokens": 327046,
+      "generated_tokens": 206091,
+      "total_tokens": 533137,
+      "seconds": 2516.644
+    },
+    "readerplus": {
+      "correct": 28,
+      "accuracy": 0.28,
+      "wilson_95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "answered": 100,
+      "answered_rate": 1.0,
+      "conditional_accuracy": 0.28,
+      "abstained": 0,
+      "input_tokens": 412246,
+      "generated_tokens": 206091,
+      "total_tokens": 618337,
+      "seconds": 2610.996
+    },
+    "readerplus_operator": {
+      "correct": 28,
+      "accuracy": 0.28,
+      "wilson_95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "answered": 100,
+      "answered_rate": 1.0,
+      "conditional_accuracy": 0.28,
+      "abstained": 0,
+      "input_tokens": 412246,
+      "generated_tokens": 206091,
+      "total_tokens": 618337,
+      "seconds": 2610.996
+    },
+    "deepseek": {
+      "correct": 55,
+      "accuracy": 0.55,
+      "wilson_95": [
+        0.45244602997442135,
+        0.6438546202048803
+      ],
+      "answered": 83,
+      "answered_rate": 0.83,
+      "conditional_accuracy": 0.6626506024096386,
+      "abstained": 17,
+      "input_tokens": 274238,
+      "generated_tokens": 187743,
+      "total_tokens": 461981,
+      "seconds": 1321.337
+    }
+  },
+  "labels": {
+    "native": "4B Native",
+    "readerplus": "ReaderPlus Independent-1024 Active",
+    "readerplus_operator": "ReaderPlus Independent-1024 Active + Operator",
+    "deepseek": "DeepSeek-Flash 4.1"
+  },
+  "pairwise": {
+    "readerplus_vs_native": {
+      "only_left": 9,
+      "only_right": 9,
+      "both": 19,
+      "neither": 63,
+      "mcnemar_exact_p": 1.0
+    },
+    "deepseek_vs_native": {
+      "only_left": 27,
+      "only_right": 0,
+      "both": 28,
+      "neither": 45,
+      "mcnemar_exact_p": 1.4901161193847656e-08
+    },
+    "readerplus_vs_deepseek": {
+      "only_left": 6,
+      "only_right": 33,
+      "both": 22,
+      "neither": 39,
+      "mcnemar_exact_p": 1.429926123819314e-05
+    },
+    "operator_vs_readerplus": {
+      "only_left": 0,
+      "only_right": 0,
+      "both": 28,
+      "neither": 72,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "subjects": {
+    "algebra": {
+      "count": 36,
+      "native": 11,
+      "readerplus": 12,
+      "readerplus_operator": 12,
+      "deepseek": 19
+    },
+    "combinatorics": {
+      "count": 22,
+      "native": 6,
+      "readerplus": 7,
+      "readerplus_operator": 7,
+      "deepseek": 12
+    },
+    "geometry": {
+      "count": 23,
+      "native": 5,
+      "readerplus": 3,
+      "readerplus_operator": 3,
+      "deepseek": 11
+    },
+    "number_theory": {
+      "count": 19,
+      "native": 6,
+      "readerplus": 6,
+      "readerplus_operator": 6,
+      "deepseek": 13
+    }
+  },
+  "operator": {
+    "applied": 0,
+    "proposed_questions": 0,
+    "accepted_targets": 0
+  },
+  "failure_analysis": {
+    "oracle_at_four_questions": 42,
+    "oracle_at_four_accuracy": 0.42,
+    "no_correct_draft_questions": 58,
+    "deepseek_oracle_at_four_questions": 64,
+    "deepseek_oracle_at_four_accuracy": 0.64,
+    "oracle_overlap": {
+      "both": 38,
+      "native_only": 4,
+      "deepseek_only": 26,
+      "neither": 32
+    },
+    "correct_overlap": {
+      "both": 22,
+      "readerplus_only": 6,
+      "deepseek_only": 33,
+      "neither": 39
+    },
+    "reader_correct_over_oracle": 0.6666666666666666,
+    "unique_native_answer_distribution": {
+      "1": 32,
+      "2": 36,
+      "3": 24,
+      "4": 8
+    },
+    "native_resolved_questions": 80,
+    "native_unresolved_questions": 20,
+    "reader_on_native_resolved": {
+      "correct": 26,
+      "wrong": 54
+    },
+    "reader_on_native_unresolved": {
+      "correct": 2,
+      "wrong": 18
+    },
+    "first_draft_tiebreak_correct": 31,
+    "reader_consensus_subset": {
+      "questions": 32,
+      "correct": 16,
+      "accuracy": 0.5
+    },
+    "reader_disagreement_subset": {
+      "questions": 68,
+      "correct": 12,
+      "accuracy": 0.17647058823529413
+    },
+    "diagnosis": [
+      "The candidate generator is the main ceiling: only 42/100 questions have any correct draft.",
+      "Reader fixes 9 questions and breaks 9 questions relative to strict Native plurality.",
+      "On the 20 Native unresolved/tied questions, Reader gets only 2 correct, so forcing an answer hurts precision.",
+      "A naive first-draft tie break gets 33/100, above Reader's 28/100.",
+      "Reader performs better on unanimous drafts than on disagreement; it has little reliable verification signal for mixed candidates.",
+      "Reader was trained on four distinct multiple-choice options, but receives duplicate answers, missing answers, and correlated drafts here.",
+      "Operator has zero eligible targets on this 100-question open-answer sample."
+    ]
+  },
+  "timing": {
+    "deepseek_initial_wall_seconds": 142.949,
+    "deepseek_finalization_wall_seconds": 17.469,
+    "deepseek_total_wall_seconds": 160.418,
+    "deepseek_cumulative_api_latency_seconds": 1321.337,
+    "note": "The DeepSeek table value is cumulative per-call latency. Actual wall time with 8/16 workers is reported separately."
+  },
+  "examples": [
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1613",
+      "subject": "algebra",
+      "question": "Determine all positive integers $n$ satisfying the following condition: for every monic polynomial $P$ of degree at most $n$ with integer coefficients, there exists a positive integer $k \\leq n$, and $k+1$ distinct integers $x_{1}, x_{2}, \\ldots, x_{k+1}$ such that\n\n\n\n$$\n\nP\\left(x_{1}\\right)+P\\left(x_{2}\\right)+\\cdots+P\\left(x_{k}\\right)=P\\left(x_{k+1}\\right) .\n\n$$\n\n\nNote. A polynomial is monic if the coefficient of the highest power is one.",
+      "gold": [
+        "2"
+      ],
+      "native": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "1",
+        "latex": "1",
+        "canonical": "Integer(1)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "1",
+        "latex": "1",
+        "canonical": "Integer(1)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": true,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1694",
+      "subject": "combinatorics",
+      "question": "Determine the greatest positive integer $k$ that satisfies the following property: The set of positive integers can be partitioned into $k$ subsets $A_{1}, A_{2}, \\ldots, A_{k}$ such that for all integers $n \\geq 15$ and all $i \\in\\{1,2, \\ldots, k\\}$ there exist two distinct elements of $A_{i}$ whose sum is $n$.",
+      "gold": [
+        "3"
+      ],
+      "native": {
+        "raw": "7",
+        "latex": "7",
+        "canonical": "Integer(7)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "7",
+        "latex": "7",
+        "canonical": "Integer(7)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "7",
+        "latex": "7",
+        "canonical": "Integer(7)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "3",
+        "latex": "3",
+        "canonical": "Integer(3)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1873",
+      "subject": "algebra",
+      "question": "Let $\\mathcal{A}$ denote the set of all polynomials in three variables $x, y, z$ with integer coefficients. Let $\\mathcal{B}$ denote the subset of $\\mathcal{A}$ formed by all polynomials which can be expressed as\n\n$$\n(x+y+z) P(x, y, z)+(x y+y z+z x) Q(x, y, z)+x y z R(x, y, z)\n$$\n\nwith $P, Q, R \\in \\mathcal{A}$. Find the smallest non-negative integer $n$ such that $x^{i} y^{j} z^{k} \\in \\mathcal{B}$ for all nonnegative integers $i, j, k$ satisfying $i+j+k \\geqslant n$.",
+      "gold": [
+        "4"
+      ],
+      "native": {
+        "raw": "3",
+        "latex": "3",
+        "canonical": "Integer(3)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "4",
+        "latex": "4",
+        "canonical": "Integer(4)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "4",
+        "latex": "4",
+        "canonical": "Integer(4)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "6",
+        "latex": "6",
+        "canonical": "Integer(6)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": true,
+        "readerplus_operator": true,
+        "deepseek": false
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2177",
+      "subject": "combinatorics",
+      "question": "Find the smallest positive integer $k$ for which there exist a colouring of the positive integers $\\mathbb{Z}_{>0}$ with $k$ colours and a function $f: \\mathbb{Z}_{>0} \\rightarrow \\mathbb{Z}_{>0}$ with the following two properties:\n\n(i) For all positive integers $m, n$ of the same colour, $f(m+n)=f(m)+f(n)$.\n\n(ii) There are positive integers $m, n$ such that $f(m+n) \\neq f(m)+f(n)$.\n\nIn a colouring of $\\mathbb{Z}_{>0}$ with $k$ colours, every integer is coloured in exactly one of the $k$ colours. In both (i) and (ii) the positive integers $m, n$ are not necessarily different.",
+      "gold": [
+        "3"
+      ],
+      "native": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "3",
+        "latex": "3",
+        "canonical": "Integer(3)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "3",
+        "latex": "3",
+        "canonical": "Integer(3)",
+        "parse_method": "plain"
+      },
+      "deepseek": null,
+      "correct": {
+        "native": false,
+        "readerplus": true,
+        "readerplus_operator": true,
+        "deepseek": false
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2236",
+      "subject": "algebra",
+      "question": "If $f(t)=\\sin \\left(\\pi t-\\frac{\\pi}{2}\\right)$, what is the smallest positive value of $t$ at which $f(t)$ attains its minimum value?",
+      "gold": [
+        "2"
+      ],
+      "native": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "1",
+        "latex": "1",
+        "canonical": "Integer(1)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "1",
+        "latex": "1",
+        "canonical": "Integer(1)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": true,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2239",
+      "subject": "algebra",
+      "question": "At present, the sum of the ages of a husband and wife, $P$, is six times the sum of the ages of their children, $C$. Two years ago, the sum of the ages of the husband and wife was ten times the sum of the ages of the same children. Six years from now, it will be three times the sum of the ages of the same children. Determine the number of children.",
+      "gold": [
+        "3"
+      ],
+      "native": {
+        "raw": "4",
+        "latex": "4",
+        "canonical": "Integer(4)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "2",
+        "latex": "2",
+        "canonical": "Integer(2)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "3",
+        "latex": "3",
+        "canonical": "Integer(3)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2260",
+      "subject": "number_theory",
+      "question": "Let $\\lfloor x\\rfloor$ denote the greatest integer less than or equal to $x$. For example, $\\lfloor 3.1\\rfloor=3$ and $\\lfloor-1.4\\rfloor=-2$.\n\nSuppose that $f(n)=2 n-\\left\\lfloor\\frac{1+\\sqrt{8 n-7}}{2}\\right\\rfloor$ and $g(n)=2 n+\\left\\lfloor\\frac{1+\\sqrt{8 n-7}}{2}\\right\\rfloor$ for each positive integer $n$.\nDetermine the value of $g(2011)$.",
+      "gold": [
+        "4085"
+      ],
+      "native": {
+        "raw": "4023",
+        "latex": "4023",
+        "canonical": "Integer(4023)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "4023",
+        "latex": "4023",
+        "canonical": "Integer(4023)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "4023",
+        "latex": "4023",
+        "canonical": "Integer(4023)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "4085",
+        "latex": "4085",
+        "canonical": "Integer(4085)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2286",
+      "subject": "algebra",
+      "question": "Suppose that $n>5$ and that the numbers $t_{1}, t_{2}, t_{3}, \\ldots, t_{n-2}, t_{n-1}, t_{n}$ form an arithmetic sequence with $n$ terms. If $t_{3}=5, t_{n-2}=95$, and the sum of all $n$ terms is 1000 , what is the value of $n$ ?\n\n(An arithmetic sequence is a sequence in which each term after the first is obtained from the previous term by adding a constant, called the common difference. For example, $3,5,7,9$ are the first four terms of an arithmetic sequence.)",
+      "gold": [
+        "20"
+      ],
+      "native": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "20",
+        "latex": "20",
+        "canonical": "Integer(20)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2329",
+      "subject": "algebra",
+      "question": "For each positive real number $x$, define $f(x)$ to be the number of prime numbers $p$ that satisfy $x \\leq p \\leq x+10$. What is the value of $f(f(20))$ ?",
+      "gold": [
+        "5"
+      ],
+      "native": null,
+      "readerplus": {
+        "raw": "5",
+        "latex": "5",
+        "canonical": "Integer(5)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "5",
+        "latex": "5",
+        "canonical": "Integer(5)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "5",
+        "latex": "5",
+        "canonical": "Integer(5)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": true,
+        "readerplus_operator": true,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2342",
+      "subject": "algebra",
+      "question": "Suppose that $x$ and $y$ are real numbers with $3 x+4 y=10$. Determine the minimum possible value of $x^{2}+16 y^{2}$.",
+      "gold": [
+        "10"
+      ],
+      "native": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "4",
+        "latex": "4",
+        "canonical": "Integer(4)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "4",
+        "latex": "4",
+        "canonical": "Integer(4)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": true,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2344",
+      "subject": "algebra",
+      "question": "The geometric sequence with $n$ terms $t_{1}, t_{2}, \\ldots, t_{n-1}, t_{n}$ has $t_{1} t_{n}=3$. Also, the product of all $n$ terms equals 59049 (that is, $t_{1} t_{2} \\cdots t_{n-1} t_{n}=59049$ ). Determine the value of $n$.\n\n(A geometric sequence is a sequence in which each term after the first is obtained from the previous term by multiplying it by a constant. For example, $3,6,12$ is a geometric sequence with three terms.)",
+      "gold": [
+        "20"
+      ],
+      "native": null,
+      "readerplus": {
+        "raw": "18",
+        "latex": "18",
+        "canonical": "Integer(18)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "18",
+        "latex": "18",
+        "canonical": "Integer(18)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "20",
+        "latex": "20",
+        "canonical": "Integer(20)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2372",
+      "subject": "number_theory",
+      "question": "A geometric sequence has 20 terms.\n\nThe sum of its first two terms is 40 .\n\nThe sum of its first three terms is 76 .\n\nThe sum of its first four terms is 130 .\n\nDetermine how many of the terms in the sequence are integers.\n\n(A geometric sequence is a sequence in which each term after the first is obtained from the previous term by multiplying it by a constant. For example, $3,6,12$ is a geometric sequence with three terms.)",
+      "gold": [
+        "5"
+      ],
+      "native": {
+        "raw": "1",
+        "latex": "1",
+        "canonical": "Integer(1)",
+        "parse_method": "plain"
+      },
+      "readerplus": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "readerplus_operator": {
+        "raw": "10",
+        "latex": "10",
+        "canonical": "Integer(10)",
+        "parse_method": "plain"
+      },
+      "deepseek": {
+        "raw": "5",
+        "latex": "5",
+        "canonical": "Integer(5)",
+        "parse_method": "plain"
+      },
+      "correct": {
+        "native": false,
+        "readerplus": false,
+        "readerplus_operator": false,
+        "deepseek": true
+      }
+    }
+  ],
+  "caveats": [
+    "This is a different task from the earlier four-choice MATH benchmark; accuracy numbers are not directly comparable.",
+    "The 100-question sample is limited to single-answer Numerical OlympiadBench items.",
+    "Automatic symbolic grading can miss equivalent forms that the parser does not recognize; all misses should be manually spot-checked.",
+    "Native and ReaderPlus share the same four Native drafts. DeepSeek uses four independent API samples.",
+    "Time and token totals mix local GPU generation with remote API latency and are descriptive, not a hardware-neutral cost benchmark.",
+    "Public OlympiadBench contamination in foundation-model pretraining cannot be ruled out."
+  ]
+}

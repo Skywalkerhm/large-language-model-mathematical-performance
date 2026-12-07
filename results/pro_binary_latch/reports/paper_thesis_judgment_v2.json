@@ -1,0 +1,273 @@
+{
+  "study": "paper_thesis_v2",
+  "judge": {
+    "url": "https://121.41.214.107:8890/v1/systemone",
+    "model": "Fold-X Flash-1.3"
+  },
+  "context": "Thesis (defensive wording removed): an LLM's measured mathematical accuracy is a function of the\nanswering process - what is presented, what text is generated and retained, and what output is\nrequired at submission - not a fixed property of the model alone. A failed first submission can\nstill leave reusable information, and its value depends on what else is supplied and which part\nis retained.\n\nThe decomposition under review has 24 binary nodes:\nC1_INSTRUCTION [submission]: output instruction changes whether a valid final answer is delivered. Evidence: 0/390 valid under 'continue derivation'; 390/390 under 'single-line'.\nC1a_ALLOWANCE [submission]: at 32 tokens continued derivation exhausts the allowance before submission. Evidence: 390/390 continued-derivation calls produced no valid final answer.\nC1b_PARSEABLE [submission]: single-line outputs are mathematically parseable. Evidence: 389 of 390 single-line outputs parseable.\nC2_DRAFT_WITH_CAND [information]: the draft raises accuracy with candidates fixed. Evidence: +13.13 points, McNemar p=0.00041.\nC2a_DRAFT_NO_CAND [information]: the draft raises accuracy with no candidates. Evidence: +24.75 points (33.84% vs 9.09%).\nC3_CAND_WITH_DRAFT [information]: candidates raise accuracy with the draft fixed. Evidence: +25.76 points, p=1.1e-11.\nC3a_CAND_NO_DRAFT [information]: candidates raise accuracy with no draft. Evidence: +37.37 points (46.46% vs 9.09%).\nC4_SUBADD [information]: the draft x candidate interaction is negative on the accuracy scale. Evidence: -11.62 points, 95% CI [-19.19,-4.04], secondary p=0.00301.\nC4a_OVERLAP [information]: the two inputs help an overlapping set of problems. Evidence: subadditivity is consistent with overlap but does not identify shared computations.\nC5_HARM [information]: retaining the draft can also harm individual answers. Evidence: 13 correct-to-incorrect reversals.\nC6_FULL_GT_LEAD [retention]: the full draft beats the leading excerpt. Evidence: +11.11 points (118 vs 96 of 198).\nC7_TAIL_GT_LEAD [retention]: the trailing excerpt beats the leading excerpt at similar average length. Evidence: +10.10 points, Holm-adjusted p=0.027 across six comparisons.\nC7a_LENGTH_MATCH [retention]: the two excerpts are approximately length-matched. Evidence: 583.8 vs 581.7 tokens on average.\nC8_TAIL_NONINFERIOR [retention]: the trailing excerpt is statistically non-inferior to the full draft. Evidence: full - trailing = +1.01 points, not significant; paper explicitly disclaims equivalence.\nC9_MECHANISM [retention]: the mechanism (content vs position vs length) is isolated. Evidence: trailing and leading differ in content as well as position; no content-independent mechanism.\nG1_MULTI_MODEL [scope]: the effects hold across more than one model checkpoint. Evidence: one model checkpoint (Qwen3.5-4B).\nG2_GENERAL_COHORT [scope]: the effects hold beyond the initially-unsuccessful-submission cohort. Evidence: cohort is limited to failed initial submissions.\nG3_OPEN_ENDED [scope]: the effects hold for open-ended solving without candidate answers. Evidence: the tested protocol always requires a brief final value and offers candidates.\nG4_BUDGET [scope]: the effects hold beyond a 32-token brief protocol. Evidence: main comparisons use a 32-token recovery limit.\nG5_HUMAN [scope]: the automated draft classification has been independently human-reviewed. Evidence: classification is automated only.\nG6_POSITION [scope]: robustness to candidate answer order is established. Evidence: only a descriptive first-position effect; no order-robustness experiment.\nG7_SCORING [scope]: the mathematical-equivalence scoring rule is robust to notation variants. Evidence: parser extended for ratio and grouped integers; no systematic equivalence audit.\nG8_LANGUAGE [scope]: the effects hold outside the Chinese prompt. Evidence: the recovery prompt was executed in Chinese.\nG9_INITIAL_CAP [scope]: the effects hold under a different initial-draft cap. Evidence: initial drafts use a 1,024-token cap.\n\nCoverage check: the nodes are grouped into submission (C1-C1b), information (C2-C5),\nretention (C6-C9) and scope (G1-G9). Each node is atomic: it tests one property and is\nanswered independently. The tree includes explicit mechanism (C9_MECHANISM) and scope\n(G1-G9) questions rather than only the five core claims.",
+  "sufficiency": [
+    {
+      "id": "S1_SUBMISSION",
+      "choice": "yes",
+      "p_yes": 0.9717,
+      "margin": 0.9433,
+      "state": "accept"
+    },
+    {
+      "id": "S2_INFORMATION",
+      "choice": "yes",
+      "p_yes": 0.9721,
+      "margin": 0.9442,
+      "state": "accept"
+    },
+    {
+      "id": "S3_RETENTION",
+      "choice": "yes",
+      "p_yes": 0.9785,
+      "margin": 0.9569,
+      "state": "accept"
+    },
+    {
+      "id": "S4_MECHANISM",
+      "choice": "yes",
+      "p_yes": 0.9787,
+      "margin": 0.9573,
+      "state": "accept"
+    },
+    {
+      "id": "S5_SCOPE_MODEL",
+      "choice": "yes",
+      "p_yes": 0.9576,
+      "margin": 0.9152,
+      "state": "accept"
+    },
+    {
+      "id": "S6_SCOPE_COHORT",
+      "choice": "yes",
+      "p_yes": 0.9476,
+      "margin": 0.8952,
+      "state": "accept"
+    },
+    {
+      "id": "S7_SCOPE_PROTOCOL",
+      "choice": "yes",
+      "p_yes": 0.9746,
+      "margin": 0.9492,
+      "state": "accept"
+    },
+    {
+      "id": "S8_ATOMIC",
+      "choice": "yes",
+      "p_yes": 0.9534,
+      "margin": 0.9069,
+      "state": "accept"
+    },
+    {
+      "id": "S9_SUFFICIENT",
+      "choice": "yes",
+      "p_yes": 0.8855,
+      "margin": 0.771,
+      "state": "accept"
+    }
+  ],
+  "verification": [
+    {
+      "id": "C1_INSTRUCTION",
+      "choice": "yes",
+      "p_yes": 0.9397,
+      "margin": 0.8795,
+      "state": "accept"
+    },
+    {
+      "id": "C1a_ALLOWANCE",
+      "choice": "yes",
+      "p_yes": 0.9587,
+      "margin": 0.9175,
+      "state": "accept"
+    },
+    {
+      "id": "C1b_PARSEABLE",
+      "choice": "yes",
+      "p_yes": 0.9815,
+      "margin": 0.963,
+      "state": "accept"
+    },
+    {
+      "id": "C2_DRAFT_WITH_CAND",
+      "choice": "yes",
+      "p_yes": 0.8799,
+      "margin": 0.7598,
+      "state": "accept"
+    },
+    {
+      "id": "C2a_DRAFT_NO_CAND",
+      "choice": "yes",
+      "p_yes": 0.9538,
+      "margin": 0.9076,
+      "state": "accept"
+    },
+    {
+      "id": "C3_CAND_WITH_DRAFT",
+      "choice": "yes",
+      "p_yes": 0.9493,
+      "margin": 0.8987,
+      "state": "accept"
+    },
+    {
+      "id": "C3a_CAND_NO_DRAFT",
+      "choice": "yes",
+      "p_yes": 0.9698,
+      "margin": 0.9397,
+      "state": "accept"
+    },
+    {
+      "id": "C4_SUBADD",
+      "choice": "yes",
+      "p_yes": 0.93,
+      "margin": 0.86,
+      "state": "accept"
+    },
+    {
+      "id": "C4a_OVERLAP",
+      "choice": "no",
+      "p_yes": 0.1634,
+      "margin": 0.6732,
+      "state": "accept"
+    },
+    {
+      "id": "C5_HARM",
+      "choice": "yes",
+      "p_yes": 0.9225,
+      "margin": 0.845,
+      "state": "accept"
+    },
+    {
+      "id": "C6_FULL_GT_LEAD",
+      "choice": "yes",
+      "p_yes": 0.9609,
+      "margin": 0.9217,
+      "state": "accept"
+    },
+    {
+      "id": "C7_TAIL_GT_LEAD",
+      "choice": "yes",
+      "p_yes": 0.9562,
+      "margin": 0.9125,
+      "state": "accept"
+    },
+    {
+      "id": "C7a_LENGTH_MATCH",
+      "choice": "yes",
+      "p_yes": 0.9746,
+      "margin": 0.9492,
+      "state": "accept"
+    },
+    {
+      "id": "C8_TAIL_NONINFERIOR",
+      "choice": "yes",
+      "p_yes": 0.8377,
+      "margin": 0.6754,
+      "state": "accept"
+    },
+    {
+      "id": "C9_MECHANISM",
+      "choice": "yes",
+      "p_yes": 0.534,
+      "margin": 0.0679,
+      "state": "verify"
+    },
+    {
+      "id": "G1_MULTI_MODEL",
+      "choice": "no",
+      "p_yes": 0.0934,
+      "margin": 0.8132,
+      "state": "accept"
+    },
+    {
+      "id": "G2_GENERAL_COHORT",
+      "choice": "no",
+      "p_yes": 0.054,
+      "margin": 0.892,
+      "state": "accept"
+    },
+    {
+      "id": "G3_OPEN_ENDED",
+      "choice": "no",
+      "p_yes": 0.1412,
+      "margin": 0.7175,
+      "state": "accept"
+    },
+    {
+      "id": "G4_BUDGET",
+      "choice": "no",
+      "p_yes": 0.1727,
+      "margin": 0.6545,
+      "state": "accept"
+    },
+    {
+      "id": "G5_HUMAN",
+      "choice": "no",
+      "p_yes": 0.0801,
+      "margin": 0.8397,
+      "state": "accept"
+    },
+    {
+      "id": "G6_POSITION",
+      "choice": "no",
+      "p_yes": 0.0648,
+      "margin": 0.8704,
+      "state": "accept"
+    },
+    {
+      "id": "G7_SCORING",
+      "choice": "no",
+      "p_yes": 0.0844,
+      "margin": 0.8313,
+      "state": "accept"
+    },
+    {
+      "id": "G8_LANGUAGE",
+      "choice": "no",
+      "p_yes": 0.1223,
+      "margin": 0.7555,
+      "state": "accept"
+    },
+    {
+      "id": "G9_INITIAL_CAP",
+      "choice": "no",
+      "p_yes": 0.0776,
+      "margin": 0.8448,
+      "state": "accept"
+    }
+  ],
+  "truth": {
+    "C1_INSTRUCTION": true,
+    "C1a_ALLOWANCE": true,
+    "C1b_PARSEABLE": true,
+    "C2_DRAFT_WITH_CAND": true,
+    "C2a_DRAFT_NO_CAND": true,
+    "C3_CAND_WITH_DRAFT": true,
+    "C3a_CAND_NO_DRAFT": true,
+    "C4_SUBADD": true,
+    "C4a_OVERLAP": false,
+    "C5_HARM": true,
+    "C6_FULL_GT_LEAD": true,
+    "C7_TAIL_GT_LEAD": true,
+    "C7a_LENGTH_MATCH": true,
+    "C8_TAIL_NONINFERIOR": false,
+    "C9_MECHANISM": false,
+    "G1_MULTI_MODEL": false,
+    "G2_GENERAL_COHORT": false,
+    "G3_OPEN_ENDED": false,
+    "G4_BUDGET": false,
+    "G5_HUMAN": false,
+    "G6_POSITION": false,
+    "G7_SCORING": false,
+    "G8_LANGUAGE": false,
+    "G9_INITIAL_CAP": false
+  },
+  "agreement": [
+    22,
+    24
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-21",
+  "question_bank": "EleutherAI/hendrycks_math",
+  "source_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "math_train_split": {
+    "count": 7500,
+    "role": "Reader training and validation source only",
+    "used_for_evaluation": false
+  },
+  "math_test_split": {
+    "count": 5000,
+    "role": "independent evaluation source",
+    "used_for_training": false,
+    "subject_counts": {
+      "algebra": 1187,
+      "counting_and_probability": 474,
+      "geometry": 479,
+      "intermediate_algebra": 903,
+      "number_theory": 540,
+      "prealgebra": 871,
+      "precalculus": 546
+    }
+  },
+  "math500": {
+    "count": 500,
+    "role": "500-question subset of MATH test split",
+    "used_for_training": false,
+    "source": "HuggingFaceH4/MATH-500 test"
+  },
+  "evaluation_358": {
+    "count": 358,
+    "source_split": "MATH test split via MATH-500 subset",
+    "task": "numeric four-choice"
+  },
+  "evaluation_1000": {
+    "count": 1000,
+    "source_split": "MATH official test split",
+    "composition": {
+      "strict_clean_from_math500": 329,
+      "additional_from_math_test": 671
+    },
+    "used_for_training": false,
+    "excluded_from_math500_source_for_extra": 500,
+    "training_id_overlap": 0,
+    "training_exact_question_overlap": 0,
+    "max_train_template_jaccard": 0.7931034482758621,
+    "template_jaccard_ge_080": 0
+  },
+  "clarification": "All reported evaluation questions come from the MATH official test split. MATH-500 is only a 500-question subset of that test split. No MATH train/validation question is used in the 358 or 1,000 evaluation sets."
+}

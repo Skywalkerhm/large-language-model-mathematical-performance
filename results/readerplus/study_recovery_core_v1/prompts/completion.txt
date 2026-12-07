@@ -1,0 +1,8 @@
+请根据题目和可用材料作答。材料可能不完整，请自行判断。
+题目：
+{question_text}
+材料：
+{material_text}
+候选答案：
+{options_text}
+可继续推导，最后以 Final answer: <数学值> 提交答案。

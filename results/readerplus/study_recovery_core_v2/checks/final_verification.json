@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "checks": {
+    "smoke_status_pass": true,
+    "preflight_status_pass": true,
+    "smoke_count_100": true,
+    "core_count_650": true,
+    "diagnostic_count_65": true,
+    "core_keys_unique": true,
+    "condition_count_65_each": true,
+    "paired_questions_65": true,
+    "all_core_first_attempt": true,
+    "no_technical_retries": true,
+    "all_core_format_submissions": true,
+    "all_core_single_final_line": true,
+    "core_parsed_649": true,
+    "single_model_hash": true,
+    "single_tokenizer_hash": true,
+    "budget_core_correctness_identical": true,
+    "results_n_65": true,
+    "results_core_650": true,
+    "results_diagnostic_65": true
+  },
+  "counts": {
+    "smoke": 100,
+    "core": 650,
+    "diagnostic": 65,
+    "paired_questions": 65,
+    "conditions": {
+      "EMPTY_NOOPT_512": 65,
+      "DRAFT_OPT_32": 65,
+      "DRAFT_NOOPT_512": 65,
+      "DRAFT_NOOPT_32": 65,
+      "EMPTY_OPT_32": 65,
+      "EMPTY_NOOPT_32": 65,
+      "DRAFT_OPT_512": 65,
+      "TEXT_NOOPT_32": 65,
+      "EMPTY_OPT_512": 65,
+      "TEXT_OPT_32": 65
+    },
+    "core_submissions": 650,
+    "core_parsed": 649,
+    "core_length_stops": 2
+  },
+  "model_revision_hash": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+  "tokenizer_revision_hash": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "sha256": {
+    "checks\\smoke_runs.jsonl": "7ad8c39fc3ddd1be2e66a94f5a9f67a8d23d49d0fadd493f5454d09286f2a992",
+    "checks\\smoke_check.json": "1d2b116e237db8912e94976bad7093ec60bb6ff0729fcc9af83a794adc0c6ac6",
+    "checks\\preflight.json": "baf8a75d126ae47c3bbbe81879ae4a9795c6b830fb89d1c99323410a52412011",
+    "development\\completion_runs.jsonl": "e3d36a45f10e1e060dc2093338713843005c5b356c3959cbf88bc59301079e07",
+    "development\\diagnostic_runs.jsonl": "fc8db335e3420d1fa5a7357067fa3e98e7663bbc0f0612d8b94e5f4deb063f56",
+    "development\\tables\\results.json": "aede9db1a02f1d9fa12613d7cfc847631df0665b234302500bbd9c5dc99276f8",
+    "development\\tables\\results.md": "79173cd05bf6cff0d7b5acb3513bf7e7626a237cd0ebe8c55a7c1a37b8b3d3c0"
+  }
+}

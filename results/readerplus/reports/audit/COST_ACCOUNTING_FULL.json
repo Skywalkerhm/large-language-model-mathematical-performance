@@ -1,0 +1,79 @@
+{
+  "DEV200": {
+    "rq3": {
+      "A": {
+        "calls": 251,
+        "gen_tokens": 124242,
+        "input_tokens": 97878,
+        "seconds": 5266.8
+      },
+      "B_direct_base": {
+        "calls": 200,
+        "gen_tokens": 800,
+        "input_tokens": 32071,
+        "seconds": 65.8
+      },
+      "B_reason_base": {
+        "calls": 236,
+        "gen_tokens": 99025,
+        "input_tokens": 82076,
+        "seconds": 4194.9
+      },
+      "C_reader": {
+        "forward_passes": 200,
+        "gen_tokens": 0,
+        "reader_input_tokens": 38071,
+        "seconds": 36.8
+      }
+    },
+    "readerplus_t40": {
+      "reader_forward_passes": 800,
+      "analysis_calls": 83,
+      "solution_calls": 83,
+      "fallback_calls": 21,
+      "gen_tokens": 57120,
+      "gen_input_tokens": 65832,
+      "seconds": 2644.386,
+      "accuracy": 0.82
+    }
+  },
+  "HOLDOUT200": {
+    "rq3": {
+      "A": {
+        "calls": 240,
+        "gen_tokens": 120401,
+        "input_tokens": 79712,
+        "seconds": 4870.6
+      },
+      "B_direct_base": {
+        "calls": 200,
+        "gen_tokens": 800,
+        "input_tokens": 28738,
+        "seconds": 64.7
+      },
+      "B_reason_base": {
+        "calls": 227,
+        "gen_tokens": 88359,
+        "input_tokens": 66498,
+        "seconds": 3580.4
+      },
+      "C_reader": {
+        "forward_passes": 200,
+        "gen_tokens": 0,
+        "reader_input_tokens": 34738,
+        "seconds": 34.1
+      }
+    },
+    "readerplus_t40": {
+      "reader_forward_passes": 800,
+      "analysis_calls": 84,
+      "solution_calls": 84,
+      "fallback_calls": 17,
+      "gen_tokens": 54902,
+      "gen_input_tokens": 59558,
+      "seconds": 2486.826,
+      "accuracy": 0.845
+    }
+  },
+  "note": "Generation calls include finalization. Reader forward passes are counted separately (0 generated tokens). Fixed-ratio = E3; fixed-cost = threshold/routing with actual branch execution."
+}

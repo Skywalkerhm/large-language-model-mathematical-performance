@@ -1,0 +1,17 @@
+{
+  "n": 198,
+  "draft_marginal_helps": 39,
+  "candidate_marginal_helps": 56,
+  "both_needed": 13,
+  "draft_only_suffices": 26,
+  "candidate_only_suffices": 43,
+  "either_suffices": 36,
+  "neither_recovers": 80,
+  "other": 0,
+  "overlap_of_marginal_help": {
+    "intersection": 13,
+    "union": 82,
+    "jaccard": 0.1585,
+    "independence_expected_intersection": 11.03
+  }
+}

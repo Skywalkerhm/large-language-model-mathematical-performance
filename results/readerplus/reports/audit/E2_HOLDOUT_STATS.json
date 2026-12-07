@@ -1,0 +1,38 @@
+{
+  "split": "HOLDOUT200",
+  "total_questions": 200,
+  "triggered": 29,
+  "trigger_ratio_pct": 14.5,
+  "four_cell": {
+    "both": 4,
+    "only_R0": 1,
+    "only_R1": 8,
+    "neither": 16
+  },
+  "paired": {
+    "n": 29,
+    "p_R1": 41.38,
+    "p_R0": 17.24,
+    "diff_pp": 24.14,
+    "diff_ci95_pp": [
+      0.66,
+      44.46
+    ],
+    "mcnemar_p": 0.039062
+  },
+  "full_pipeline": {
+    "non_triggered": 171,
+    "non_triggered_correct": 162,
+    "R0_overall_correct": 167,
+    "R0_overall_accuracy": 83.5,
+    "R1_overall_correct": 174,
+    "R1_overall_accuracy": 87.0,
+    "benefit_pp": 3.5
+  },
+  "prompt_consistency": {
+    "original_e2e_finalize_open": "system: '...return exactly `Final answer: \\boxed{...}`'; user ends 'Final answer only.'",
+    "E2_R0": "system: '...Write no explanation.'; user ends 'Return exactly `Final answer: <answer>`.'",
+    "scoring": "same parser parse_math_answer in both",
+    "verdict": "PROMPT DIFFERS (output format \\boxed vs <answer>); scoring identical. E2 R0 is a new recovery protocol, not identical to original A finalization."
+  }
+}

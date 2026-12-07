@@ -1,0 +1,4 @@
+comparison,test,n,n10,n01,diff_pp,ci95_pp,p,holm_p,mean_pp,difference_distribution
+G32=A-C,exact_mcnemar,65,16,7,13.85,"[0.0, 27.69]",0.0931396484375,0.186279296875,,
+Delta32=A-B,exact_mcnemar,65,18,2,24.62,"[12.31, 36.92]",0.0004024505615234375,0.0012073516845703125,,
+I32=(A-B)-(C-D),paired_t_on_question_differences,65,,,,"[-18.46, 9.23]",0.516895867508504,0.516895867508504,-4.62,"{""-1"": 12, ""0"": 44, ""1"": 9}"

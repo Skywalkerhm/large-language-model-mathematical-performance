@@ -1,0 +1,19 @@
+study_version: "study_recovery_core_v1"
+model_path_or_id: "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b"
+model_revision_hash: "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d"
+tokenizer_revision_hash: "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+chat_template_hash: "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+backend_and_version: "transformers/torch, torch=2.7.0+cu128"
+reasoning_mode: "enable_thinking=false"
+context_limit: 262144
+source_manifest: "development/questions.jsonl"
+candidate_builder_version: "prepare_math_paired_ab_study.py"
+parser_version: "readerplus/open_math.py"
+equivalence_version: "readerplus/open_math.py"
+numeric_tolerance: "scale-aware: d <= 1e-12*max(1,|l|,|r|)+1e-12"
+initial_prompt_origin: "new template (section 4.2)"
+confirmation_total_N: null
+power_report_hash: null
+freeze_timestamp: null
+seeds: {"candidates": 2026103101, "run_order": 2026103102, "control_text": 2026103103, "bootstrap": 2026103104}
+conditions: ["DRAFT_OPT_32", "DRAFT_NOOPT_32", "EMPTY_OPT_32", "EMPTY_NOOPT_32", "TEXT_OPT_32", "TEXT_NOOPT_32", "DRAFT_OPT_512", "DRAFT_NOOPT_512", "EMPTY_OPT_512", "EMPTY_NOOPT_512", "DIAG_OPTIONS_ONLY_32"]

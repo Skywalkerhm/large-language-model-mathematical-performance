@@ -1,0 +1,23 @@
+{
+  "total": 1100,
+  "no_image": 900,
+  "numeric_parseable": 0,
+  "subjects_total": {
+    "algebra": 180,
+    "differential_calc": 220,
+    "integral_calc": 208,
+    "multivariable_calculus": 178,
+    "precalculus_review": 160,
+    "sequences_series": 154
+  },
+  "subjects_no_image": {
+    "algebra": 150,
+    "differential_calc": 150,
+    "integral_calc": 150,
+    "multivariable_calculus": 150,
+    "precalculus_review": 150,
+    "sequences_series": 150
+  },
+  "numeric_by_subject": {},
+  "sample": []
+}

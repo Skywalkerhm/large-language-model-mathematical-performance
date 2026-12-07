@@ -1,0 +1,47 @@
+{
+  "note": "Offline recomputation is exact for thresholds <= 0.40 because every question below 0.40 has an actual slow-path outcome in the record. Thresholds above 0.40 require the force-slow run (P2-5a).",
+  "sweep": [
+    {
+      "threshold": 0.0,
+      "fast_count": 200,
+      "slow_count": 0,
+      "correct": 121,
+      "accuracy": 60.5
+    },
+    {
+      "threshold": 0.1,
+      "fast_count": 200,
+      "slow_count": 0,
+      "correct": 121,
+      "accuracy": 60.5
+    },
+    {
+      "threshold": 0.2,
+      "fast_count": 200,
+      "slow_count": 0,
+      "correct": 121,
+      "accuracy": 60.5
+    },
+    {
+      "threshold": 0.3,
+      "fast_count": 181,
+      "slow_count": 19,
+      "correct": 132,
+      "accuracy": 66.0
+    },
+    {
+      "threshold": 0.35,
+      "fast_count": 146,
+      "slow_count": 54,
+      "correct": 152,
+      "accuracy": 76.0
+    },
+    {
+      "threshold": 0.4,
+      "fast_count": 117,
+      "slow_count": 83,
+      "correct": 164,
+      "accuracy": 82.0
+    }
+  ]
+}

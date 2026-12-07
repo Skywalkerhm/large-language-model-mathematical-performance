@@ -1,0 +1,38 @@
+{
+  "n": 198,
+  "full_correct": 118,
+  "tail_correct": 116,
+  "diff_tail_minus_full_pp": -1.01,
+  "ci95_pp": [
+    -5.05,
+    2.53
+  ],
+  "note": "Post-hoc; positive point estimate means trailing is slightly better.",
+  "non_inferiority_by_margin": {
+    "2pp": {
+      "margin": -2,
+      "lower_bound": -5.05,
+      "non_inferior": false
+    },
+    "3pp": {
+      "margin": -3,
+      "lower_bound": -5.05,
+      "non_inferior": false
+    },
+    "5pp": {
+      "margin": -5,
+      "lower_bound": -5.05,
+      "non_inferior": false
+    },
+    "6pp": {
+      "margin": -6,
+      "lower_bound": -5.05,
+      "non_inferior": true
+    },
+    "10pp": {
+      "margin": -10,
+      "lower_bound": -5.05,
+      "non_inferior": true
+    }
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "summary": {
+    "n": 65,
+    "max_material_diff": 2,
+    "max_request_diff_with_options": 2,
+    "max_request_diff_without_options": 2,
+    "pass": true
+  },
+  "rows": [
+    {
+      "question_id": "paired_math_v2/algebra/1024.json",
+      "material_tokens_draft": 363,
+      "material_tokens_control": 361,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/23.json",
+      "material_tokens_draft": 358,
+      "material_tokens_control": 357,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/348.json",
+      "material_tokens_draft": 1023,
+      "material_tokens_control": 1025,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/498.json",
+      "material_tokens_draft": 143,
+      "material_tokens_control": 141,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/467.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/34.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/126.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1026,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/406.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/geometry/308.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/32.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/13.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/63.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/277.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/360.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/6.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1026,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/484.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/749.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/635.json",
+      "material_tokens_draft": 1023,
+      "material_tokens_control": 1022,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/320.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/319.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/563.json",
+      "material_tokens_draft": 885,
+      "material_tokens_control": 885,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/516.json",
+      "material_tokens_draft": 584,
+      "material_tokens_control": 584,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/419.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1026,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/350.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/540.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/509.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/140.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/480.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/131.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/542.json",
+      "material_tokens_draft": 263,
+      "material_tokens_control": 265,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/725.json",
+      "material_tokens_draft": 614,
+      "material_tokens_control": 614,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/700.json",
+      "material_tokens_draft": 243,
+      "material_tokens_control": 243,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/27.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/288.json",
+      "material_tokens_draft": 603,
+      "material_tokens_control": 605,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/474.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/220.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/594.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/955.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/366.json",
+      "material_tokens_draft": 1022,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/124.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/150.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/376.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/375.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/geometry/378.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/472.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/4.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/352.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/823.json",
+      "material_tokens_draft": 1023,
+      "material_tokens_control": 1023,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/623.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1026,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/582.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/131.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/812.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/518.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/82.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/0.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1026,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/248.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1024,
+      "material_diff": 0,
+      "request_diff_with_options": 0,
+      "request_diff_without_options": 0
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/525.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/304.json",
+      "material_tokens_draft": 1023,
+      "material_tokens_control": 1022,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/389.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/484.json",
+      "material_tokens_draft": 647,
+      "material_tokens_control": 646,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/507.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/397.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1025,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/49.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1023,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/405.json",
+      "material_tokens_draft": 1024,
+      "material_tokens_control": 1022,
+      "material_diff": 2,
+      "request_diff_with_options": 2,
+      "request_diff_without_options": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/362.json",
+      "material_tokens_draft": 1023,
+      "material_tokens_control": 1024,
+      "material_diff": 1,
+      "request_diff_with_options": 1,
+      "request_diff_without_options": 1
+    }
+  ]
+}

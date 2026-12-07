@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-21",
+  "input_task": "MATH official test split numeric four-choice final-answer selection",
+  "problem_nature": "Mathematics problems requiring computation or reasoning; not mere factual knowledge recall.",
+  "output_format": "Select exactly one of four candidate answers.",
+  "source_has_reference_solution": true,
+  "reference_solution_sent_to_models": false,
+  "model_input_fields": [
+    "question",
+    "candidates"
+  ],
+  "scoring_rule": "final_index == gold_index",
+  "step_by_step_derivation_scored": false,
+  "native": {
+    "visible_derivation": false,
+    "prompt": "Problem + Options only",
+    "max_new_tokens": 8
+  },
+  "deepseek_flash_41": {
+    "visible_derivation": false,
+    "prompt": "Problem + Options only",
+    "max_tokens": 8
+  },
+  "readerplus": {
+    "fast_path": {
+      "generates_derivation": false,
+      "count_358": 189,
+      "count_1000": 548
+    },
+    "slow_path": {
+      "generates_analysis": true,
+      "generates_up_to_6_step_solution": true,
+      "solution_max_tokens": 512,
+      "count_358": 169,
+      "count_1000": 452
+    },
+    "generated_derivation_scored": false
+  },
+  "notes": [
+    "The MATH source contains worked solutions for constructing gold answers and auditing, but they are not included in inference prompts.",
+    "ReaderPlus slow-path analysis and derivation are model-generated and are only used to choose the final option; the derivation text itself is not graded.",
+    "The reported accuracy is final-answer multiple-choice accuracy, not proof or intermediate-step accuracy."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": "paired-math-abc-v1-20261027",
+  "freeze_date": "2026-10-27",
+  "status": "frozen_for_holdout",
+  "development_path": "DEV200.jsonl",
+  "development_sha256": "af88df45f1da4948095c0795760edf1ea279f7a710bcd4eaeb9f983f7bef5ada",
+  "holdout_path": "HOLDOUT500_SEALED.jsonl",
+  "holdout_sha256": "fefdf73d53f0c9d8d572932e4bdced491883649b197573ebb6a601b0c3fe9687",
+  "holdout_access": "sealed; do not read before final protocol freeze",
+  "systems": {
+    "A": "Native open generation",
+    "B_direct": "Native direct option label",
+    "B_reason": "Native concise derivation then option label",
+    "C_reader": "ReaderV3 single-order candidate scoring",
+    "deepseek": "excluded from main experiment"
+  },
+  "candidate_order": {
+    "primary": "stored order in DEV200/HOLDOUT500",
+    "same_for_B_and_C": true,
+    "cyclic_order_permutations": "secondary robustness analysis only"
+  },
+  "budgets": {
+    "A_max_new_tokens": 1024,
+    "B_reason_max_new_tokens": 1024,
+    "B_direct_max_new_tokens": 8,
+    "open_finalization_max_new_tokens": 32,
+    "choice_finalization_max_new_tokens": 8
+  },
+  "primary_endpoints": {
+    "presentation": "accuracy(B_reason) - accuracy(A), stored order, 1024 tokens",
+    "path": "accuracy(C_reader) - accuracy(B_direct), stored order",
+    "secondary_order_robustness": "four cyclic orders for B-direct and ReaderV3"
+  },
+  "secondary_endpoints": [
+    "cyclic order consistency",
+    "parse failure and truncation rates",
+    "token and wall time",
+    "subject breakdown"
+  ],
+  "exclusions": [
+    "single-candidate verification",
+    "no-answer",
+    "DeepSeek main comparison",
+    "candidate difficulty audit (explicitly deferred)"
+  ],
+  "grading": {
+    "A": "symbolic equivalence of final boxed answer to gold",
+    "B_direct": "option label equals gold index",
+    "B_reason": "Final answer label equals gold index",
+    "C_reader": "Reader selected index equals gold index"
+  },
+  "data_isolation": {
+    "exclude_train_exact": true,
+    "exclude_used_1000_and_math500": true,
+    "exclude_near_duplicate_jaccard_ge_080": true,
+    "development_holdout_cross_split_near_duplicate_filter": true
+  }
+}

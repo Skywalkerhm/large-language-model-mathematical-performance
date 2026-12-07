@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "prefix": "component_foldx_20261112",
+    "count": 3,
+    "raw_passes": 0,
+    "ready_passes": 0
+  },
+  "results": [
+    {
+      "domain": "airline",
+      "task_id": "7",
+      "raw_reward": 0.0,
+      "termination_reason": "timeout",
+      "duration": 126.24362680000013,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "COMMUNICATE",
+        "DB"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "41",
+      "raw_reward": 0.0,
+      "termination_reason": "user_stop",
+      "duration": 99.3334276000005,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false
+    },
+    {
+      "domain": "telecom",
+      "task_id": "[mobile_data_issue]bad_network_preference|bad_vpn|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]",
+      "raw_reward": 0.0,
+      "termination_reason": "max_steps",
+      "duration": 40.008100099999865,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "error": "UnicodeDecodeError",
+      "error_message": "'gbk' codec can't decode byte 0xb4 in position 1637: illegal multibyte sequence"
+    }
+  ]
+}

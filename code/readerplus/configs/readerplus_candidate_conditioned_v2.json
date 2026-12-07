@@ -1,0 +1,7 @@
+{
+  "candidate_conditioned": true,
+  "samples_per_candidate": 1,
+  "prm_checkpoint": "checkpoints/rationale_prm_v3_candidate_conditioned_4b.pt",
+  "combined_alpha": 0.90,
+  "note": "v2 pilot. PRM-only/verdict-only 56.25%, Reader 62.5%, combined 62.5% on 16 test questions; no improvement."
+}

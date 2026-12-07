@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "total_runs": 30,
+  "expected_runs": 30,
+  "stop_reason_counts": {
+    "eos": 30
+  },
+  "conditions": [
+    {
+      "condition_id": "ORIGINAL_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 5,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 10.3,
+      "mean_seconds": 0.706,
+      "passed": true
+    },
+    {
+      "condition_id": "PARAPHRASE_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 5,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 10.3,
+      "mean_seconds": 0.7397,
+      "passed": true
+    },
+    {
+      "condition_id": "MUTATED_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 5,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 10.3,
+      "mean_seconds": 0.6985,
+      "passed": true
+    }
+  ],
+  "failures": []
+}

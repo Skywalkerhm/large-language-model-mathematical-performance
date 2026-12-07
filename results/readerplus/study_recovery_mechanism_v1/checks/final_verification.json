@@ -1,0 +1,37 @@
+{
+  "status": "pass",
+  "checks": {
+    "smoke_pass": true,
+    "smoke_30": true,
+    "variants_60": true,
+    "runs_180": true,
+    "run_keys_unique": true,
+    "each_question_three_conditions": true,
+    "all_first_attempt": true,
+    "no_technical_retries": true,
+    "single_model_hash": true,
+    "single_tokenizer_hash": true,
+    "paraphrase_math_preserved": true,
+    "mutation_is_single_local_replacement": true,
+    "no_variant_final_answer": true,
+    "results_n_60": true,
+    "results_runs_180": true,
+    "gold_parse_60": true
+  },
+  "counts": {
+    "variants": 60,
+    "runs": 180,
+    "smoke": 30,
+    "conditions": 3,
+    "mechanism_supported": false
+  },
+  "model_revision_hash": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+  "tokenizer_revision_hash": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "sha256": {
+    "development\\variants.jsonl": "8c94274131f82d7152ec45de8edec1c9f78a09d4972a7966e96b001ba446a7ae",
+    "development\\mechanism_runs.jsonl": "c5cf587d1f9d5aae8151eba9e3f0168aea9a08820fc9e808a718ac832221182a",
+    "development\\tables\\results.json": "4bb50423e9edef56aa4bcafa34fae592f576a9f9d8f04b4263bf733356fc9a13",
+    "development\\tables\\results.md": "64c8ecad2ab4ccbb0ca94dc6a2d9bf82b7bc70131054bad4bcbdbf83ab2fd74f",
+    "checks\\smoke_check.json": "f0d79d58d8e5c93ac06737bf31ff5677b3a656a97c5b6cc6970d70696f66d072"
+  }
+}

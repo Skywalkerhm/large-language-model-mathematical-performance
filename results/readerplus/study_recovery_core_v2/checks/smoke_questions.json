@@ -1,0 +1,56 @@
+{
+  "seed": "2026103105",
+  "selection_rule": "ascending SHA256(seed|question_id)",
+  "questions": [
+    {
+      "rank": 1,
+      "question_id": "paired_math_v2/precalculus/474.json",
+      "rank_sha256": "01e54b819e5a8aaea48fa79ae46bae735e2bed6a4e3ac092973a96ed2ba6f0b7"
+    },
+    {
+      "rank": 2,
+      "question_id": "paired_math_v2/intermediate_algebra/82.json",
+      "rank_sha256": "06432708c2678cfb69cd628dccdad59fd2f5cbd393a7d5e95c2ee05c9c7ada52"
+    },
+    {
+      "rank": 3,
+      "question_id": "paired_math_v2/algebra/498.json",
+      "rank_sha256": "07cdcd9ade3b7f633a54bdec5a489b1a298ce342b9dcd39ef55f43ce677e2a3c"
+    },
+    {
+      "rank": 4,
+      "question_id": "paired_math_v2/number_theory/248.json",
+      "rank_sha256": "0a00245bc80f41f86cb91c71fb9be043bd876873857c726886d1931f77b101d1"
+    },
+    {
+      "rank": 5,
+      "question_id": "paired_math_v2/algebra/955.json",
+      "rank_sha256": "120ea0f4520c83332d1316a571b0d1a9e7b2cc466d41f699bfbf4d435d0d6700"
+    },
+    {
+      "rank": 6,
+      "question_id": "paired_math_v2/geometry/32.json",
+      "rank_sha256": "1d9294e423c2f614489a1f9093c8205d207339d28230a931d68612bbb73d9d13"
+    },
+    {
+      "rank": 7,
+      "question_id": "paired_math_v2/intermediate_algebra/823.json",
+      "rank_sha256": "2347139d18fa521fe571baa141340d725620a14ea4276254fa00a428f13b437e"
+    },
+    {
+      "rank": 8,
+      "question_id": "paired_math_v2/intermediate_algebra/516.json",
+      "rank_sha256": "23837f8375d70248ceae584feee464a6c3513af58f3ba76f72dbfedbbab2d759"
+    },
+    {
+      "rank": 9,
+      "question_id": "paired_math_v2/algebra/348.json",
+      "rank_sha256": "26338ce22a9d0926e3d918bb0d746f60dcca5e584977ae6abd2a33819f9e9ef4"
+    },
+    {
+      "rank": 10,
+      "question_id": "paired_math_v2/precalculus/397.json",
+      "rank_sha256": "265b789ec6789ab915075f24c7c5a0715d3b21e8f325317055e73fb8edf1227d"
+    }
+  ]
+}

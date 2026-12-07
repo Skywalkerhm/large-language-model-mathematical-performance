@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "name": "paper_thesis_v2",
+  "description": "24-node recursive decomposition of the v18 paper thesis (sufficiency judged by Fold-X Flash-1.3).",
+  "nodes": [
+    {
+      "id": "C1_INSTRUCTION",
+      "parent": null,
+      "level": 0,
+      "group": "submission",
+      "question": "output instruction changes whether a valid final answer is delivered",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C1a_ALLOWANCE",
+      "parent": "C1_INSTRUCTION",
+      "level": 1,
+      "group": "submission",
+      "question": "at 32 tokens continued derivation exhausts the allowance before submission",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C1b_PARSEABLE",
+      "parent": "C1_INSTRUCTION",
+      "level": 1,
+      "group": "submission",
+      "question": "single-line outputs are mathematically parseable",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C2_DRAFT_WITH_CAND",
+      "parent": null,
+      "level": 0,
+      "group": "information",
+      "question": "the draft raises accuracy with candidates fixed",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C2a_DRAFT_NO_CAND",
+      "parent": "C2_DRAFT_WITH_CAND",
+      "level": 1,
+      "group": "information",
+      "question": "the draft raises accuracy with no candidates",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C3_CAND_WITH_DRAFT",
+      "parent": "C2_DRAFT_WITH_CAND",
+      "level": 1,
+      "group": "information",
+      "question": "candidates raise accuracy with the draft fixed",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C3a_CAND_NO_DRAFT",
+      "parent": "C3_CAND_WITH_DRAFT",
+      "level": 2,
+      "group": "information",
+      "question": "candidates raise accuracy with no draft",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C4_SUBADD",
+      "parent": "C2_DRAFT_WITH_CAND",
+      "level": 1,
+      "group": "information",
+      "question": "the draft x candidate interaction is negative on the accuracy scale",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C4a_OVERLAP",
+      "parent": "C4_SUBADD",
+      "level": 2,
+      "group": "information",
+      "question": "the two inputs help an overlapping set of problems",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C5_HARM",
+      "parent": "C2_DRAFT_WITH_CAND",
+      "level": 1,
+      "group": "information",
+      "question": "retaining the draft can also harm individual answers",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C6_FULL_GT_LEAD",
+      "parent": "C2_DRAFT_WITH_CAND",
+      "level": 1,
+      "group": "retention",
+      "question": "the full draft beats the leading excerpt",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C7_TAIL_GT_LEAD",
+      "parent": "C6_FULL_GT_LEAD",
+      "level": 2,
+      "group": "retention",
+      "question": "the trailing excerpt beats the leading excerpt at similar average length",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C7a_LENGTH_MATCH",
+      "parent": "C7_TAIL_GT_LEAD",
+      "level": 3,
+      "group": "retention",
+      "question": "the two excerpts are approximately length-matched",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C8_TAIL_NONINFERIOR",
+      "parent": "C7_TAIL_GT_LEAD",
+      "level": 3,
+      "group": "retention",
+      "question": "the trailing excerpt is statistically non-inferior to the full draft",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "C9_MECHANISM",
+      "parent": "C7_TAIL_GT_LEAD",
+      "level": 3,
+      "group": "retention",
+      "question": "the mechanism (content vs position vs length) is isolated",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G1_MULTI_MODEL",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold across more than one model checkpoint",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G2_GENERAL_COHORT",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold beyond the initially-unsuccessful-submission cohort",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G3_OPEN_ENDED",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold for open-ended solving without candidate answers",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G4_BUDGET",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold beyond a 32-token brief protocol",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G5_HUMAN",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the automated draft classification has been independently human-reviewed",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G6_POSITION",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "robustness to candidate answer order is established",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G7_SCORING",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the mathematical-equivalence scoring rule is robust to notation variants",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G8_LANGUAGE",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold outside the Chinese prompt",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    },
+    {
+      "id": "G9_INITIAL_CAP",
+      "parent": null,
+      "level": 0,
+      "group": "scope",
+      "question": "the effects hold under a different initial-draft cap",
+      "yes_meaning": "The claim/experiment is present.",
+      "no_meaning": "The claim/experiment is absent or not established."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "seed": 2026110304,
+  "questions": [
+    "paired_math_v2/number_theory/33.json",
+    "paired_math_v2/precalculus/426.json",
+    "paired_math_v2/intermediate_algebra/168.json",
+    "paired_math_v2/geometry/60.json",
+    "paired_math_v2/intermediate_algebra/374.json",
+    "paired_math_v2/counting_and_probability/15.json",
+    "paired_math_v2/algebra/20.json",
+    "paired_math_v2/counting_and_probability/103.json",
+    "paired_math_v2/intermediate_algebra/378.json",
+    "paired_math_v2/intermediate_algebra/332.json"
+  ],
+  "selection_rule": "ascending SHA256(seed|question_id) from 60"
+}

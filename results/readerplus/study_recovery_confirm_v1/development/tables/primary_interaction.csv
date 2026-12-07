@@ -1,0 +1,2 @@
+comparison,test,n,mean_pp,ci95_pp,p,difference_distribution
+interaction=(A-B)-(C-D),paired_t_on_question_differences,198,-11.62,"[-19.19, -4.04]",0.003011131843406728,"{""-2"": 2, ""-1"": 36, ""0"": 143, ""1"": 17}"

@@ -1,0 +1,49 @@
+{
+  "n_questions": 97,
+  "new_runs": 194,
+  "old_runs": 194,
+  "new_per_position": {
+    "1": {
+      "correct": 21,
+      "n": 38,
+      "acc": 55.26
+    },
+    "2": {
+      "correct": 31,
+      "n": 48,
+      "acc": 64.58
+    },
+    "3": {
+      "correct": 19,
+      "n": 52,
+      "acc": 36.54
+    },
+    "4": {
+      "correct": 30,
+      "n": 56,
+      "acc": 53.57
+    }
+  },
+  "old_per_position": {
+    "1": {
+      "correct": 30,
+      "n": 48,
+      "acc": 62.5
+    },
+    "2": {
+      "correct": 20,
+      "n": 46,
+      "acc": 43.48
+    },
+    "3": {
+      "correct": 24,
+      "n": 52,
+      "acc": 46.15
+    },
+    "4": {
+      "correct": 26,
+      "n": 48,
+      "acc": 54.17
+    }
+  }
+}

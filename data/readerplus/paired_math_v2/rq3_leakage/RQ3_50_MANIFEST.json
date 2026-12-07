@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-28",
+  "seed": "20261028-rq3-leakage",
+  "count": 50,
+  "subject_counts": {
+    "algebra": 12,
+    "counting_and_probability": 6,
+    "geometry": 5,
+    "intermediate_algebra": 8,
+    "number_theory": 6,
+    "prealgebra": 10,
+    "precalculus": 3
+  },
+  "files": {
+    "base": {
+      "path": "data/paired_math_v2/rq3_leakage/RQ3_50.jsonl",
+      "sha256": "6127cc11f4d5028f53f4b1a257035287063091b78d4e0af959ce40f2398657a4",
+      "distractor_mode": "random_same_style"
+    },
+    "nearmiss": {
+      "path": "data/paired_math_v2/rq3_leakage/RQ3_50_nearmiss.jsonl",
+      "sha256": "eb0cc546681aef6b5af01fbbf2e32447cd53bf0a878c300168240f769cb6f2a8",
+      "distractor_mode": "near_wrong"
+    },
+    "leakage": {
+      "path": "data/paired_math_v2/rq3_leakage/RQ3_50_leakage.jsonl",
+      "sha256": "a90fbfbb46d16aecb0eed55f24e1d3369f7b4745280856f8af58e66db60c71e0",
+      "probe": "number-masking memorization"
+    }
+  },
+  "endpoints": {
+    "rq1": "B_reason_strict(base) - A_strict(original)",
+    "rq2": "C_reader_v3(base) - B_direct(base)",
+    "rq3_candidate": "B_reason_strict(nearmiss) - B_reason_strict(base)",
+    "leakage": "P(gold answer emitted | numbers masked) -> memorization signal"
+  },
+  "note": "Near-wrong distractors are symbolically perturbed values close to gold. Leakage probe masks every digit run with [NUM]. A genuine solver cannot recover the exact gold value from a number-free stem, so an emitted gold answer is treated as a memorization signal."
+}

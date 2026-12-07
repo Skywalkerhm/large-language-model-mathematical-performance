@@ -1,0 +1,81 @@
+{
+  "name": "ReaderPlus strict 1,000 snapshot",
+  "frozen_at": "2026-10-21 Asia/Shanghai",
+  "files": [
+    {
+      "name": "DEEPSEEK_FLASH_41_TEST_1000.json",
+      "sha256": "f6a95c12c67ca1ad1085d2aa7dbb173577baf015ef5593c4abc77db76ec2c1f8",
+      "bytes": 1958246
+    },
+    {
+      "name": "DEEPSEEK_FLASH_41_TEST_1000.jsonl",
+      "sha256": "1886c4cd2fc2c243d00f931d2c3da0baff6b8af4b53d2fb8e57e419291e2bffb",
+      "bytes": 1042357
+    },
+    {
+      "name": "MATH_TEST_STRICT_1000_LEAKAGE_AUDIT_SCREENSHOT.png",
+      "sha256": "17584daf686eda5e0822dd952a1d1c64f22e0fd39f1205103719e69c0c65b7be",
+      "bytes": 312008
+    },
+    {
+      "name": "MATH_TEST_STRICT_1000_LEAKAGE_AUDIT.html",
+      "sha256": "4424cbc4c4716e580edb7fa9a6f361e4a6430e1cf03609ede98834ec37e4f55b",
+      "bytes": 6789
+    },
+    {
+      "name": "MATH_TEST_STRICT_1000_LEAKAGE_AUDIT.json",
+      "sha256": "f7991c919fead27b759d0894a6c61225966885abf608d5249935a79c847220be",
+      "bytes": 2170
+    },
+    {
+      "name": "math_test_strict_1000_numeric_manifest.json",
+      "sha256": "fc78bc05dc6a06c56ce609d1cf243b6c2f858853dfc83b108640ba0ad14867bf",
+      "bytes": 1574
+    },
+    {
+      "name": "math_test_strict_1000_numeric.jsonl",
+      "sha256": "5b32b939519a94b5c5a9e8880693b99bbd943c63a94d537e4dda4664472b7e46",
+      "bytes": 711900
+    },
+    {
+      "name": "NATIVE_4B_TEST_1000.json",
+      "sha256": "227529d1ab645902f0120785eed57a471b90737b70989e11e925f798b93ce392",
+      "bytes": 1454805
+    },
+    {
+      "name": "NATIVE_4B_TEST_1000.jsonl",
+      "sha256": "699356b1e845cb290d8f81f45e8c657710ceea4060942a61c590211035756c35",
+      "bytes": 706921
+    },
+    {
+      "name": "READERPLUS_TEST_1000_COST.json",
+      "sha256": "7daa8321b98f58bbdaa1c77383ba2879680e95925001aabb90b78998581b15ac",
+      "bytes": 239902
+    },
+    {
+      "name": "READERPLUS_TEST_1000.json",
+      "sha256": "f994bf63d919540247649a19a20b471156a865db5c344d423ca3494fd5240ce1",
+      "bytes": 1883022
+    },
+    {
+      "name": "READERPLUS_TEST_1000.jsonl",
+      "sha256": "9ee11981e8870283bed8f8acd6b02db6e6eef77b6972acff3e611f5ba3178b56",
+      "bytes": 1544217
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_VS_DEEPSEEK41_1000_SCREENSHOT.png",
+      "sha256": "935cfc7dac54f13255fdd6f438ef7cd596910327f9fc1ea1c462cb01f116fbee",
+      "bytes": 542208
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_VS_DEEPSEEK41_1000.html",
+      "sha256": "a29e9f32c7fd69f949282114d894ff1089ac004f5d0324dfdd2fb4609e6adec9",
+      "bytes": 14334
+    },
+    {
+      "name": "THREE_MODEL_TEST_1000_SUMMARY.json",
+      "sha256": "5aac0b3f5ed7b4b332dd84b66d8a669078dcb20fd1cb42f77a686da8703ef433",
+      "bytes": 5260
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "count": 8,
+  "reader_no_analysis_accuracy": 0.875,
+  "reader_with_analysis_accuracy": 0.75,
+  "selected_accuracy": 0.75,
+  "analysis_helped": 0,
+  "analysis_hurt": 1,
+  "solution_has_steps": 2,
+  "solution_has_final": 6,
+  "seconds": 180.392,
+  "native_generated_tokens": 14993,
+  "records": [
+    {
+      "id": "test/algebra/2584.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "analysis": "*   **Function Evaluation**: The core task requires substituting $x = -2$, $x = -1$, and $x = 0$ into the rational function $f(x) = \\frac{3x-2}{x-2}$. Since none of these values equal the domain restriction $x=2$, all three evaluations are defined and valid.\n*   **Arithmetic Calculation**:\n    *   For $f(-2)$: Substitute $",
+      "reader_no_analysis": {
+        "answer_index": 3,
+        "confidence": 0.324525,
+        "margin": 0.015488,
+        "probabilities": [
+          0.185202,
+          0.309037,
+          0.181236,
+          0.324525
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 1,
+        "confidence": 0.286498,
+        "margin": 0.00405,
+        "probabilities": [
+          0.21173,
+          0.286498,
+          0.219323,
+          0.282448
+        ]
+      },
+      "reader_with_analysis_correct": false,
+      "selected": {
+        "answer_index": 1,
+        "confidence": 0.286498,
+        "margin": 0.00405,
+        "probabilities": [
+          0.21173,
+          0.286498,
+          0.219323,
+          0.282448
+        ]
+      },
+      "selected_correct": false,
+      "solution": "To find the value of $f(-2) + f(-1) + f(0)$ for the function $f(x) = \\frac{3x-2}{x-2}$, we evaluate the function at each specified point:\n\n1.  Evaluate $f(-2)$:\n    $$f(-2) = \\frac{3(-2)-2}{-2-2} = \\frac{-6-2}{-4} = \\frac{-8}{-4} = 2$$\n2.  Evaluate $f(-1)$:\n    $$f(-1) = \\frac{3(-1)-2}{-1-2} = \\frac{-3-2}{-3} = \\frac{-5}{-3} = \\frac{5}{3}$$\n3.  Evaluate $f(0)$:\n    $$f(0) = \\frac{3(0)-2}{0-2} = \\frac{-2}{-2} = 1$$\n\nNow, sum the results:\n$$f(-2) + f(-1) + f(0) = 2 + \\frac{5}{3} + 1 = 3 + \\frac{5}{3} = \\frac{9}{3} + \\frac{5}{3} = \\frac{14}{3}$$\n\nThe calculated sum is $\\frac{14}{3}$, which corresponds to option 4. The reader's selection of option 2 ($\\frac{16}{3}$) is incorrect.\n\nFinal answer: 4",
+      "solution_chars": 701,
+      "solution_has_steps": false,
+      "solution_has_final": true,
+      "solution_equation_count": 16,
+      "native_input_tokens": 445,
+      "native_generated_tokens": 435,
+      "solution_final_index": 3,
+      "solution_final_correct": true,
+      "reader_solution_conflict": true
+    },
+    {
+      "id": "test/number_theory/572.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "analysis": "*   **Prime Factorization**: The number 196 can be decomposed into prime factors as $196 = 2^2 \\times 7^2$. This establishes the fundamental building blocks required for divisor counting.\n*   **Divisor Counting Formula**: The total number of positive divisors is calculated by taking the exponents of the prime factors ($2$ and $2$), adding $1$ to each ($2+1$ and",
+      "reader_no_analysis": {
+        "answer_index": 2,
+        "confidence": 0.309719,
+        "margin": 0.00839,
+        "probabilities": [
+          0.131731,
+          0.25722,
+          0.309719,
+          0.301329
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 2,
+        "confidence": 0.410617,
+        "margin": 0.151883,
+        "probabilities": [
+          0.111652,
+          0.218996,
+          0.410617,
+          0.258734
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 2,
+        "confidence": 0.410617,
+        "margin": 0.151883,
+        "probabilities": [
+          0.111652,
+          0.218996,
+          0.410617,
+          0.258734
+        ]
+      },
+      "selected_correct": true,
+      "solution": "1. Perform the prime factorization of 196: $196 = 4 \\times 49 = 2^2 \\times 7^2$.\n2. Identify the exponents of the prime factors: the exponent of 2 is 2, and the exponent of 7 is 2.\n3. Apply the divisor counting formula by adding 1 to each exponent: $(2 + 1) = 3$ and $(2 + 1) = 3$.\n4. Multiply the results of these additions to find the total count: $3 \\times 3 = 9$.\n5. Verify that 9 corresponds to option 3 in the provided list.\n\nFinal answer: 3",
+      "solution_chars": 447,
+      "solution_has_steps": false,
+      "solution_has_final": true,
+      "solution_equation_count": 5,
+      "native_input_tokens": 778,
+      "native_generated_tokens": 687,
+      "solution_final_index": 2,
+      "solution_final_correct": true,
+      "reader_solution_conflict": false
+    },
+    {
+      "id": "test/prealgebra/1622.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "analysis": "*   **Geometric Relationship**: A regular hexagon is composed of six congruent equilateral triangles sharing a common center. The side length of the hexagon is identical to the side length of these constituent equilateral triangles.\n*   **Side Length Calculation**: Since the perimeter of one equilateral triangle is 21 inches and it has three equal sides, the length of a single side is $21 / 3 = 7$ inches.\n*   **",
+      "reader_no_analysis": {
+        "answer_index": 3,
+        "confidence": 0.663377,
+        "margin": 0.47288,
+        "probabilities": [
+          0.044258,
+          0.190497,
+          0.101869,
+          0.663377
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 3,
+        "confidence": 0.833922,
+        "margin": 0.744651,
+        "probabilities": [
+          0.024338,
+          0.05247,
+          0.089271,
+          0.833922
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 3,
+        "confidence": 0.833922,
+        "margin": 0.744651,
+        "probabilities": [
+          0.024338,
+          0.05247,
+          0.089271,
+          0.833922
+        ]
+      },
+      "selected_correct": true,
+      "solution": "Step 1: Determine the side length of the equilateral triangle. Since the perimeter is 21 inches and an equilateral triangle has three equal sides, each side measures $21 \\div 3 = 7$ inches.\nStep 2: Establish the relationship between the triangle and the hexagon. In a regular hexagon divided into six equilateral triangles, the side length of the hexagon is equal to the side length of the triangle (7 inches).\nStep 3: Calculate the perimeter of the regular hexagon. A regular hexagon has six equal sides, so the perimeter is $6 \\times 7$.\nStep 4: Compute the final value. $6 \\times 7 = 42$ inches.\nStep 5: Compare with the options. The calculated value of 42 matches Option 4.\nStep 6: Conclude that the selected answer is correct based on the geometric properties.\n\nFinal answer: 4",
+      "solution_chars": 782,
+      "solution_has_steps": true,
+      "solution_has_final": true,
+      "solution_equation_count": 2,
+      "native_input_tokens": 1174,
+      "native_generated_tokens": 986,
+      "solution_final_index": 3,
+      "solution_final_correct": true,
+      "reader_solution_conflict": false
+    },
+    {
+      "id": "test/number_theory/515.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "analysis": "*   **Algebraic Formulation**: Let the three consecutive integers be $n-1, n, n+1$. Their sum is $(n-1) + n + (n+1) = 3n$. For this sum to be a perfect cube, $3n$ must equal $k^3$ for some integer $k$.\n*   **Divisibility Constraint**: Since $3n = k^3$, the integer $k$",
+      "reader_no_analysis": {
+        "answer_index": 2,
+        "confidence": 0.829377,
+        "margin": 0.743605,
+        "probabilities": [
+          0.036906,
+          0.085772,
+          0.829377,
+          0.047945
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 2,
+        "confidence": 0.609118,
+        "margin": 0.409763,
+        "probabilities": [
+          0.076608,
+          0.199355,
+          0.609118,
+          0.114919
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 2,
+        "confidence": 0.609118,
+        "margin": 0.409763,
+        "probabilities": [
+          0.076608,
+          0.199355,
+          0.609118,
+          0.114919
+        ]
+      },
+      "selected_correct": true,
+      "solution": "To justify the selected answer, we proceed with the following derivation:\n\n1.  **Formulate the Sum**: Let the three consecutive integers be $n-1$, $n$, and $n+1$. Their sum is $(n-1) + n + (n+1) = 3n$.\n2.  **Apply the Perfect Cube Condition**: For the sum to be a perfect cube, we set $3n = k^3$ for some positive integer $k$.\n3.  **Analyze Divisibility**: Since $3$ divides $k^3$, it must also divide $k$. Let $k = 3m$ for some positive integer $m$.\n4.  **Substitute and Simplify**: Substituting $k=3m$ into the equation gives $3n = (3m)^3 = 27m^3$, which simplifies to $n = 9m^2$.\n5.  **Calculate the Target Cube**: The sum is $k^3 = (3m)^3 = 27m^3$. To find the smallest positive perfect cube, we choose the smallest positive integer $m=1$.\n6.  **Determine the Result**: Substituting $m=1$ yields the sum $27(1)^3 = 27$, which corresponds to option 3.\n\nFinal answer: 3",
+      "solution_chars": 871,
+      "solution_has_steps": false,
+      "solution_has_final": true,
+      "solution_equation_count": 12,
+      "native_input_tokens": 1526,
+      "native_generated_tokens": 1379,
+      "solution_final_index": 2,
+      "solution_final_correct": true,
+      "reader_solution_conflict": false
+    },
+    {
+      "id": "test/algebra/2036.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "analysis": "*   **Apply the Distance Formula**: The distance $d$ between two points $(x_1, y_1)$ and $(x_2, y_2)$ is calculated using the formula $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.\n*   **Calculate Coordinate Differences**: Substitute the given coordinates $(2, -6)$ and $(-4, 3)$ to find",
+      "reader_no_analysis": {
+        "answer_index": 2,
+        "confidence": 0.578449,
+        "margin": 0.308112,
+        "probabilities": [
+          0.007252,
+          0.143963,
+          0.578449,
+          0.270337
+        ]
+      },
+      "reader_no_analysis_correct": false,
+      "reader_with_analysis": {
+        "answer_index": 2,
+        "confidence": 0.500619,
+        "margin": 0.203751,
+        "probabilities": [
+          0.012694,
+          0.189818,
+          0.500619,
+          0.296868
+        ]
+      },
+      "reader_with_analysis_correct": false,
+      "selected": {
+        "answer_index": 2,
+        "confidence": 0.500619,
+        "margin": 0.203751,
+        "probabilities": [
+          0.012694,
+          0.189818,
+          0.500619,
+          0.296868
+        ]
+      },
+      "selected_correct": false,
+      "solution": "1.  **Identify Coordinates**: Let $(x_1, y_1) = (2, -6)$ and $(x_2, y_2) = (-4, 3)$.\n2.  **Calculate $\\Delta x$**: $x_2 - x_1 = -4 - 2 = -6$.\n3.  **Calculate $\\Delta y$**: $y_2 - y_1 = 3 - (-6) = 3 + 6 = 9$.\n4.  **Apply Distance Formula**: Substitute these differences into $d = \\sqrt{(\\Delta x)^2 + (\\Delta y)^2}$ to get $d = \\sqrt{(-6)^2 + (9)^2}$.\n5.  **Simplify**: Calculate the squares and sum them: $d = \\sqrt{36 + 81} = \\sqrt{117}$.\n6.  **Reduce Radical**: Factor 117 as $9 \\times 13$, so $\\sqrt{117} = \\sqrt{9 \\cdot 13} = 3\\sqrt{13}$.\n\nSince the calculated distance is $3\\sqrt{13}$ and the reader selected $\\sqrt{55}$, the reader's selection is **incorrect**.\n\nFinal answer: 4",
+      "solution_chars": 684,
+      "solution_has_steps": false,
+      "solution_has_final": true,
+      "solution_equation_count": 13,
+      "native_input_tokens": 1933,
+      "native_generated_tokens": 1763,
+      "solution_final_index": 3,
+      "solution_final_correct": true,
+      "reader_solution_conflict": true
+    },
+    {
+      "id": "test/prealgebra/1139.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "analysis": "*   **Constraint on Operations**: The problem strictly prohibits rearranging the order of the numbers ($2, 3, 4, 5, 1$) or changing the operators ($\\cdot, +$). Only the placement of parentheses to alter the order of operations is permitted.\n*   **Distinct Parenthesization Structures**: For a sequence of 5 numbers, the number of distinct ways to insert parentheses to define the order of operations is given by the Catalan",
+      "reader_no_analysis": {
+        "answer_index": 1,
+        "confidence": 0.646742,
+        "margin": 0.454589,
+        "probabilities": [
+          0.041592,
+          0.646742,
+          0.119513,
+          0.192153
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 1,
+        "confidence": 0.677684,
+        "margin": 0.544255,
+        "probabilities": [
+          0.057204,
+          0.677684,
+          0.131684,
+          0.133428
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 1,
+        "confidence": 0.677684,
+        "margin": 0.544255,
+        "probabilities": [
+          0.057204,
+          0.677684,
+          0.131684,
+          0.133428
+        ]
+      },
+      "selected_correct": true,
+      "solution": "To justify the selected answer of 4, we must determine the number of distinct ways to insert parentheses into the expression $2 \\cdot 3 \\cdot 4 \\cdot 5 + 1$ without rearranging terms or operators.\n\n**Step 1: Identify the structural ambiguity.**\nThe expression contains four multiplication operations and one addition operation at the end. The critical ambiguity lies in whether the addition $+1$ binds only to the last term (5) or to the entire product preceding it.\n- Case A: The addition is performed last, i.e., $(2 \\cdot 3 \\cdot 4 \\cdot 5) + 1$.\n- Case B: The addition is performed earlier, meaning the $+1$ is inside the multiplication, e.g., $2 \\cdot 3 \\cdot 4 \\cdot (5 + 1)$.\n\n**Step 2: Analyze Case A (Addition at the very end).**\nThe structure is $X + 1$, where $X = 2 \\cdot 3 \\cdot 4 \\cdot 5$.\nSince the addition is outside the product, the grouping of $2, 3, 4, 5$ does not affect the final result due to the associative property of multiplication. However, the problem asks for the number of values *obtained* by inserting parentheses. Usually, in such combinatorial problems regarding \"values obtained,\" we look for distinct *evaluations* or distinct *groupings* that might yield different results.\nLet's re-evaluate the standard interpretation: We are looking for distinct values resulting from all valid parenthesizations.\n- Structure 1: $(2 \\cdot 3 \\cdot 4 \\cdot 5) + 1 = 120 + 1 = 121$.\nAny other parenthesization that keeps the $+1$ at the end (e.g., $((2 \\cdot 3) \\cdot (4 \\cdot 5)) + 1$) will still result in $121$ because multiplication is associative. So, from Case A, we get **1 distinct value** ($121$).\n\n**Step 3: Analyze Case B (Addition inside the product).**\nHere, the $+1$ must be grouped with $5$ before multiplying by $4$. The structure must be of the form $2 \\cdot 3 \\cdot 4 \\cdot (5 + 1)$.\n- Structure 2: $2 \\cdot 3 \\cdot 4 \\cdot (5 + 1) = 2 \\cdot 3 \\cdot 4 \\cdot 6 = 144$.\nCould the addition happen earlier? No, because $5+1$ is the only addition. If we try $2 \\cdot (3 \\cdot 4 \\cdot 5 + 1)$, that is actually Case A evaluated differently (value 121).\nWhat if we group $5+1$ but the multiplication order changes? The problem forbids rearranging terms. The only way to include $+1$ in the product is to group $(5+1)$.\nSo, we have:\n- $2 \\cdot 3 \\cdot 4 \\cdot (5+1) = 144$.\n- $2 \\cdot (3 \\cdot 4) \\cdot (5+1) = 144$ (Same value).\n- $(2 \\cdot 3) \\cdot 4 \\cdot (5+1) = 144$ (Same value).\nAll these yield **1 distinct value** ($144$",
+      "solution_chars": 2460,
+      "solution_has_steps": true,
+      "solution_has_final": false,
+      "solution_equation_count": 8,
+      "native_input_tokens": 2540,
+      "native_generated_tokens": 2627,
+      "solution_final_index": null,
+      "solution_final_correct": false,
+      "reader_solution_conflict": false
+    },
+    {
+      "id": "test/number_theory/1032.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "analysis": "*   **Divisibility by 30 Requirements**: To be a multiple of 30, a number must simultaneously be divisible by 3 and 10. Divisibility by 10 requires the number to end in the digit 0. Divisibility by 3 requires the sum of its digits to be a multiple of 3.\n*   **Digit Constraint Analysis**: The problem restricts the available digits to only $\\{0, 2",
+      "reader_no_analysis": {
+        "answer_index": 0,
+        "confidence": 0.90794,
+        "margin": 0.852525,
+        "probabilities": [
+          0.90794,
+          0.014297,
+          0.022349,
+          0.055414
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 0,
+        "confidence": 0.883392,
+        "margin": 0.828939,
+        "probabilities": [
+          0.883392,
+          0.034438,
+          0.027716,
+          0.054453
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 0,
+        "confidence": 0.883392,
+        "margin": 0.828939,
+        "probabilities": [
+          0.883392,
+          0.034438,
+          0.027716,
+          0.054453
+        ]
+      },
+      "selected_correct": true,
+      "solution": "1. **Divisibility by 10**: A number is divisible by 10 if and only if its last digit is 0. Among the options, only $2220$ ends in 0.\n2. **Divisibility by 3**: A number is divisible by 3 if and only if the sum of its digits is a multiple of 3. Calculating the sum for $2220$: $2 + 2 + 2 + 0 = 6$. Since 6 is a multiple of 3, $2220$ is divisible by 3.\n3. **Digit Constraint Verification**: The problem restricts digits to $\\{0, 2\\}$. The number $2220$ consists exclusively of the digits 2 and 0, satisfying this condition.\n4. **Multiple of 30**: Since $2220$ is divisible by both 10 and 3, it is divisible by $\\text{lcm}(10, 3) = 30$.\n5. **Minimality Check**: The smallest positive multiple of 30 composed of $\\{0, 2\\}$ must have at least two digits (since a single non-zero digit cannot be divisible by 10). The smallest such candidates are $20$ (sum=2, no) and $220$ (sum=4, no). The next candidate $200$ (sum=2, no), $202$ (ends in 2, no). $2200$ (sum=4, no). $2220$ (sum=6, yes) is the first valid number found in ascending order.\n6. **Conclusion**: $2220$ is the least positive integer multiple of 30 using only digits 0 and 2.\n\nFinal answer: 1",
+      "solution_chars": 1147,
+      "solution_has_steps": false,
+      "solution_has_final": true,
+      "solution_equation_count": 7,
+      "native_input_tokens": 2922,
+      "native_generated_tokens": 3126,
+      "solution_final_index": 0,
+      "solution_final_correct": true,
+      "reader_solution_conflict": false
+    },
+    {
+      "id": "test/intermediate_algebra/1197.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "analysis": "*   **Constraint Analysis**: The function $f(n) = \\frac{n}{n^2 - 1}$ is undefined at $n=1$ and $n=-1$. The given data points are for $n \\in \\{2, 3, 4, 5, 6, 7\\}$, which avoids these singularities. However, the polynomial $p(x)$ must be defined at $x=8$, and the relationship between",
+      "reader_no_analysis": {
+        "answer_index": 3,
+        "confidence": 0.435677,
+        "margin": 0.168204,
+        "probabilities": [
+          0.090645,
+          0.206205,
+          0.267473,
+          0.435677
+        ]
+      },
+      "reader_no_analysis_correct": true,
+      "reader_with_analysis": {
+        "answer_index": 3,
+        "confidence": 0.412262,
+        "margin": 0.145618,
+        "probabilities": [
+          0.143499,
+          0.177595,
+          0.266644,
+          0.412262
+        ]
+      },
+      "reader_with_analysis_correct": true,
+      "selected": {
+        "answer_index": 3,
+        "confidence": 0.412262,
+        "margin": 0.145618,
+        "probabilities": [
+          0.143499,
+          0.177595,
+          0.266644,
+          0.412262
+        ]
+      },
+      "selected_correct": true,
+      "solution": "To justify the selected answer $\\frac{3}{56}$, we construct a polynomial that vanishes at the known data points and use it to evaluate $p(8)$.\n\n1.  **Define the auxiliary polynomial**: Consider the function $Q(x) = (x^2 - 1)p(x) - x$. Since $p(x)$ is a polynomial of degree 5, the term $(x^2 - 1)p(x)$ has degree 7, making $Q(x)$ a polynomial of degree 7.\n\n2.  **Identize the roots**: For $n \\in \\{2, 3, 4, 5, 6, 7\\}$, we have $p(n) = \\frac{n}{n^2 - 1}$, which implies $(n^2 - 1)p(n) - n = 0$. Thus, $Q(x)$ has roots at $x = 2, 3, 4, 5, 6, 7$.\n\n3.  **Incorporate the singularities**: Note that if $x = 1$ or $x = -1$, the original expression $\\frac{x}{x^2-1}$ is undefined. However, $p(x)$ is a polynomial and thus finite at $x = \\pm 1$. Substituting $x = 1$ into $Q(x)$ gives $Q(1) = (1-1)p(1) - 1 = -1$. Similarly, $Q(-1) = (-1)^2 - 1)p(-1) - (-1) = 1$. Neither is zero, so these are not roots.\n\n4.  **Construct the full polynomial**: Since $Q(x)$ is degree 7 and has 6 known roots, it can be written as $Q(x) = (x-2)(x-3)(x-4)(x-5)(x-6)(x-7)(x-r)$. To determine the linear factor $(x-r)$, we observe the behavior near the singularities. Specifically, consider the limit or the structure required to match the degree. A more direct approach is to note that $Q(x)$ must vanish for the 6 points. Let's assume the form $Q(x) = C(x-2)(x-3)(x-4)(x-5)(x-6)(x-7)(x-a)$. We need another condition.\n    Actually, let's reconsider the degree. $p(x)$ is degree 5. $Q(x) = (x^2-1)p(x) - x$ is degree 7. It has 6 roots. This implies one more root or a specific structure.\n    Let's try a different construction: Let $R(x) = (x^2-1)p(x) - x$. $R(x)$ has roots $2,3,4,5,6,7$.\n    Consider the value at $x=1$: $R(1) = -1$.\n    Consider the value at $x=-1$: $R(-1) = (-1)^2-1)p(-1) - (-1) = 1$.\n    This doesn't immediately give a 7th root. Let's look at the options. The answer is likely derived from evaluating at $x=8$.\n    Let's define $S(x) = (x^2-1)p(x) - x$. The roots are $2,3,4,5,6,7$.\n    Since $p(x)$ is degree 5, $S(x)$ is degree 7. The coefficient of $x",
+      "solution_chars": 2051,
+      "solution_has_steps": false,
+      "solution_has_final": false,
+      "solution_equation_count": 23,
+      "native_input_tokens": 3391,
+      "native_generated_tokens": 3990,
+      "solution_final_index": null,
+      "solution_final_correct": false,
+      "reader_solution_conflict": false
+    }
+  ],
+  "note": "Native generates decision basis -> Reader selects -> Native writes derivation. No external tools; gold only for evaluation.",
+  "analysis": {
+    "parsed_final": 6,
+    "solution_final_correct": 6,
+    "conflicts": 2,
+    "native_corrected_reader": 2,
+    "count": 8
+  }
+}

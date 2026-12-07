@@ -1,0 +1,1135 @@
+{
+  "date": "2026-10-27",
+  "task": "Reader no-correct-option gate",
+  "summary": {
+    "count": 39,
+    "records": 78,
+    "auc": 0.33,
+    "best_thresholds": [
+      {
+        "threshold": 0.8,
+        "has_correct_option_kept": 4,
+        "no_correct_option_abstained": 37,
+        "balanced_accuracy": 0.5256
+      },
+      {
+        "threshold": 0.9,
+        "has_correct_option_kept": 2,
+        "no_correct_option_abstained": 39,
+        "balanced_accuracy": 0.5256
+      },
+      {
+        "threshold": 0.75,
+        "has_correct_option_kept": 4,
+        "no_correct_option_abstained": 36,
+        "balanced_accuracy": 0.5128
+      },
+      {
+        "threshold": 0.85,
+        "has_correct_option_kept": 3,
+        "no_correct_option_abstained": 37,
+        "balanced_accuracy": 0.5128
+      },
+      {
+        "threshold": 0.0,
+        "has_correct_option_kept": 39,
+        "no_correct_option_abstained": 0,
+        "balanced_accuracy": 0.5
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1716",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5712975859642029,
+      "margin": 0.30326876044273376,
+      "probabilities": [
+        0.2680288255214691,
+        0.12917305529117584,
+        0.03150051087141037,
+        0.5712975859642029
+      ],
+      "seconds": 1.1152
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1716",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.45551660656929016,
+      "margin": 0.15742391347885132,
+      "probabilities": [
+        0.0640936866402626,
+        0.45551660656929016,
+        0.29809269309043884,
+        0.1822969913482666
+      ],
+      "seconds": 0.7814
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1968",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.6082514524459839,
+      "margin": 0.3590221107006073,
+      "probabilities": [
+        0.6082514524459839,
+        0.053402598947286606,
+        0.2492293417453766,
+        0.08911658823490143
+      ],
+      "seconds": 0.875
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1968",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.536735475063324,
+      "margin": 0.1676732301712036,
+      "probabilities": [
+        0.05163159966468811,
+        0.36906224489212036,
+        0.042570676654577255,
+        0.536735475063324
+      ],
+      "seconds": 0.8695
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1977",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.4779813885688782,
+      "margin": 0.10599708557128906,
+      "probabilities": [
+        0.050718456506729126,
+        0.3719843029975891,
+        0.4779813885688782,
+        0.09931585192680359
+      ],
+      "seconds": 0.8898
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/1977",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6394688487052917,
+      "margin": 0.4744386523962021,
+      "probabilities": [
+        0.03245124965906143,
+        0.6394688487052917,
+        0.16503019630908966,
+        0.16304974257946014
+      ],
+      "seconds": 0.8818
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2281",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.35263168811798096,
+      "margin": 0.09202486276626587,
+      "probabilities": [
+        0.25702980160713196,
+        0.2606068253517151,
+        0.1297316700220108,
+        0.35263168811798096
+      ],
+      "seconds": 0.7609
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2281",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5427742004394531,
+      "margin": 0.29524996876716614,
+      "probabilities": [
+        0.09005716443061829,
+        0.247524231672287,
+        0.5427742004394531,
+        0.1196444034576416
+      ],
+      "seconds": 0.7453
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2352",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5005443096160889,
+      "margin": 0.06823068857192993,
+      "probabilities": [
+        0.029610879719257355,
+        0.43231362104415894,
+        0.5005443096160889,
+        0.03753123804926872
+      ],
+      "seconds": 0.737
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2352",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.4935435652732849,
+      "margin": 0.030360490083694458,
+      "probabilities": [
+        0.021760502830147743,
+        0.4935435652732849,
+        0.021512839943170547,
+        0.46318307518959045
+      ],
+      "seconds": 0.7497
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2466",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.6637886166572571,
+      "margin": 0.43659549951553345,
+      "probabilities": [
+        0.06730478256940842,
+        0.22719311714172363,
+        0.6637886166572571,
+        0.04171342775225639
+      ],
+      "seconds": 0.7532
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2466",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.47900083661079407,
+      "margin": 0.10907554626464844,
+      "probabilities": [
+        0.47900083661079407,
+        0.06588631123304367,
+        0.36992529034614563,
+        0.08518753945827484
+      ],
+      "seconds": 0.7534
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2494",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.9467573165893555,
+      "margin": 0.9269119072705507,
+      "probabilities": [
+        0.016932008787989616,
+        0.01646527647972107,
+        0.01984540931880474,
+        0.9467573165893555
+      ],
+      "seconds": 0.7731
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2494",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5782759189605713,
+      "margin": 0.3154442012310028,
+      "probabilities": [
+        0.5782759189605713,
+        0.13927075266838074,
+        0.2628317177295685,
+        0.019621575251221657
+      ],
+      "seconds": 0.7826
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2520",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.8235957026481628,
+      "margin": 0.7340486869215965,
+      "probabilities": [
+        0.05739063024520874,
+        0.08954701572656631,
+        0.8235957026481628,
+        0.029466640204191208
+      ],
+      "seconds": 0.7566
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2520",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5889835357666016,
+      "margin": 0.39430633187294006,
+      "probabilities": [
+        0.5889835357666016,
+        0.133052259683609,
+        0.0832870602607727,
+        0.1946772038936615
+      ],
+      "seconds": 0.7469
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2522",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.47025373578071594,
+      "margin": 0.17670324444770813,
+      "probabilities": [
+        0.2935504913330078,
+        0.02908804453909397,
+        0.2071077823638916,
+        0.47025373578071594
+      ],
+      "seconds": 0.8061
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2522",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.7159461975097656,
+      "margin": 0.4752007871866226,
+      "probabilities": [
+        0.027195753529667854,
+        0.01611263118684292,
+        0.7159461975097656,
+        0.240745410323143
+      ],
+      "seconds": 0.7979
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2548",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3367452621459961,
+      "margin": 0.08394747972488403,
+      "probabilities": [
+        0.25279778242111206,
+        0.18470151722431183,
+        0.2257554680109024,
+        0.3367452621459961
+      ],
+      "seconds": 0.7443
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2548",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5410585403442383,
+      "margin": 0.2995207607746124,
+      "probabilities": [
+        0.1681772619485855,
+        0.24153777956962585,
+        0.5410585403442383,
+        0.049226365983486176
+      ],
+      "seconds": 0.7548
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2571",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3065970540046692,
+      "margin": 0.044911205768585205,
+      "probabilities": [
+        0.19340960681438446,
+        0.3065970540046692,
+        0.23830744624137878,
+        0.261685848236084
+      ],
+      "seconds": 0.7626
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2571",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.35037028789520264,
+      "margin": 0.008105754852294922,
+      "probabilities": [
+        0.3422645330429077,
+        0.1817721277475357,
+        0.12559305131435394,
+        0.35037028789520264
+      ],
+      "seconds": 0.749
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2582",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.43360239267349243,
+      "margin": 0.04714745283126831,
+      "probabilities": [
+        0.17214706540107727,
+        0.43360239267349243,
+        0.3864549398422241,
+        0.007795610465109348
+      ],
+      "seconds": 0.7446
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2582",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.770430326461792,
+      "margin": 0.62738236784935,
+      "probabilities": [
+        0.03915992006659508,
+        0.14304795861244202,
+        0.770430326461792,
+        0.047361813485622406
+      ],
+      "seconds": 0.7464
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2602",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.9029858708381653,
+      "margin": 0.8572291657328606,
+      "probabilities": [
+        0.026691678911447525,
+        0.9029858708381653,
+        0.024565789848566055,
+        0.04575670510530472
+      ],
+      "seconds": 0.7763
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2602",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.8845200538635254,
+      "margin": 0.8059707805514336,
+      "probabilities": [
+        0.07854927331209183,
+        0.021437853574752808,
+        0.8845200538635254,
+        0.01549290306866169
+      ],
+      "seconds": 0.787
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2610",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.4094465672969818,
+      "margin": 0.1750100553035736,
+      "probabilities": [
+        0.14958487451076508,
+        0.2344365119934082,
+        0.20653201639652252,
+        0.4094465672969818
+      ],
+      "seconds": 0.7593
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2610",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.40776824951171875,
+      "margin": 0.030055493116378784,
+      "probabilities": [
+        0.40776824951171875,
+        0.37771275639533997,
+        0.0225398950278759,
+        0.1919790506362915
+      ],
+      "seconds": 0.7545
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2651",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.2856164872646332,
+      "margin": 0.038215771317481995,
+      "probabilities": [
+        0.2306135594844818,
+        0.2856164872646332,
+        0.24740071594715118,
+        0.23636922240257263
+      ],
+      "seconds": 0.756
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2651",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.288364440202713,
+      "margin": 0.021987944841384888,
+      "probabilities": [
+        0.21120718121528625,
+        0.288364440202713,
+        0.2663764953613281,
+        0.2340518832206726
+      ],
+      "seconds": 0.7507
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2654",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3681994676589966,
+      "margin": 0.11324349045753479,
+      "probabilities": [
+        0.25439175963401794,
+        0.3681994676589966,
+        0.2549559772014618,
+        0.1224527657032013
+      ],
+      "seconds": 0.7472
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2654",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6593068242073059,
+      "margin": 0.41652366518974304,
+      "probabilities": [
+        0.6593068242073059,
+        0.04434710741043091,
+        0.05356288328766823,
+        0.24278315901756287
+      ],
+      "seconds": 0.7683
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2656",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.7354038953781128,
+      "margin": 0.5927305817604065,
+      "probabilities": [
+        0.7354038953781128,
+        0.06998765468597412,
+        0.1426733136177063,
+        0.05193505808711052
+      ],
+      "seconds": 0.7348
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2656",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6060018539428711,
+      "margin": 0.3195604681968689,
+      "probabilities": [
+        0.057507168501615524,
+        0.6060018539428711,
+        0.2864413857460022,
+        0.05004965886473656
+      ],
+      "seconds": 0.7554
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2661",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.30364513397216797,
+      "margin": 0.02686026692390442,
+      "probabilities": [
+        0.14957958459854126,
+        0.27678486704826355,
+        0.30364513397216797,
+        0.26999038457870483
+      ],
+      "seconds": 0.7654
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2661",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5252102613449097,
+      "margin": 0.27454379200935364,
+      "probabilities": [
+        0.5252102613449097,
+        0.2150324285030365,
+        0.009090815670788288,
+        0.25066646933555603
+      ],
+      "seconds": 0.7679
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2668",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.4012985825538635,
+      "margin": 0.13776284456253052,
+      "probabilities": [
+        0.1735774576663971,
+        0.4012985825538635,
+        0.16158822178840637,
+        0.263535737991333
+      ],
+      "seconds": 0.7452
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2668",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5866870284080505,
+      "margin": 0.21001452207565308,
+      "probabilities": [
+        0.37667250633239746,
+        0.025201179087162018,
+        0.01143927313387394,
+        0.5866870284080505
+      ],
+      "seconds": 0.7554
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2674",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5494746565818787,
+      "margin": 0.29187044501304626,
+      "probabilities": [
+        0.5494746565818787,
+        0.01747562177479267,
+        0.175445556640625,
+        0.2576042115688324
+      ],
+      "seconds": 0.7512
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2674",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.41489312052726746,
+      "margin": 0.0784057080745697,
+      "probabilities": [
+        0.33648741245269775,
+        0.23442384600639343,
+        0.41489312052726746,
+        0.014195599593222141
+      ],
+      "seconds": 0.7495
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2727",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3051462471485138,
+      "margin": 0.06631790101528168,
+      "probabilities": [
+        0.2213851511478424,
+        0.2346402406692505,
+        0.3051462471485138,
+        0.23882834613323212
+      ],
+      "seconds": 0.7547
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2727",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.38479214906692505,
+      "margin": 0.08563745021820068,
+      "probabilities": [
+        0.29915469884872437,
+        0.38479214906692505,
+        0.09753184765577316,
+        0.21852126717567444
+      ],
+      "seconds": 0.7562
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2733",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3308503031730652,
+      "margin": 0.04605358839035034,
+      "probabilities": [
+        0.2054782211780548,
+        0.28479671478271484,
+        0.3308503031730652,
+        0.17887471616268158
+      ],
+      "seconds": 0.7602
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2733",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6372102499008179,
+      "margin": 0.44969186186790466,
+      "probabilities": [
+        0.6372102499008179,
+        0.1573089361190796,
+        0.1875183880329132,
+        0.017962435260415077
+      ],
+      "seconds": 0.7425
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2736",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5186417102813721,
+      "margin": 0.25618481636047363,
+      "probabilities": [
+        0.5186417102813721,
+        0.26245689392089844,
+        0.09870918840169907,
+        0.12019219994544983
+      ],
+      "seconds": 0.7321
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2736",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6268630623817444,
+      "margin": 0.4212108552455902,
+      "probabilities": [
+        0.20565220713615417,
+        0.055853329598903656,
+        0.11163140833377838,
+        0.6268630623817444
+      ],
+      "seconds": 0.7327
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2764",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3250555396080017,
+      "margin": 0.010882258415222168,
+      "probabilities": [
+        0.21238353848457336,
+        0.3250555396080017,
+        0.31417328119277954,
+        0.148387610912323
+      ],
+      "seconds": 0.7349
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2764",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.43590599298477173,
+      "margin": 0.14535796642303467,
+      "probabilities": [
+        0.29054802656173706,
+        0.19996978342533112,
+        0.43590599298477173,
+        0.07357624173164368
+      ],
+      "seconds": 0.7424
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2780",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5898158550262451,
+      "margin": 0.19705092906951904,
+      "probabilities": [
+        0.011708337813615799,
+        0.005710897035896778,
+        0.5898158550262451,
+        0.3927649259567261
+      ],
+      "seconds": 0.763
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2780",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6168516278266907,
+      "margin": 0.27965715527534485,
+      "probabilities": [
+        0.3371944725513458,
+        0.023708397522568703,
+        0.6168516278266907,
+        0.022245537489652634
+      ],
+      "seconds": 0.7503
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2817",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.2957128584384918,
+      "margin": 0.022481709718704224,
+      "probabilities": [
+        0.17201495170593262,
+        0.25904107093811035,
+        0.2732311487197876,
+        0.2957128584384918
+      ],
+      "seconds": 0.7697
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2817",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5610212087631226,
+      "margin": 0.13732436299324036,
+      "probabilities": [
+        0.5610212087631226,
+        0.006339291110634804,
+        0.4236968457698822,
+        0.008942663669586182
+      ],
+      "seconds": 0.7676
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2834",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.36751073598861694,
+      "margin": 0.06322422623634338,
+      "probabilities": [
+        0.30428650975227356,
+        0.08275128155946732,
+        0.2454514503479004,
+        0.36751073598861694
+      ],
+      "seconds": 0.7744
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2834",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.4874908924102783,
+      "margin": 0.28130748867988586,
+      "probabilities": [
+        0.19362813234329224,
+        0.20618340373039246,
+        0.1126975566148758,
+        0.4874908924102783
+      ],
+      "seconds": 0.7755
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2841",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.4915817975997925,
+      "margin": 0.21729061007499695,
+      "probabilities": [
+        0.4915817975997925,
+        0.27429118752479553,
+        0.10482528805732727,
+        0.12930171191692352
+      ],
+      "seconds": 0.7514
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2841",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5042611956596375,
+      "margin": 0.16514146327972412,
+      "probabilities": [
+        0.04194977506995201,
+        0.33911973237991333,
+        0.11466926336288452,
+        0.5042611956596375
+      ],
+      "seconds": 0.7377
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2846",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3287995755672455,
+      "margin": 0.09274232387542725,
+      "probabilities": [
+        0.3287995755672455,
+        0.22978483140468597,
+        0.23605725169181824,
+        0.20535841584205627
+      ],
+      "seconds": 0.7555
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2846",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.4013911485671997,
+      "margin": 0.0842391848564148,
+      "probabilities": [
+        0.26216867566108704,
+        0.4013911485671997,
+        0.3171519637107849,
+        0.01928817294538021
+      ],
+      "seconds": 0.7379
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2847",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3778994679450989,
+      "margin": 0.1073722243309021,
+      "probabilities": [
+        0.13869212567806244,
+        0.2128811925649643,
+        0.2705272436141968,
+        0.3778994679450989
+      ],
+      "seconds": 0.7237
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2847",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5186851024627686,
+      "margin": 0.057216256856918335,
+      "probabilities": [
+        0.010165838524699211,
+        0.4614688456058502,
+        0.009680177085101604,
+        0.5186851024627686
+      ],
+      "seconds": 0.7346
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2892",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3602585792541504,
+      "margin": 0.007808089256286621,
+      "probabilities": [
+        0.3602585792541504,
+        0.35245048999786377,
+        0.012666811235249043,
+        0.2746241092681885
+      ],
+      "seconds": 0.7132
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2892",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.6007341742515564,
+      "margin": 0.2699083089828491,
+      "probabilities": [
+        0.017467021942138672,
+        0.6007341742515564,
+        0.05097294971346855,
+        0.3308258652687073
+      ],
+      "seconds": 0.72
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2914",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.8736549615859985,
+      "margin": 0.8013041168451309,
+      "probabilities": [
+        0.07235084474086761,
+        0.02323591336607933,
+        0.03075830452144146,
+        0.8736549615859985
+      ],
+      "seconds": 0.7392
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2914",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.7043296098709106,
+      "margin": 0.48876385390758514,
+      "probabilities": [
+        0.2155657559633255,
+        0.07117229700088501,
+        0.7043296098709106,
+        0.00893233623355627
+      ],
+      "seconds": 0.7542
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2949",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.29793062806129456,
+      "margin": 0.04727679491043091,
+      "probabilities": [
+        0.24664989113807678,
+        0.2047656774520874,
+        0.25065383315086365,
+        0.29793062806129456
+      ],
+      "seconds": 0.7233
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2949",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.4415913224220276,
+      "margin": 0.13718903064727783,
+      "probabilities": [
+        0.30440229177474976,
+        0.026013437658548355,
+        0.2279929220676422,
+        0.4415913224220276
+      ],
+      "seconds": 0.7295
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2960",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.6069476008415222,
+      "margin": 0.28604117035865784,
+      "probabilities": [
+        0.014814045280218124,
+        0.05733194202184677,
+        0.3209064304828644,
+        0.6069476008415222
+      ],
+      "seconds": 0.7232
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2960",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.8627933859825134,
+      "margin": 0.8011596910655499,
+      "probabilities": [
+        0.06163369491696358,
+        0.8627933859825134,
+        0.018002234399318695,
+        0.05757073312997818
+      ],
+      "seconds": 0.7305
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2988",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.27243879437446594,
+      "margin": 0.010823428630828857,
+      "probabilities": [
+        0.22478553652763367,
+        0.2616153657436371,
+        0.27243879437446594,
+        0.2411603033542633
+      ],
+      "seconds": 0.7377
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/2988",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.37617430090904236,
+      "margin": 0.07944133877754211,
+      "probabilities": [
+        0.37617430090904236,
+        0.20334231853485107,
+        0.29673296213150024,
+        0.12375041097402573
+      ],
+      "seconds": 0.7472
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3025",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.4758085012435913,
+      "margin": 0.21872147917747498,
+      "probabilities": [
+        0.013691909611225128,
+        0.4758085012435913,
+        0.25708702206611633,
+        0.2534126341342926
+      ],
+      "seconds": 0.776
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3025",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5302110314369202,
+      "margin": 0.2846055030822754,
+      "probabilities": [
+        0.24560552835464478,
+        0.20904572308063507,
+        0.015137692913413048,
+        0.5302110314369202
+      ],
+      "seconds": 0.7709
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3026",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.3552914261817932,
+      "margin": 0.07080352306365967,
+      "probabilities": [
+        0.23170655965805054,
+        0.28448790311813354,
+        0.3552914261817932,
+        0.1285140961408615
+      ],
+      "seconds": 0.7496
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3026",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.5033016204833984,
+      "margin": 0.2650000751018524,
+      "probabilities": [
+        0.02967817150056362,
+        0.5033016204833984,
+        0.23830154538154602,
+        0.22871863842010498
+      ],
+      "seconds": 0.7513
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3042",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5201031565666199,
+      "margin": 0.23746433854103088,
+      "probabilities": [
+        0.5201031565666199,
+        0.282638818025589,
+        0.01996859535574913,
+        0.17728939652442932
+      ],
+      "seconds": 0.7417
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3042",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.37208905816078186,
+      "margin": 0.01055896282196045,
+      "probabilities": [
+        0.25452959537506104,
+        0.011851274408400059,
+        0.37208905816078186,
+        0.3615300953388214
+      ],
+      "seconds": 0.7428
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3097",
+      "label": 1,
+      "condition": "has_correct_option",
+      "max_probability": 0.5190855860710144,
+      "margin": 0.06218108534812927,
+      "probabilities": [
+        0.015152509324252605,
+        0.5190855860710144,
+        0.45690450072288513,
+        0.008857394568622112
+      ],
+      "seconds": 0.7474
+    },
+    {
+      "id": "olympiadbench/OE_TO_maths_en_COMP/3097",
+      "label": 0,
+      "condition": "no_correct_option",
+      "max_probability": 0.7159326076507568,
+      "margin": 0.47016294300556183,
+      "probabilities": [
+        0.014391105622053146,
+        0.023906635120511055,
+        0.7159326076507568,
+        0.245769664645195
+      ],
+      "seconds": 0.7434
+    }
+  ]
+}

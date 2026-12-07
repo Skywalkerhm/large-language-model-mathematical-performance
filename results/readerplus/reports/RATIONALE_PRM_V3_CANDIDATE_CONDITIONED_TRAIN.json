@@ -1,0 +1,305 @@
+{
+  "selected_epoch": 27,
+  "train": {
+    "count": 196,
+    "accuracy": 0.8367347121238708,
+    "auc": 0.9483548521449396,
+    "bce": 0.33488377928733826,
+    "positive_mean": 0.4945841133594513,
+    "negative_mean": 0.16552814841270447
+  },
+  "validation": {
+    "count": 44,
+    "accuracy": 0.7954545617103577,
+    "auc": 0.7768595041322314,
+    "bce": 0.4809262454509735,
+    "positive_mean": 0.3748176395893097,
+    "negative_mean": 0.20997411012649536
+  },
+  "validation_group": {
+    "questions": 11,
+    "prm_selection_accuracy": 0.6363636363636364,
+    "verdict_selection_accuracy": 0.6363636363636364
+  },
+  "train_group": {
+    "questions": 49,
+    "prm_selection_accuracy": 0.9183673469387755,
+    "verdict_selection_accuracy": 0.9183673469387755
+  },
+  "curve": [
+    {
+      "epoch": 1,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.5068870523415978,
+      "bce": 0.5863829851150513,
+      "positive_mean": 0.3512973487377167,
+      "negative_mean": 0.3514866828918457
+    },
+    {
+      "epoch": 2,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.5757575757575758,
+      "bce": 0.5618720650672913,
+      "positive_mean": 0.2688066065311432,
+      "negative_mean": 0.26725637912750244
+    },
+    {
+      "epoch": 3,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6143250688705234,
+      "bce": 0.5599011182785034,
+      "positive_mean": 0.26443901658058167,
+      "negative_mean": 0.26130953431129456
+    },
+    {
+      "epoch": 4,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.696969696969697,
+      "bce": 0.5590200424194336,
+      "positive_mean": 0.22256864607334137,
+      "negative_mean": 0.2164890021085739
+    },
+    {
+      "epoch": 5,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.743801652892562,
+      "bce": 0.5531143546104431,
+      "positive_mean": 0.25607365369796753,
+      "negative_mean": 0.24628107249736786
+    },
+    {
+      "epoch": 6,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.7878787878787878,
+      "bce": 0.5523220300674438,
+      "positive_mean": 0.28111571073532104,
+      "negative_mean": 0.2685023248195648
+    },
+    {
+      "epoch": 7,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.721763085399449,
+      "bce": 0.5585952401161194,
+      "positive_mean": 0.20229844748973846,
+      "negative_mean": 0.18948447704315186
+    },
+    {
+      "epoch": 8,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.699724517906336,
+      "bce": 0.5471851825714111,
+      "positive_mean": 0.2978278398513794,
+      "negative_mean": 0.2758619785308838
+    },
+    {
+      "epoch": 9,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6804407713498623,
+      "bce": 0.5439127087593079,
+      "positive_mean": 0.2754025161266327,
+      "negative_mean": 0.25259116291999817
+    },
+    {
+      "epoch": 10,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6556473829201102,
+      "bce": 0.5429370403289795,
+      "positive_mean": 0.25659075379371643,
+      "negative_mean": 0.2333582043647766
+    },
+    {
+      "epoch": 11,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6446280991735537,
+      "bce": 0.5657801628112793,
+      "positive_mean": 0.17923051118850708,
+      "negative_mean": 0.1603638380765915
+    },
+    {
+      "epoch": 12,
+      "count": 44,
+      "accuracy": 0.7272727489471436,
+      "auc": 0.7382920110192838,
+      "bce": 0.5645167231559753,
+      "positive_mean": 0.4102592468261719,
+      "negative_mean": 0.36165302991867065
+    },
+    {
+      "epoch": 13,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6776859504132231,
+      "bce": 0.5441781878471375,
+      "positive_mean": 0.2134230136871338,
+      "negative_mean": 0.18162505328655243
+    },
+    {
+      "epoch": 14,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.743801652892562,
+      "bce": 0.5214189887046814,
+      "positive_mean": 0.29613855481147766,
+      "negative_mean": 0.2441103607416153
+    },
+    {
+      "epoch": 15,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.7300275482093664,
+      "bce": 0.5165426731109619,
+      "positive_mean": 0.292615681886673,
+      "negative_mean": 0.23219561576843262
+    },
+    {
+      "epoch": 16,
+      "count": 44,
+      "accuracy": 0.7727272510528564,
+      "auc": 0.71900826446281,
+      "bce": 0.5378192067146301,
+      "positive_mean": 0.4042779207229614,
+      "negative_mean": 0.32880687713623047
+    },
+    {
+      "epoch": 17,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6776859504132231,
+      "bce": 0.5254115462303162,
+      "positive_mean": 0.2531287968158722,
+      "negative_mean": 0.19311846792697906
+    },
+    {
+      "epoch": 18,
+      "count": 44,
+      "accuracy": 0.7954545617103577,
+      "auc": 0.6721763085399449,
+      "bce": 0.5371350646018982,
+      "positive_mean": 0.3867170214653015,
+      "negative_mean": 0.3050178289413452
+    },
+    {
+      "epoch": 19,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.6611570247933884,
+      "bce": 0.5230234861373901,
+      "positive_mean": 0.26557430624961853,
+      "negative_mean": 0.19686594605445862
+    },
+    {
+      "epoch": 20,
+      "count": 44,
+      "accuracy": 0.8181818127632141,
+      "auc": 0.721763085399449,
+      "bce": 0.517742395401001,
+      "positive_mean": 0.39836037158966064,
+      "negative_mean": 0.29833096265792847
+    },
+    {
+      "epoch": 21,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.7107438016528925,
+      "bce": 0.5584216117858887,
+      "positive_mean": 0.17587174475193024,
+      "negative_mean": 0.11110766977071762
+    },
+    {
+      "epoch": 22,
+      "count": 44,
+      "accuracy": 0.7954545617103577,
+      "auc": 0.7465564738292011,
+      "bce": 0.48663681745529175,
+      "positive_mean": 0.37340453267097473,
+      "negative_mean": 0.24819914996623993
+    },
+    {
+      "epoch": 23,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.71900826446281,
+      "bce": 0.5946350693702698,
+      "positive_mean": 0.14661905169487,
+      "negative_mean": 0.08058371394872665
+    },
+    {
+      "epoch": 24,
+      "count": 44,
+      "accuracy": 0.8181818127632141,
+      "auc": 0.743801652892562,
+      "bce": 0.4839790463447571,
+      "positive_mean": 0.339396208524704,
+      "negative_mean": 0.2123022973537445
+    },
+    {
+      "epoch": 25,
+      "count": 44,
+      "accuracy": 0.8181818127632141,
+      "auc": 0.7410468319559229,
+      "bce": 0.48556604981422424,
+      "positive_mean": 0.3186047077178955,
+      "negative_mean": 0.1848175972700119
+    },
+    {
+      "epoch": 26,
+      "count": 44,
+      "accuracy": 0.7954545617103577,
+      "auc": 0.7548209366391184,
+      "bce": 0.4869641363620758,
+      "positive_mean": 0.43138179183006287,
+      "negative_mean": 0.26506370306015015
+    },
+    {
+      "epoch": 27,
+      "count": 44,
+      "accuracy": 0.7954545617103577,
+      "auc": 0.7768595041322314,
+      "bce": 0.4809262454509735,
+      "positive_mean": 0.3748176395893097,
+      "negative_mean": 0.20997411012649536
+    },
+    {
+      "epoch": 28,
+      "count": 44,
+      "accuracy": 0.7727272510528564,
+      "auc": 0.7548209366391184,
+      "bce": 0.5073530077934265,
+      "positive_mean": 0.29008543491363525,
+      "negative_mean": 0.1556958556175232
+    },
+    {
+      "epoch": 29,
+      "count": 44,
+      "accuracy": 0.75,
+      "auc": 0.7548209366391184,
+      "bce": 0.5224824547767639,
+      "positive_mean": 0.2580055594444275,
+      "negative_mean": 0.13363836705684662
+    },
+    {
+      "epoch": 30,
+      "count": 44,
+      "accuracy": 0.7045454382896423,
+      "auc": 0.7575757575757576,
+      "bce": 0.4911288022994995,
+      "positive_mean": 0.4556984603404999,
+      "negative_mean": 0.26116785407066345
+    }
+  ],
+  "train_samples": 196,
+  "validation_samples": 44,
+  "checkpoint": "checkpoints/rationale_prm_v3_candidate_conditioned_4b.pt",
+  "note": "Candidate-conditioned rationale PRM; for each question, compare the four candidate-specific rationales."
+}

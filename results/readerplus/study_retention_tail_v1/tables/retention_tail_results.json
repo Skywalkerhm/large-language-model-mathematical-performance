@@ -1,0 +1,110 @@
+{
+  "n_questions": 60,
+  "condition_accuracy": {
+    "OFULL": {
+      "correct": 40,
+      "n": 60,
+      "accuracy_pct": 66.67
+    },
+    "O600": {
+      "correct": 30,
+      "n": 60,
+      "accuracy_pct": 50.0
+    },
+    "OTAIL": {
+      "correct": 37,
+      "n": 60,
+      "accuracy_pct": 61.67
+    },
+    "EMPTY": {
+      "correct": 30,
+      "n": 60,
+      "accuracy_pct": 50.0
+    }
+  },
+  "material_tokens": {
+    "lead_o600": 584,
+    "tail_otail": 581.2,
+    "full": 1023.9
+  },
+  "paired_tests": [
+    {
+      "comparison": "OFULL-O600",
+      "diff_pp": 16.67,
+      "ci95_pp": [
+        5.0,
+        28.33
+      ],
+      "n10": 12,
+      "n01": 2,
+      "p": 0.012939453125,
+      "holm_p": null
+    },
+    {
+      "comparison": "OTAIL-O600",
+      "diff_pp": 11.67,
+      "ci95_pp": [
+        -3.33,
+        26.67
+      ],
+      "n10": 14,
+      "n01": 7,
+      "p": 0.18924713134765625,
+      "holm_p": 0.5012054443359375
+    },
+    {
+      "comparison": "OFULL-OTAIL",
+      "diff_pp": 5.0,
+      "ci95_pp": [
+        -3.33,
+        13.33
+      ],
+      "n10": 5,
+      "n01": 2,
+      "p": 0.453125,
+      "holm_p": 0.5012054443359375
+    },
+    {
+      "comparison": "OTAIL-EMPTY",
+      "diff_pp": 11.67,
+      "ci95_pp": [
+        -1.67,
+        25.0
+      ],
+      "n10": 13,
+      "n01": 6,
+      "p": 0.1670684814453125,
+      "holm_p": 0.5012054443359375
+    },
+    {
+      "comparison": "O600-EMPTY",
+      "diff_pp": 0.0,
+      "ci95_pp": [
+        -11.67,
+        11.67
+      ],
+      "n10": 6,
+      "n01": 6,
+      "p": 1.0,
+      "holm_p": null
+    },
+    {
+      "comparison": "OFULL-EMPTY",
+      "diff_pp": 16.67,
+      "ci95_pp": [
+        5.0,
+        28.33
+      ],
+      "n10": 13,
+      "n01": 3,
+      "p": 0.021270751953125,
+      "holm_p": null
+    }
+  ],
+  "bootstrap": {
+    "seed": 2026103104,
+    "reps": 10000,
+    "method": "paired percentile bootstrap"
+  },
+  "note": "OTAIL is the trailing ~600-token excerpt, length-matched to O600; run 2026-11-06."
+}

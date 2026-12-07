@@ -1,0 +1,141 @@
+{
+  "summary": {
+    "count": 10,
+    "raw_passes": 5,
+    "ready_passes": 5,
+    "by_domain": {
+      "airline": {
+        "count": 4,
+        "raw_passes": 1,
+        "ready_passes": 1
+      },
+      "retail": {
+        "count": 4,
+        "raw_passes": 3,
+        "ready_passes": 3
+      },
+      "telecom": {
+        "count": 2,
+        "raw_passes": 1,
+        "ready_passes": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "domain": "airline",
+      "task_id": "7",
+      "raw_reward": 0.0,
+      "termination_reason": "timeout",
+      "duration": 123.31534490000922,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "COMMUNICATE",
+        "DB"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "14",
+      "raw_reward": 0.0,
+      "termination_reason": "timeout",
+      "duration": 129.03992309999012,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "COMMUNICATE",
+        "DB"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "22",
+      "raw_reward": 1.0,
+      "termination_reason": "user_stop",
+      "duration": 99.3716618000035,
+      "ready_state_ok": false,
+      "ready_reward": 1.0,
+      "ready_pass": true
+    },
+    {
+      "domain": "airline",
+      "task_id": "35",
+      "raw_reward": 0.0,
+      "termination_reason": "timeout",
+      "duration": 127.27569619999849,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "COMMUNICATE",
+        "DB"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "9",
+      "raw_reward": 1.0,
+      "termination_reason": "user_stop",
+      "duration": 84.5099549000006,
+      "ready_state_ok": false,
+      "ready_reward": 1.0,
+      "ready_pass": true
+    },
+    {
+      "domain": "retail",
+      "task_id": "22",
+      "raw_reward": 1.0,
+      "termination_reason": "user_stop",
+      "duration": 100.0994689999934,
+      "ready_state_ok": false,
+      "ready_reward": 1.0,
+      "ready_pass": true
+    },
+    {
+      "domain": "retail",
+      "task_id": "39",
+      "raw_reward": 1.0,
+      "termination_reason": "user_stop",
+      "duration": 86.43376539999736,
+      "ready_state_ok": false,
+      "ready_reward": 1.0,
+      "ready_pass": true
+    },
+    {
+      "domain": "retail",
+      "task_id": "41",
+      "raw_reward": 0.0,
+      "termination_reason": "user_stop",
+      "duration": 109.05009540000174,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false
+    },
+    {
+      "domain": "telecom",
+      "task_id": "[mobile_data_issue]bad_network_preference|bad_vpn|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]",
+      "raw_reward": 0.0,
+      "termination_reason": "max_steps",
+      "duration": 62.369141000002855,
+      "ready_state_ok": false,
+      "ready_reward": 0.0,
+      "ready_pass": false,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "[service_issue]lock_sim_card_pin|overdue_bill_suspension[PERSONA:Easy]",
+      "raw_reward": 1.0,
+      "termination_reason": "user_stop",
+      "duration": 80.41990850000002,
+      "ready_state_ok": false,
+      "ready_reward": 1.0,
+      "ready_pass": true
+    }
+  ]
+}

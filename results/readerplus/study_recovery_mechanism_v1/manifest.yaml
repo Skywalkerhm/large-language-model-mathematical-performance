@@ -1,0 +1,14 @@
+study_version: "study_recovery_mechanism_v1"
+status: "built_variants_pending"
+base_study: "study_recovery_confirm_v1"
+sample_n: 60
+sample_seed: 2026110303
+excerpt_tokens: 600
+subjects: {"algebra": 5, "counting_and_probability": 7, "geometry": 8, "intermediate_algebra": 22, "number_theory": 5, "prealgebra": 4, "precalculus": 9}
+conditions: ["ORIGINAL_OPT_32", "PARAPHRASE_OPT_32", "MUTATED_OPT_32"]
+primary_hypothesis: "P-M > 0"
+primary_test: "two-sided exact McNemar"
+alpha: 0.05
+evaluator_model: "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b"
+prompt_sha256: {"system": "c0fb4ddec76fafc9b156e43f8a4647a65b3caa0f9011f343d33459e7bc666146", "initial": "d04af7feacb1f42307d8d16a3a3aeedb763accbd533cb107ac3bc013c107687e", "completion": "fbdfcda01a8bb57865b9f790c79fe1ca1a1dbabc636f549d0adae1fc64174271"}
+questions_sha256: "c77bd8664da385dd831881042e6ba3a24f4c7ff8df1e7e162db8df9f7e0a7c5d"

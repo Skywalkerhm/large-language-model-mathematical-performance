@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "total_runs": 30,
+  "expected_runs": 30,
+  "stop_reason_counts": {
+    "eos": 30
+  },
+  "conditions": [
+    {
+      "condition": "O600_OPT_32",
+      "n": 10,
+      "format_valid": 10,
+      "format_rate": 1.0,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 10.9,
+      "passed": true
+    },
+    {
+      "condition": "EMPTY_OPT_32",
+      "n": 10,
+      "format_valid": 10,
+      "format_rate": 1.0,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 11.9,
+      "passed": true
+    },
+    {
+      "condition": "OFULL_OPT_32",
+      "n": 10,
+      "format_valid": 10,
+      "format_rate": 1.0,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 11.6,
+      "passed": true
+    }
+  ],
+  "failures": []
+}

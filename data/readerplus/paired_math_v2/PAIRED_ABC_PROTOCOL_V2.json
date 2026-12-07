@@ -1,0 +1,41 @@
+{
+  "version": "paired-math-abc-v2-20261028",
+  "freeze_date": "2026-10-28",
+  "status": "frozen_for_development_pilot",
+  "development_path": "DEV200.jsonl",
+  "development_sha256": "4cec22fcf6b3ab7972bd9eb3fe068083c9ada0dcfd528bb1b599a5458bdafe1c",
+  "holdout_path": "HOLDOUT800_SEALED.jsonl",
+  "holdout_sha256": "17f5777aa6645d1f6d965e9272048ff29f7fa430093b3cae65c73cb0ccbc5747",
+  "holdout_access": "sealed; do not read before full protocol freeze",
+  "systems": {
+    "A": "Native open generation",
+    "B_direct": "Native direct option label",
+    "B_reason": "Native reasoning then option label",
+    "C_reader_v3": "ReaderV3 single-order candidate scoring",
+    "C_readerplus_1024": "ReaderPlus Independent-1024 full system; run separately"
+  },
+  "primary_endpoints": {
+    "presentation_strict": "B_reason_strict - A_strict",
+    "presentation_e2e": "B_reason_e2e - A_e2e",
+    "path_reader": "C_reader_v3 - B_direct",
+    "path_system": "C_readerplus_1024 - B_direct"
+  },
+  "accuracy": {
+    "strict": "original output only; no finalization",
+    "end_to_end": "finalization allowed",
+    "recovery_subset": "triggered-finalization subset only; diagnostic"
+  },
+  "budgets": {
+    "A_max_new_tokens": 1024,
+    "B_reason_max_new_tokens": 1024,
+    "B_direct_max_new_tokens": 8,
+    "open_finalization_max_new_tokens": 32,
+    "choice_finalization_max_new_tokens": 8
+  },
+  "data_isolation": {
+    "exclude_train_exact": true,
+    "exclude_previous_v1_and_1000_and_math500": true,
+    "exclude_near_duplicate_jaccard_ge_080": true,
+    "development_holdout_cross_split_filter": true
+  }
+}

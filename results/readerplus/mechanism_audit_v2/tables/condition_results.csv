@@ -1,0 +1,4 @@
+condition,planned_n,completed_n,correct,accuracy_pct,format_valid,parseable,length_stops,technical_failures,mean_input_tokens,mean_output_tokens,mean_seconds
+O600_OPT_32,60,60,30,50.0,60,60,0,0,793.82,10.52,1.159
+EMPTY_OPT_32,60,60,30,50.0,60,60,0,0,208.82,10.78,1.185
+OFULL_OPT_32,60,60,40,66.67,60,60,0,0,1233.72,10.72,1.767

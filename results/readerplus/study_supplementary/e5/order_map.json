@@ -1,0 +1,972 @@
+{
+  "paired_math_v2/algebra/1091.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "0",
+      "8",
+      "9",
+      "3"
+    ]
+  },
+  "paired_math_v2/algebra/1106.json": {
+    "old": 2,
+    "new": 4,
+    "candidates": [
+      "1",
+      "6",
+      "0",
+      "4"
+    ]
+  },
+  "paired_math_v2/algebra/1170.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "- \\frac{11}{9}",
+      "- \\frac{15}{2}",
+      "- \\frac{7}{23}",
+      "-1.25"
+    ]
+  },
+  "paired_math_v2/algebra/196.json": {
+    "old": 4,
+    "new": 1,
+    "candidates": [
+      "81",
+      "14",
+      "76",
+      "12"
+    ]
+  },
+  "paired_math_v2/algebra/234.json": {
+    "old": 1,
+    "new": 1,
+    "candidates": [
+      "50",
+      "64",
+      "57",
+      "79"
+    ]
+  },
+  "paired_math_v2/algebra/479.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "93",
+      "70",
+      "78",
+      "82"
+    ]
+  },
+  "paired_math_v2/algebra/542.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "6",
+      "5",
+      "8",
+      "0"
+    ]
+  },
+  "paired_math_v2/algebra/595.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "90",
+      "38",
+      "41",
+      "71"
+    ]
+  },
+  "paired_math_v2/algebra/739.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "2",
+      "4",
+      "3",
+      "7"
+    ]
+  },
+  "paired_math_v2/algebra/765.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "0",
+      "2",
+      "6",
+      "7"
+    ]
+  },
+  "paired_math_v2/algebra/778.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "5",
+      "3",
+      "2",
+      "0"
+    ]
+  },
+  "paired_math_v2/algebra/791.json": {
+    "old": 4,
+    "new": 2,
+    "candidates": [
+      "-665",
+      "-102",
+      "-243",
+      "-125"
+    ]
+  },
+  "paired_math_v2/algebra/866.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "\\frac{4}{3}",
+      "\\frac{1}{2}",
+      "\\frac{1}{8}",
+      "\\frac{1}{5}"
+    ]
+  },
+  "paired_math_v2/algebra/905.json": {
+    "old": 1,
+    "new": 1,
+    "candidates": [
+      "\\frac{42}{5}",
+      "\\frac{13}{8}",
+      "\\frac{27}{5}",
+      "\\frac{21}{8}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/15.json": {
+    "old": 2,
+    "new": 3,
+    "candidates": [
+      "26",
+      "81",
+      "96",
+      "24"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/184.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "49.6",
+      "\\frac{11}{60}",
+      "\\frac{37}{819}",
+      "\\frac{13}{204}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/258.json": {
+    "old": 2,
+    "new": 3,
+    "candidates": [
+      "14",
+      "57",
+      "12",
+      "79"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/273.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "\\frac{5}{9}",
+      "\\frac{2}{5}",
+      "\\frac{2}{3}",
+      "\\frac{4}{7}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/327.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "\\frac{8}{15}",
+      "\\frac{1}{35}",
+      "\\frac{5}{16}",
+      "\\frac{7}{10}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/37.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "341",
+      "900",
+      "455",
+      "245"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/416.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "\\frac{4}{9}",
+      "\\frac{1}{6}",
+      "\\frac{5}{8}",
+      "\\frac{1}{3}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/424.json": {
+    "old": 4,
+    "new": 2,
+    "candidates": [
+      "435",
+      "420",
+      "704",
+      "557"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/426.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "\\frac{4}{15}",
+      "\\frac{1}{15}",
+      "\\frac{2}{13}",
+      "\\frac{9}{32}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/444.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "\\frac{1}{6}",
+      "\\frac{1}{8}",
+      "\\frac{3}{8}",
+      "\\frac{2}{5}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/51.json": {
+    "old": 2,
+    "new": 4,
+    "candidates": [
+      "\\frac{5}{54}",
+      "\\frac{5}{32}",
+      "\\frac{2}{11}",
+      "\\frac{7}{72}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/82.json": {
+    "old": 4,
+    "new": 1,
+    "candidates": [
+      "\\frac{1}{2}",
+      "\\frac{2}{5}",
+      "\\frac{3}{4}",
+      "\\frac{5}{9}"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/97.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "0",
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  "paired_math_v2/counting_and_probability/98.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "\\frac{6}{7}",
+      "\\frac{1}{9}",
+      "\\frac{1}{2}",
+      "\\frac{4}{9}"
+    ]
+  },
+  "paired_math_v2/geometry/134.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "81",
+      "50",
+      "73",
+      "60"
+    ]
+  },
+  "paired_math_v2/geometry/198.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "2",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  "paired_math_v2/geometry/231.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "7",
+      "1",
+      "4",
+      "0"
+    ]
+  },
+  "paired_math_v2/geometry/275.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "\\frac{8}{3}",
+      "1 \\cdot \\frac{1}{2}",
+      "1 \\cdot \\frac{1}{4}",
+      "\\frac{3}{4}"
+    ]
+  },
+  "paired_math_v2/geometry/291.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "40",
+      "16",
+      "77",
+      "14"
+    ]
+  },
+  "paired_math_v2/geometry/304.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "7",
+      "2",
+      "6",
+      "4"
+    ]
+  },
+  "paired_math_v2/geometry/321.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "9",
+      "6",
+      "3",
+      "7"
+    ]
+  },
+  "paired_math_v2/geometry/34.json": {
+    "old": 1,
+    "new": 2,
+    "candidates": [
+      "35",
+      "20",
+      "56",
+      "73"
+    ]
+  },
+  "paired_math_v2/geometry/390.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "\\frac{28}{3}",
+      "\\frac{58}{7}",
+      "\\frac{11}{3}",
+      "\\frac{17}{6}"
+    ]
+  },
+  "paired_math_v2/geometry/410.json": {
+    "old": 2,
+    "new": 4,
+    "candidates": [
+      "48",
+      "30",
+      "81",
+      "72"
+    ]
+  },
+  "paired_math_v2/geometry/454.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "96",
+      "30",
+      "54",
+      "47"
+    ]
+  },
+  "paired_math_v2/geometry/474.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "\\frac{4}{9}",
+      "\\frac{1}{9}",
+      "\\frac{3}{4}",
+      "\\frac{1}{6}"
+    ]
+  },
+  "paired_math_v2/geometry/56.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "32 \\sqrt{2}",
+      "2 \\sqrt{2}",
+      "\\sqrt{3}",
+      "2 + 6 \\pi"
+    ]
+  },
+  "paired_math_v2/geometry/85.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "\\frac{2}{3}",
+      "\\frac{1}{2}",
+      "\\frac{1}{9}",
+      "\\frac{1}{3}"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/172.json": {
+    "old": 2,
+    "new": 3,
+    "candidates": [
+      "9",
+      "8",
+      "4",
+      "0"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/233.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "0",
+      "3",
+      "8",
+      "9"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/234.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "9",
+      "7",
+      "3",
+      "4"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/317.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "175",
+      "500",
+      "601",
+      "513"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/374.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "1152",
+      "4561",
+      "2017",
+      "1975"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/415.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "-21",
+      "-10",
+      "-37",
+      "-50"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/60.json": {
+    "old": 2,
+    "new": 3,
+    "candidates": [
+      "506",
+      "336",
+      "384",
+      "501"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/639.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "2",
+      "1",
+      "3",
+      "9"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/656.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "0",
+      "8",
+      "2",
+      "1"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/703.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "\\frac{1}{1624}",
+      "3281328 \\cdot 0",
+      "3 + 6 \\sqrt{2}",
+      "\\sqrt{2}"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/732.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "4",
+      "3",
+      "9",
+      "1"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/780.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "9",
+      "1",
+      "0",
+      "3"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/807.json": {
+    "old": 2,
+    "new": 4,
+    "candidates": [
+      "- \\frac{4}{5}",
+      "- \\frac{3}{2}",
+      "- \\frac{5}{2}",
+      "- \\frac{1}{7}"
+    ]
+  },
+  "paired_math_v2/intermediate_algebra/815.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "925",
+      "930",
+      "200",
+      "840"
+    ]
+  },
+  "paired_math_v2/number_theory/139.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "paired_math_v2/number_theory/18.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "230769",
+      "96569",
+      "21022",
+      "98634"
+    ]
+  },
+  "paired_math_v2/number_theory/182.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "3281",
+      "2100",
+      "2011",
+      "1241"
+    ]
+  },
+  "paired_math_v2/number_theory/209.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "0",
+      "6",
+      "8",
+      "7"
+    ]
+  },
+  "paired_math_v2/number_theory/214.json": {
+    "old": 4,
+    "new": 3,
+    "candidates": [
+      "2100",
+      "7020",
+      "2079",
+      "9700"
+    ]
+  },
+  "paired_math_v2/number_theory/283.json": {
+    "old": 1,
+    "new": 1,
+    "candidates": [
+      "5",
+      "8",
+      "4",
+      "9"
+    ]
+  },
+  "paired_math_v2/number_theory/33.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "10000",
+      "99997",
+      "230769",
+      "11189"
+    ]
+  },
+  "paired_math_v2/number_theory/370.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "83",
+      "17",
+      "25",
+      "41"
+    ]
+  },
+  "paired_math_v2/number_theory/413.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "24",
+      "31",
+      "59",
+      "35"
+    ]
+  },
+  "paired_math_v2/number_theory/461.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "708",
+      "340",
+      "511",
+      "216"
+    ]
+  },
+  "paired_math_v2/number_theory/491.json": {
+    "old": 2,
+    "new": 3,
+    "candidates": [
+      "86",
+      "39",
+      "30",
+      "38"
+    ]
+  },
+  "paired_math_v2/number_theory/529.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "22",
+      "45",
+      "35",
+      "20"
+    ]
+  },
+  "paired_math_v2/number_theory/55.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "190",
+      "142",
+      "660",
+      "124"
+    ]
+  },
+  "paired_math_v2/number_theory/9.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "14",
+      "98",
+      "63",
+      "48"
+    ]
+  },
+  "paired_math_v2/prealgebra/145.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "1236",
+      "1728",
+      "1208",
+      "1200"
+    ]
+  },
+  "paired_math_v2/prealgebra/193.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "0",
+      "5",
+      "3",
+      "9"
+    ]
+  },
+  "paired_math_v2/prealgebra/294.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "53",
+      "30",
+      "13",
+      "24"
+    ]
+  },
+  "paired_math_v2/prealgebra/379.json": {
+    "old": 4,
+    "new": 1,
+    "candidates": [
+      "27",
+      "63",
+      "98",
+      "56"
+    ]
+  },
+  "paired_math_v2/prealgebra/386.json": {
+    "old": 1,
+    "new": 2,
+    "candidates": [
+      "240",
+      "180",
+      "432",
+      "160"
+    ]
+  },
+  "paired_math_v2/prealgebra/417.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "10000",
+      "50625",
+      "625681",
+      "98752"
+    ]
+  },
+  "paired_math_v2/prealgebra/449.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "7",
+      "3",
+      "2",
+      "6"
+    ]
+  },
+  "paired_math_v2/prealgebra/532.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "10000",
+      "89898",
+      "10700",
+      "676000"
+    ]
+  },
+  "paired_math_v2/prealgebra/540.json": {
+    "old": 3,
+    "new": 2,
+    "candidates": [
+      "\\frac{17}{35}",
+      "6 \\sqrt{7}",
+      "5.8",
+      "\\frac{21}{110}"
+    ]
+  },
+  "paired_math_v2/prealgebra/570.json": {
+    "old": 1,
+    "new": 2,
+    "candidates": [
+      "57",
+      "32",
+      "51",
+      "96"
+    ]
+  },
+  "paired_math_v2/prealgebra/624.json": {
+    "old": 4,
+    "new": 4,
+    "candidates": [
+      "8",
+      "9",
+      "4",
+      "6"
+    ]
+  },
+  "paired_math_v2/prealgebra/655.json": {
+    "old": 4,
+    "new": 2,
+    "candidates": [
+      "200000",
+      "10090",
+      "12354",
+      "11880"
+    ]
+  },
+  "paired_math_v2/prealgebra/677.json": {
+    "old": 1,
+    "new": 2,
+    "candidates": [
+      "225",
+      "133",
+      "379",
+      "111"
+    ]
+  },
+  "paired_math_v2/precalculus/127.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "4018",
+      "5371",
+      "2047",
+      "1985"
+    ]
+  },
+  "paired_math_v2/precalculus/225.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "\\frac{3}{\\sqrt{10}}",
+      "\\sqrt{399}",
+      "\\frac{\\sqrt{6}}{3}",
+      "\\frac{\\sqrt{65}}{9}"
+    ]
+  },
+  "paired_math_v2/precalculus/241.json": {
+    "old": 1,
+    "new": 2,
+    "candidates": [
+      "150 \\sqrt{3}",
+      "15 \\pi",
+      "\\sqrt{2}",
+      "\\frac{7 \\sqrt{19}}{19}"
+    ]
+  },
+  "paired_math_v2/precalculus/251.json": {
+    "old": 3,
+    "new": 4,
+    "candidates": [
+      "\\sqrt{110}",
+      "\\frac{1}{\\sqrt{2}}",
+      "\\frac{3}{\\sqrt{10}}",
+      "\\frac{75 \\sqrt{3}}{67}"
+    ]
+  },
+  "paired_math_v2/precalculus/285.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "\\frac{11}{21}",
+      "\\frac{16}{65}",
+      "\\sqrt{6} + 3",
+      "\\sqrt{29}"
+    ]
+  },
+  "paired_math_v2/precalculus/346.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "42",
+      "32",
+      "43",
+      "27"
+    ]
+  },
+  "paired_math_v2/precalculus/368.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "4",
+      "5",
+      "0",
+      "1"
+    ]
+  },
+  "paired_math_v2/precalculus/369.json": {
+    "old": 4,
+    "new": 2,
+    "candidates": [
+      "\\frac{9}{16}",
+      "\\frac{8}{21}",
+      "\\frac{6}{25}",
+      "\\frac{45}{2}"
+    ]
+  },
+  "paired_math_v2/precalculus/398.json": {
+    "old": 1,
+    "new": 4,
+    "candidates": [
+      "6",
+      "1",
+      "8",
+      "2"
+    ]
+  },
+  "paired_math_v2/precalculus/404.json": {
+    "old": 3,
+    "new": 3,
+    "candidates": [
+      "\\frac{5}{8}",
+      "\\frac{4}{3}",
+      "\\frac{1}{2}",
+      "\\frac{2}{3}"
+    ]
+  },
+  "paired_math_v2/precalculus/406.json": {
+    "old": 3,
+    "new": 1,
+    "candidates": [
+      "\\frac{5 \\pi}{4}",
+      "16 + 16 \\sqrt{3}",
+      "\\frac{-3 + 3 \\sqrt{2}}{2}",
+      "9 - 4 \\sqrt{5}"
+    ]
+  },
+  "paired_math_v2/precalculus/462.json": {
+    "old": 1,
+    "new": 3,
+    "candidates": [
+      "2223451 \\cdot 0",
+      "\\frac{1 + \\sqrt{5}}{2}",
+      "\\sqrt{109}",
+      "\\frac{229}{8}"
+    ]
+  },
+  "paired_math_v2/precalculus/496.json": {
+    "old": 2,
+    "new": 2,
+    "candidates": [
+      "7",
+      "6",
+      "5",
+      "0"
+    ]
+  },
+  "paired_math_v2/precalculus/74.json": {
+    "old": 2,
+    "new": 1,
+    "candidates": [
+      "\\frac{70}{39}",
+      "\\sqrt{3} + 2",
+      "22 - 8 \\sqrt{7}",
+      "\\frac{\\sqrt{191}}{15}"
+    ]
+  }
+}

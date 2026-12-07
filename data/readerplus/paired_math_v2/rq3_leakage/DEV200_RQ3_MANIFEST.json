@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-28",
+  "count": 200,
+  "nearmiss_path": "data/paired_math_v2/rq3_leakage/DEV200_nearmiss.jsonl",
+  "nearmiss_sha256": "284c095c00fa869a9cb8793424a021a1206fde9f3e8222702cfeccee6ca8bdc2",
+  "leakage_path": "data/paired_math_v2/rq3_leakage/DEV200_leakage.jsonl",
+  "leakage_sha256": "ade18a34091e238c1efca3d9bde2f4450a48fe3c28be3ff65d0ae5b38961a7d1"
+}

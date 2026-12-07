@@ -1,0 +1,9 @@
+status: "complete"
+completed_date: "2026-11-03"
+smoke_runs: 40
+primary_runs: 792
+sensitivity_runs: 12
+technical_retries: 0
+primary_questions: 198
+strict_trigger_questions: 201
+final_verification: "checks/final_verification.json"

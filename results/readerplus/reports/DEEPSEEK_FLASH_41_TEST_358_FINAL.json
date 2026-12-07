@@ -1,0 +1,7201 @@
+{
+  "task": "DeepSeek-V4.1-Flash direct API, same 358 MATH-500 numeric four-choice, four cyclic orders, no tools",
+  "requested_model": "deepseek-chat",
+  "actual_model": "deepseek-flash",
+  "model_name": "DeepSeek-V4.1-Flash",
+  "count": 358,
+  "single_order": {
+    "correct": 241,
+    "accuracy": 0.6731843575418994,
+    "by_subject": {
+      "algebra": {
+        "correct": 76,
+        "count": 109
+      },
+      "geometry": {
+        "correct": 23,
+        "count": 31
+      },
+      "intermediate_algebra": {
+        "correct": 38,
+        "count": 72
+      },
+      "number_theory": {
+        "correct": 33,
+        "count": 54
+      },
+      "prealgebra": {
+        "correct": 53,
+        "count": 69
+      },
+      "precalculus": {
+        "correct": 18,
+        "count": 23
+      }
+    }
+  },
+  "four_order_vote": {
+    "correct": 263,
+    "accuracy": 0.7346368715083799,
+    "unanimous": 189,
+    "by_subject": {
+      "algebra": {
+        "correct": 76,
+        "count": 109
+      },
+      "geometry": {
+        "correct": 28,
+        "count": 31
+      },
+      "intermediate_algebra": {
+        "correct": 43,
+        "count": 72
+      },
+      "number_theory": {
+        "correct": 39,
+        "count": 54
+      },
+      "prealgebra": {
+        "correct": 58,
+        "count": 69
+      },
+      "precalculus": {
+        "correct": 19,
+        "count": 23
+      }
+    },
+    "breakdown": {
+      "1_valid": {
+        "correct": 2,
+        "count": 8,
+        "accuracy": 0.25
+      },
+      "2_valid": {
+        "correct": 3,
+        "count": 8,
+        "accuracy": 0.375
+      },
+      "3_valid": {
+        "correct": 7,
+        "count": 14,
+        "accuracy": 0.5
+      },
+      "majority_3_1": {
+        "correct": 59,
+        "count": 76,
+        "accuracy": 0.7763157894736842
+      },
+      "no_valid": {
+        "correct": 0,
+        "count": 7,
+        "accuracy": 0.0
+      },
+      "other_4": {
+        "correct": 13,
+        "count": 36,
+        "accuracy": 0.3611111111111111
+      },
+      "tie_2_2": {
+        "correct": 14,
+        "count": 34,
+        "accuracy": 0.4117647058823529
+      },
+      "unanimous_4": {
+        "correct": 165,
+        "count": 175,
+        "accuracy": 0.9428571428571428
+      }
+    }
+  },
+  "per_order_correct": {
+    "0": 241,
+    "1": 242,
+    "2": 238,
+    "3": 252
+  },
+  "usage": {
+    "prompt_tokens": 177820,
+    "completion_tokens": 2034,
+    "total_tokens": 179854
+  },
+  "timing": {
+    "wall_seconds": 242.427,
+    "calls": 1432,
+    "calls_per_second": 5.907,
+    "mean_latency_seconds": 1.3483
+  },
+  "records": [
+    {
+      "id": "test/algebra/2584.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/572.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1622.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/515.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2036.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1139.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        null,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1032.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1197.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        3,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/number_theory/737.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/248.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/1303.json",
+      "subject": "precalculus",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/134.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/geometry/434.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1000.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/607.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1837.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2427.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1840.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1072.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/627.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/967.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/24.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/45.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/930.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/627.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2214.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1454.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        3,
+        2,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        2,
+        null,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1558.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/178.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/285.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/305.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/1265.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1388.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1055.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/951.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/572.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/187.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/769.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1168.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/722.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1247.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1247.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/675.json",
+      "subject": "precalculus",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/279.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/precalculus/1146.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1747.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1233.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/precalculus/1313.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/207.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/456.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2253.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/623.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/1004.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/192.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1849.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/1035.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2700.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/2046.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/893.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/353.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/307.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/567.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/892.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/357.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1761.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2023.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/873.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1646.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/precalculus/34.json",
+      "subject": "precalculus",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/582.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/362.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1804.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/515.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/914.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/894.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/345.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/2058.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        1,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2593.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1898.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2157.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2251.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/232.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1733.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/505.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1332.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/283.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/972.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2232.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/661.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/1140.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/753.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/246.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1686.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1807.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1126.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1297.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/2022.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        2,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1151.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/156.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/612.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/precalculus/477.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1408.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/1519.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/966.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/988.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/931.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/964.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/986.json",
+      "subject": "precalculus",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/172.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/880.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1410.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2570.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/621.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/521.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/1255.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1655.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/2517.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        0,
+        null,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/697.json",
+      "subject": "precalculus",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1356.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/478.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/802.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/297.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1272.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/841.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/686.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/351.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/991.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        3,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1113.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1908.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/1275.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1922.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/1082.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/1214.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/978.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2199.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/733.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        0,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/geometry/702.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/109.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/221.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1422.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/2196.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/591.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/1937.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/838.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1907.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/2086.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/149.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/291.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1555.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1510.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/1201.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/234.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/378.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1555.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/2102.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/102.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/907.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1436.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/417.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1961.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/89.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/geometry/547.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/183.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/190.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2159.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/2057.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/986.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1578.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1354.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1837.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/153.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/precalculus/989.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/337.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/975.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/229.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/prealgebra/874.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1143.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/254.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1251.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1787.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1123.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/1065.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1934.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2064.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1458.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1995.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/694.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/149.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1317.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/483.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/826.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/524.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1742.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/466.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2551.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/634.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/533.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/993.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/346.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1282.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1834.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/691.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1287.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1184.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1787.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1411.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/960.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/631.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/precalculus/1172.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1300.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/634.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/90.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/number_theory/488.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/1201.json",
+      "subject": "precalculus",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        1,
+        null
+      ]
+    },
+    {
+      "id": "test/number_theory/1172.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/1097.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/465.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/965.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/446.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2257.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1544.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/geometry/711.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/203.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1842.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/911.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/791.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/276.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/2152.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/425.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/947.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/954.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1936.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/geometry/465.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/73.json",
+      "subject": "geometry",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/742.json",
+      "subject": "precalculus",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/117.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        2,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/2176.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/1973.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/509.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/190.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/776.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/1457.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/483.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2592.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1730.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/858.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1238.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1572.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1529.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1338.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/686.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/826.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/1281.json",
+      "subject": "precalculus",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/algebra/529.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1166.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1353.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1407.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/precalculus/96.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1405.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/251.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/820.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/109.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1199.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/106.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1187.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/1289.json",
+      "subject": "precalculus",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/955.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/1303.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/427.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1185.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/1743.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1865.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/2066.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/170.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/849.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1031.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/795.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/853.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2277.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        null,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/902.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/518.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1791.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/114.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/631.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/977.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1784.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/geometry/817.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1806.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/928.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1572.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/132.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1960.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1797.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/prealgebra/65.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/1227.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/2146.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        null,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2391.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        1,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/769.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/681.json",
+      "subject": "precalculus",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/776.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        null,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1796.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/precalculus/1202.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": null,
+      "correct": false,
+      "votes": [],
+      "unanimous": false,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "test/number_theory/1002.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/1339.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/843.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2743.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/121.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1014.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/prealgebra/2019.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1462.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/prealgebra/1640.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1553.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/255.json",
+      "subject": "number_theory",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2080.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "test/prealgebra/2037.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1343.json",
+      "subject": "algebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/668.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1779.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        null,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/2430.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/996.json",
+      "subject": "prealgebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/1000.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/2789.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/number_theory/13.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/459.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/1814.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2476.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/342.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/805.json",
+      "subject": "prealgebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/algebra/824.json",
+      "subject": "algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/number_theory/679.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        3,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/1425.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/834.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/72.json",
+      "subject": "number_theory",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/224.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/algebra/435.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/158.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/846.json",
+      "subject": "prealgebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/algebra/2470.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1930.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/752.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/prealgebra/1252.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/22.json",
+      "subject": "number_theory",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1279.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1128.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/precalculus/1252.json",
+      "subject": "precalculus",
+      "gold_index": 1,
+      "pred_index": 1,
+      "correct": true,
+      "votes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/number_theory/1090.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        3,
+        0,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "test/precalculus/1082.json",
+      "subject": "precalculus",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/101.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "test/geometry/477.json",
+      "subject": "geometry",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/number_theory/239.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "pred_index": 2,
+      "correct": true,
+      "votes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1365.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1350.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "pred_index": 1,
+      "correct": false,
+      "votes": [
+        1,
+        2,
+        3
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        1,
+        2,
+        3,
+        null
+      ]
+    },
+    {
+      "id": "test/prealgebra/1128.json",
+      "subject": "prealgebra",
+      "gold_index": 1,
+      "pred_index": 2,
+      "correct": false,
+      "votes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/algebra/2779.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "pred_index": 3,
+      "correct": false,
+      "votes": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1930.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 0,
+      "correct": false,
+      "votes": [
+        0
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        null,
+        null,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1232.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 3,
+      "pred_index": 3,
+      "correct": true,
+      "votes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "unanimous": true,
+      "order_predictions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "test/geometry/561.json",
+      "subject": "geometry",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "test/intermediate_algebra/1508.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "pred_index": 0,
+      "correct": true,
+      "votes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "unanimous": false,
+      "order_predictions": [
+        2,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "source": "math/semstate_math_lab/reports/evaluation/MATH500_DEEPSEEK_CHAT_4ORDER.json"
+}

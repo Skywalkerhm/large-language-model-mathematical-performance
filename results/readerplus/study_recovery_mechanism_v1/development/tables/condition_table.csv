@@ -1,0 +1,4 @@
+condition_id,n,submissions,submission_rate_pct,parsed,parse_rate_pct,correct,accuracy_pct,length_stops,mean_output_tokens,mean_seconds
+ORIGINAL_OPT_32,60,60,100.0,60,100.0,30,50.0,0,10.52,0.712
+PARAPHRASE_OPT_32,60,60,100.0,60,100.0,32,53.33,0,10.53,0.713
+MUTATED_OPT_32,60,60,100.0,60,100.0,29,48.33,0,10.52,0.718

@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-27",
+  "source": "data/paired_math_v2/DEV200.jsonl",
+  "output": "data/paired_math_v2/PILOT20.jsonl",
+  "seed": "20261028-paired-pilot20-v2",
+  "count": 20,
+  "subject_counts": {
+    "algebra": 5,
+    "counting_and_probability": 2,
+    "geometry": 2,
+    "intermediate_algebra": 3,
+    "number_theory": 2,
+    "prealgebra": 4,
+    "precalculus": 2
+  },
+  "sha256": "676082414ff646d40d62a81550d088661af8a3c3879198de2a6978136fa96c8f",
+  "role": "stratified protocol pilot; not a confirmatory holdout"
+}

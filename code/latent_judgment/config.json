@@ -1,0 +1,24 @@
+{
+  "name": "LatentReasoningJudgmentBase_v1",
+  "date": "2026-11-15",
+  "backbone": "C:/Users/Admin/OneDrive/app/4bapi/multi_question_decision_v1_20261014/runtime/models/4b",
+  "hidden_size": 2560,
+  "reasoner": {
+    "slots": 8,
+    "d": 256,
+    "layers": 2,
+    "dropout": 0.2
+  },
+  "head": {
+    "n_options": 4
+  },
+  "selected_k": 4,
+  "checkpoint": "model/latent_k4.pt",
+  "evaluation": {
+    "n_val": 402,
+    "k0_accuracy_pct": 48.01,
+    "k4_accuracy_pct": 49.0,
+    "k4_delta_vs_k0_pp": 1.0,
+    "k4_delta_ci95_pp": [-2.74, 4.73]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-27",
+  "seed": "20261027-readerplus-study-v1",
+  "source": "data/independent/olympiadbench/OLYMPIADBENCH_TEXT_MATH_EN_670_STRICT_CLEAN.jsonl",
+  "used_diagnostic": "data/independent/olympiadbench/ACTIVE_100_NUMERIC.jsonl",
+  "remaining_eligible_count": 404,
+  "remaining_subjects": {
+    "algebra": 145,
+    "combinatorics": 91,
+    "geometry": 91,
+    "number_theory": 77
+  },
+  "development": {
+    "path": "data/independent/olympiadbench/study_v1/DEV40.jsonl",
+    "count": 40,
+    "sha256": "c0b089df0544eed8328a77f2d36a201def504b87d2af539c7b3a5043421525a7",
+    "subject_counts": {
+      "algebra": 14,
+      "combinatorics": 9,
+      "geometry": 9,
+      "number_theory": 8
+    }
+  },
+  "fresh_holdout": {
+    "questions_path": "data/independent/olympiadbench/study_v1/HOLDOUT100_QUESTIONS.jsonl",
+    "questions_sha256": "b01d210054ac446d1f8d98ed325ba02b0c3737c1d2ade523eaa7ba2c03bc38b0",
+    "gold_sealed_path": "data/independent/olympiadbench/study_v1/HOLDOUT100_GOLD_SEALED.jsonl",
+    "gold_sealed_sha256": "d7c7c5b24bd53aa6c26caca89b4e9946460f1ac0dce0fae0c3e611d8e8443a28",
+    "count": 100,
+    "subject_counts": {
+      "algebra": 36,
+      "combinatorics": 22,
+      "geometry": 23,
+      "number_theory": 19
+    }
+  },
+  "isolation": {
+    "development_uses_gold_for_development_only": true,
+    "fresh_holdout_questions_exclude_gold": true,
+    "fresh_holdout_gold_must_not_be_read_before_protocol_freeze": true,
+    "used_100_diagnostic_excluded": true
+  },
+  "selection": "Stratified by subject; deterministic SHA-256 order within subject; single-answer Numerical only."
+}

@@ -1,0 +1,59 @@
+{
+  "n": 200,
+  "conditions": {
+    "DRAFT_OPT_32": {
+      "correct": 192,
+      "n": 200,
+      "accuracy_pct": 96.0
+    },
+    "DRAFT_NOOPT_32": {
+      "correct": 192,
+      "n": 200,
+      "accuracy_pct": 96.0
+    },
+    "EMPTY_OPT_32": {
+      "correct": 115,
+      "n": 200,
+      "accuracy_pct": 57.5
+    },
+    "EMPTY_NOOPT_32": {
+      "correct": 61,
+      "n": 200,
+      "accuracy_pct": 30.5
+    }
+  },
+  "tests": [
+    {
+      "comparison": "draft A-C",
+      "n": 200,
+      "n10": 82,
+      "n01": 5,
+      "diff_pp": 38.5,
+      "ci95_pp": [
+        31.0,
+        46.0
+      ],
+      "p": 5.077541690652894e-19
+    },
+    {
+      "comparison": "candidate A-B",
+      "n": 200,
+      "n10": 0,
+      "n01": 0,
+      "diff_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    }
+  ],
+  "interaction": {
+    "interaction_pp": -27.0,
+    "ci95_pp": [
+      -34.5,
+      -19.0
+    ],
+    "p": 7.90127585786487e-11
+  }
+}

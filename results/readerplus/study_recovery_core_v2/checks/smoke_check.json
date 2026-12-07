@@ -1,0 +1,336 @@
+{
+  "status": "pass",
+  "total_runs": 100,
+  "expected_runs": 100,
+  "stop_reason_counts": {
+    "eos": 100
+  },
+  "conditions": [
+    {
+      "condition_id": "DRAFT_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 7,
+      "accuracy": 0.7,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 11.1,
+      "mean_seconds": 0.784,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 4096 \\sqrt{2}",
+          "parsed_final_answer": "4096 \\sqrt{2}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 6",
+          "parsed_final_answer": "6",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "DRAFT_NOOPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 4,
+      "accuracy": 0.4,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 10.0,
+      "mean_seconds": 0.7347,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 1",
+          "parsed_final_answer": "1",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 6",
+          "parsed_final_answer": "6",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 3,
+      "accuracy": 0.3,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 10.4,
+      "mean_seconds": 0.66,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 4096 \\sqrt{2}",
+          "parsed_final_answer": "4096 \\sqrt{2}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 4",
+          "parsed_final_answer": "4",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_NOOPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 2,
+      "accuracy": 0.2,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 9.9,
+      "mean_seconds": 0.5985,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 1",
+          "parsed_final_answer": "1",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 0",
+          "parsed_final_answer": "0",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "TEXT_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 5,
+      "accuracy": 0.5,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 10.5,
+      "mean_seconds": 0.7622,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 4096 \\sqrt{2}",
+          "parsed_final_answer": "4096 \\sqrt{2}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 4",
+          "parsed_final_answer": "4",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "TEXT_NOOPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 2,
+      "accuracy": 0.2,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 9.5,
+      "mean_seconds": 0.7151,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 1",
+          "parsed_final_answer": "1",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 0",
+          "parsed_final_answer": "0",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "DRAFT_OPT_512",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 7,
+      "accuracy": 0.7,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 11.1,
+      "mean_seconds": 0.7896,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 4096 \\sqrt{2}",
+          "parsed_final_answer": "4096 \\sqrt{2}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 6",
+          "parsed_final_answer": "6",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "DRAFT_NOOPT_512",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 4,
+      "accuracy": 0.4,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 10.0,
+      "mean_seconds": 0.7298,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 1",
+          "parsed_final_answer": "1",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 6",
+          "parsed_final_answer": "6",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_OPT_512",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 3,
+      "accuracy": 0.3,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 10.4,
+      "mean_seconds": 0.6225,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 4096 \\sqrt{2}",
+          "parsed_final_answer": "4096 \\sqrt{2}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 4",
+          "parsed_final_answer": "4",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_NOOPT_512",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "parse_rate": 1.0,
+      "parser_failures": 0,
+      "correct": 2,
+      "accuracy": 0.2,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "answer_line_only": 10,
+      "answer_line_only_rate": 1.0,
+      "mean_output_tokens": 9.9,
+      "mean_seconds": 0.5989,
+      "passed": true,
+      "samples": [
+        {
+          "question_id": "paired_math_v2/precalculus/474.json",
+          "raw_generated_text": "Final answer: 1",
+          "parsed_final_answer": "1",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/intermediate_algebra/82.json",
+          "raw_generated_text": "Final answer: 0",
+          "parsed_final_answer": "0",
+          "stop_reason": "eos"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "required_n_per_condition": 10,
+    "required_submission_rate": 0.9,
+    "maximum_length_rate": 0.2
+  }
+}

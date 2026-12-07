@@ -1,0 +1,51 @@
+{
+  "source": "EleutherAI/hendrycks_math test split; existing MATH-500 numeric subset where strict-clean",
+  "source_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "output": "data/normalized/math_test_strict_1000_numeric.jsonl",
+  "output_sha256": "5b32b939519a94b5c5a9e8880693b99bbd943c63a94d537e4dda4664472b7e46",
+  "count": 1000,
+  "seed": "20261021",
+  "near_duplicate_threshold": 0.8,
+  "existing_clean": {
+    "number_theory": 53,
+    "prealgebra": 68,
+    "intermediate_algebra": 63,
+    "geometry": 28,
+    "precalculus": 21,
+    "algebra": 96
+  },
+  "extra_selected": {
+    "algebra": 160,
+    "counting_and_probability": 75,
+    "geometry": 68,
+    "intermediate_algebra": 106,
+    "number_theory": 80,
+    "prealgebra": 130,
+    "precalculus": 52
+  },
+  "subject_counts": {
+    "number_theory": 133,
+    "prealgebra": 198,
+    "intermediate_algebra": 169,
+    "geometry": 96,
+    "precalculus": 73,
+    "algebra": 256,
+    "counting_and_probability": 75
+  },
+  "gold_position_counts": {
+    "2": 227,
+    "3": 276,
+    "1": 244,
+    "0": 253
+  },
+  "rejected": {
+    "existing_near_duplicate_ge_080": 29,
+    "not_parseable_finite_real_numeric": 713,
+    "math500_source": 500,
+    "extra_near_duplicate_ge_080": 259,
+    "exact_train_question": 2,
+    "insufficient_same_style_distractors": 47
+  },
+  "role": "external evaluation only; no training, threshold tuning, or candidate selection using test answers",
+  "leakage_control": "exact train overlap excluded and template Jaccard >= 0.80 excluded"
+}

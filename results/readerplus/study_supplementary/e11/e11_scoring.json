@@ -1,0 +1,1222 @@
+{
+  "n_questions": 201,
+  "total_variants": 248,
+  "accepted": 247,
+  "false_negative_rate": 0.004,
+  "questions_with_all_variants_accepted": 200,
+  "misses": [
+    {
+      "question_id": "paired_math_v2/geometry/65.json",
+      "gold": "90 - \\frac{25}{2}\\pi",
+      "variant": "90 - (25)/(2)\\pi"
+    }
+  ],
+  "per_question": [
+    {
+      "question_id": "paired_math_v2/algebra/620.json",
+      "gold": "10",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/778.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/905.json",
+      "gold": "\\frac{42}{5}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/20.json",
+      "gold": "18",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/866.json",
+      "gold": "\\frac{1}{8}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/595.json",
+      "gold": "41",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/1091.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/1106.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/542.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/739.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/196.json",
+      "gold": "81",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/791.json",
+      "gold": "-102",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/479.json",
+      "gold": "93",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/234.json",
+      "gold": "50",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/algebra/1170.json",
+      "gold": "-\\frac{11}{9}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/algebra/765.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "gold": "\\frac{1}{2}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/258.json",
+      "gold": "12",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/54.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/273.json",
+      "gold": "\\frac{2}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/103.json",
+      "gold": "13",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/459.json",
+      "gold": "20",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/15.json",
+      "gold": "96",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/82.json",
+      "gold": "\\frac{1}{2}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/51.json",
+      "gold": "\\frac{7}{72}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/215.json",
+      "gold": "\\frac{1}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/444.json",
+      "gold": "\\frac{2}{5}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "gold": "\\frac{37}{819}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/416.json",
+      "gold": "\\frac{1}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/400.json",
+      "gold": "839",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/37.json",
+      "gold": "245",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/327.json",
+      "gold": "\\frac{5}{16}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/424.json",
+      "gold": "420",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/120.json",
+      "gold": "3003",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/426.json",
+      "gold": "\\frac{9}{32}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/97.json",
+      "gold": "5",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/440.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/452.json",
+      "gold": "\\frac{9}{32}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/32.json",
+      "gold": "\\frac{5}{8}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/173.json",
+      "gold": "592",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/450.json",
+      "gold": "8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/19.json",
+      "gold": "\\frac{25}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/65.json",
+      "gold": "90 - \\frac{25}{2}\\pi",
+      "n_variants": 3,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/198.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/201.json",
+      "gold": "300",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/381.json",
+      "gold": "8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/56.json",
+      "gold": "6\\pi+2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/85.json",
+      "gold": "\\frac 13",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/454.json",
+      "gold": "47",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/231.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/304.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/204.json",
+      "gold": "\\frac{69}{125}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/190.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/390.json",
+      "gold": "\\frac{58}{7}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/60.json",
+      "gold": "2\\sqrt{3}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/34.json",
+      "gold": "20",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/410.json",
+      "gold": "72",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/357.json",
+      "gold": "14",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/135.json",
+      "gold": "24",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/232.json",
+      "gold": "55",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/275.json",
+      "gold": "1:2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/291.json",
+      "gold": "40",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/321.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/474.json",
+      "gold": "\\frac{1}{6}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/geometry/176.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/143.json",
+      "gold": "21",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/geometry/134.json",
+      "gold": "50",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/673.json",
+      "gold": "8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/590.json",
+      "gold": "\\frac{7}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/347.json",
+      "gold": "12",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/639.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/86.json",
+      "gold": "\\frac{16}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/770.json",
+      "gold": "561",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/386.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/211.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/37.json",
+      "gold": "18",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/442.json",
+      "gold": "34",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/800.json",
+      "gold": "250",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/234.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/466.json",
+      "gold": "6\\sqrt{3}+6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "gold": "49",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "gold": "\\frac{46}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/799.json",
+      "gold": "272",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/780.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/332.json",
+      "gold": "\\frac{5049}{20200}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/415.json",
+      "gold": "-50",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/827.json",
+      "gold": "2 \\pi + 4",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/592.json",
+      "gold": "\\frac{266664}{5}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/241.json",
+      "gold": "973",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/304.json",
+      "gold": "10",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/493.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/130.json",
+      "gold": "12",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/652.json",
+      "gold": "10",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/134.json",
+      "gold": "84",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/506.json",
+      "gold": "-9",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/752.json",
+      "gold": "-71",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "gold": "-\\frac{1}{7}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/537.json",
+      "gold": "1024",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/656.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/577.json",
+      "gold": "743",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/789.json",
+      "gold": "\\frac{11}{65}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/394.json",
+      "gold": "4014013",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/703.json",
+      "gold": "\\sqrt{2}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/225.json",
+      "gold": "819",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/609.json",
+      "gold": "112",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/307.json",
+      "gold": "\\frac{1-\\sqrt{5}}{2}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/778.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/233.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/317.json",
+      "gold": "500",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/685.json",
+      "gold": "-14",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/418.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/93.json",
+      "gold": "134",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/2.json",
+      "gold": "43",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/425.json",
+      "gold": "20",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/172.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/181.json",
+      "gold": "\\frac{2}{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/732.json",
+      "gold": "9",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/117.json",
+      "gold": "5",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "gold": "31",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/331.json",
+      "gold": "9",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/815.json",
+      "gold": "840",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/753.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/60.json",
+      "gold": "384",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/646.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/857.json",
+      "gold": "30",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/268.json",
+      "gold": "48",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/763.json",
+      "gold": "18",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/159.json",
+      "gold": "341",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "gold": "-\\frac{5}{4}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "gold": "336",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/760.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/574.json",
+      "gold": "11",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/364.json",
+      "gold": "\\frac{1}{5120}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/600.json",
+      "gold": "2039191",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/363.json",
+      "gold": "-8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/407.json",
+      "gold": "8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "gold": "4561",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "gold": "163",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/214.json",
+      "gold": "2079",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/451.json",
+      "gold": "100100",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/209.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/9.json",
+      "gold": "48",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/491.json",
+      "gold": "30",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/370.json",
+      "gold": "41",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/55.json",
+      "gold": "190",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/33.json",
+      "gold": "11189",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/182.json",
+      "gold": "1241",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/461.json",
+      "gold": "216",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "gold": "7",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/413.json",
+      "gold": "35",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/283.json",
+      "gold": "5",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/529.json",
+      "gold": "22",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "gold": "21022",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/319.json",
+      "gold": "8",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/247.json",
+      "gold": "144",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/386.json",
+      "gold": "180",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/532.json",
+      "gold": "89898",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/655.json",
+      "gold": "10090",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/449.json",
+      "gold": "3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/528.json",
+      "gold": "1:1",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/145.json",
+      "gold": "1208",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/570.json",
+      "gold": "32",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/294.json",
+      "gold": "30",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "gold": "9",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/379.json",
+      "gold": "27",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/540.json",
+      "gold": "6\\sqrt{7}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/624.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/417.json",
+      "gold": "50,\\!625",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "gold": "133",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/496.json",
+      "gold": "6",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "gold": "3 \\sqrt{3}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "gold": "159",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/368.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/64.json",
+      "gold": "5 \\pi",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/285.json",
+      "gold": "3 + \\sqrt{6}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/225.json",
+      "gold": "\\frac{\\sqrt{6}}{3}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/404.json",
+      "gold": "\\frac{1}{2}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/408.json",
+      "gold": "\\frac{\\sqrt{3}}{2}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/535.json",
+      "gold": "14",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/399.json",
+      "gold": "2 \\sqrt{3} + 3",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/29.json",
+      "gold": "\\frac{3}{2}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/241.json",
+      "gold": "15 \\pi",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "gold": "4018",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/462.json",
+      "gold": "\\sqrt{109}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/346.json",
+      "gold": "43",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/74.json",
+      "gold": "\\frac{70}{39}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/171.json",
+      "gold": "0",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/57.json",
+      "gold": "\\frac{29}{15}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/398.json",
+      "gold": "2",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/40.json",
+      "gold": "11",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/471.json",
+      "gold": "4",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/369.json",
+      "gold": "\\frac{8}{21}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/406.json",
+      "gold": "\\frac{5\\pi}{4}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/373.json",
+      "gold": "\\frac{1}{9}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/59.json",
+      "gold": "144",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/469.json",
+      "gold": "3^{2007}",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/140.json",
+      "gold": "11",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/279.json",
+      "gold": "-3",
+      "n_variants": 1,
+      "accepted": 1
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/251.json",
+      "gold": "\\frac{75 \\sqrt{3}}{67}",
+      "n_variants": 2,
+      "accepted": 2
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/477.json",
+      "gold": "\\frac{9}{2}",
+      "n_variants": 2,
+      "accepted": 2
+    }
+  ]
+}

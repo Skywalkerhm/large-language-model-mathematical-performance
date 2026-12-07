@@ -1,0 +1,590 @@
+{
+  "title": "ReaderPlus Independent-1024 + Operator auxiliary experiment",
+  "date": "2026-10-24",
+  "count": 1000,
+  "protocol": {
+    "reused": [
+      "ReaderPlus Independent-1024 result for all 1,000 questions",
+      "4B Native four-order result for all 1,000 questions",
+      "DeepSeek-Flash 4.1 four-order result for all 1,000 questions"
+    ],
+    "new_run": "Only the 4B SemState Operator route. A structured target must (1) be supported by an explicit question-level action intent, (2) finish with verified symbolic execution, and (3) match exactly one answer option. Otherwise the saved Independent-1024 answer is used unchanged.",
+    "selection_blind_to_gold": true,
+    "label": "ReaderPlus Independent-1024 + Operator (tool-enhanced)",
+    "readerplus_runtime": {
+      "available": true,
+      "written_problem_available": true,
+      "scope": "实验性：少量明确写出的微积分目标（含受限分式线性根式换元）、单变量实数方程、显式向量内积/叉积、受限向量投影模长与有界复多项式根；新动作尚无专项 Reader 训练或独立准确率评测",
+      "checkpoint": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\semstate_math_lab\\checkpoints\\reader_pilot_v2_4b.pt",
+      "input_checkpoint": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\semstate_math_lab\\checkpoints\\joint_problem_v3_4b.pt",
+      "compatible": true,
+      "model": "Qwen3.5-4B",
+      "model_hidden_size": 2560,
+      "reader_feature_dim": 2560,
+      "reason": ""
+    }
+  },
+  "result": {
+    "readerplus_correct": 790,
+    "readerplus_accuracy": 0.79,
+    "operator_correct": 791,
+    "operator_accuracy": 0.791,
+    "delta_correct": 1,
+    "delta_accuracy": 0.001,
+    "changed_count": 1,
+    "changed_correct": 1,
+    "changed_wrong": 0
+  },
+  "operator_funnel": {
+    "proposed_question_count": 7,
+    "proposed_coverage": 0.007,
+    "proposed_target_count": 13,
+    "intent_accepted_question_count": 2,
+    "intent_accepted_target_count": 2,
+    "rejected_target_count": 10,
+    "completed_target_count": 1,
+    "verified_target_count": 1,
+    "uniquely_mapped_target_count": 1,
+    "override_question_count": 1,
+    "override_rate_all_questions": 0.001,
+    "attempted_subset_before_correct": 1,
+    "attempted_subset_after_correct": 2,
+    "attempted_subset_count": 2
+  },
+  "incremental_operator_cost": {
+    "input_tokens": 336,
+    "generated_tokens": 0,
+    "total_tokens": 336,
+    "inference_seconds": 3.96,
+    "model_load_seconds": 4.061,
+    "evaluation_wall_seconds": 18.679
+  },
+  "comparison": {
+    "readerplus_1024": {
+      "correct": 790,
+      "accuracy": 0.79,
+      "input_tokens": 1504131,
+      "generated_tokens": 269947,
+      "total_tokens": 1774078,
+      "seconds": 11438.414
+    },
+    "readerplus_operator": {
+      "correct": 791,
+      "accuracy": 0.791,
+      "input_tokens": 1504467,
+      "generated_tokens": 269947,
+      "total_tokens": 1774414,
+      "seconds": 11442.374
+    },
+    "native_4b": {
+      "correct": 389,
+      "accuracy": 0.389,
+      "input_tokens": 618148,
+      "generated_tokens": 16000,
+      "total_tokens": 634148,
+      "seconds": 1229.893
+    },
+    "deepseek_flash_41_four_order": {
+      "correct": 736,
+      "accuracy": 0.736,
+      "input_tokens": 512408,
+      "generated_tokens": 5568,
+      "total_tokens": 517976,
+      "seconds": 326.812,
+      "workers": 8,
+      "unanimous": 514,
+      "single_order_correct": 677,
+      "single_order_accuracy": 0.677
+    }
+  },
+  "pairwise": {
+    "operator_vs_readerplus_1024": {
+      "only_a": 1,
+      "only_b": 0,
+      "both": 790,
+      "neither": 209,
+      "mcnemar_exact_p": 1.0
+    },
+    "operator_vs_native": {
+      "only_a": 446,
+      "only_b": 44,
+      "both": 345,
+      "neither": 165,
+      "mcnemar_exact_p": 8.333078920352121e-85
+    },
+    "operator_vs_deepseek4": {
+      "only_a": 173,
+      "only_b": 118,
+      "both": 618,
+      "neither": 91,
+      "mcnemar_exact_p": 0.0015044931553041898
+    }
+  },
+  "subject": {
+    "algebra": {
+      "count": 256,
+      "readerplus": 222,
+      "operator": 223,
+      "native": 84,
+      "deepseek4": 187
+    },
+    "counting_and_probability": {
+      "count": 75,
+      "readerplus": 52,
+      "operator": 52,
+      "native": 32,
+      "deepseek4": 57
+    },
+    "geometry": {
+      "count": 96,
+      "readerplus": 77,
+      "operator": 77,
+      "native": 44,
+      "deepseek4": 79
+    },
+    "intermediate_algebra": {
+      "count": 169,
+      "readerplus": 114,
+      "operator": 114,
+      "native": 62,
+      "deepseek4": 104
+    },
+    "number_theory": {
+      "count": 133,
+      "readerplus": 104,
+      "operator": 104,
+      "native": 40,
+      "deepseek4": 89
+    },
+    "prealgebra": {
+      "count": 198,
+      "readerplus": 168,
+      "operator": 168,
+      "native": 91,
+      "deepseek4": 166
+    },
+    "precalculus": {
+      "count": 73,
+      "readerplus": 53,
+      "operator": 53,
+      "native": 36,
+      "deepseek4": 54
+    }
+  },
+  "cases": [
+    {
+      "id": "test/algebra/1338.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+      "candidates": [
+        "66",
+        "54",
+        "49",
+        "70"
+      ],
+      "candidate_canonical": [
+        "Integer(66)",
+        "Integer(54)",
+        "Integer(49)",
+        "Integer(70)"
+      ],
+      "independent_final_index": 2,
+      "independent_correct": false,
+      "operator_final_index": 0,
+      "operator_correct": true,
+      "operator_changed": true,
+      "operator_attempted": true,
+      "operator_override_applied": true,
+      "operator_proposed_candidates": [
+        {
+          "task": "differentiate",
+          "target_latex": "\\frac{d}{d x} x",
+          "source_span_index": 0
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "source_span_index": 0
+        },
+        {
+          "task": "solve_equation",
+          "target_latex": "\\sqrt[3]{\\left(x^{2} - 4 x\\right) + 4} = 16",
+          "source_span_index": 1
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "differentiate",
+          "target_latex": "\\frac{d}{d x} x",
+          "reason": "question_does_not_explicitly_request_this_action"
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [
+        {
+          "task": "solve_equation",
+          "variable": "x",
+          "span_index": 1,
+          "target_latex": "\\sqrt[3]{\\left(x^{2} - 4 x\\right) + 4} = 16",
+          "target_canonical": "Equality(Pow(Add(Add(Pow(Symbol('x'), Integer(2)), Mul(Integer(-1), Mul(Integer(4), Symbol('x')))), Integer(4)), Rational(1, 3)), Integer(16))",
+          "has_final_answer": true,
+          "stop_reason": "completed",
+          "route_source": "reader",
+          "result_plain": "{-62, 66}",
+          "result_canonical": "FiniteSet(Integer(-62), Integer(66))",
+          "input_tokens": 175,
+          "generated_tokens": 0,
+          "inference_seconds": 0.991,
+          "load_seconds": 4.061,
+          "verification": {
+            "status": "verified",
+            "label": "符号步骤通过",
+            "detail": "已逐步用 SymPy 检查；这不是形式证明，也不是独立题库准确率。"
+          },
+          "selected_problem_target": null,
+          "trace_actions": [
+            "solve_equation"
+          ],
+          "mapped_option_indices": [
+            0
+          ],
+          "eligible_for_override": true
+        }
+      ],
+      "operator_input_tokens": 175,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.991,
+      "operator_load_seconds": 4.061
+    },
+    {
+      "id": "math_test/algebra/536.json",
+      "subject": "algebra",
+      "gold_index": 0,
+      "question": "Solve for the smallest value of $x$ such that $24x^2 + 17x - 20 = 0.$ Express your answer as a simplified common fraction.",
+      "candidates": [
+        "- \\frac{4}{3}",
+        "- \\frac{3}{2}",
+        "- \\frac{3}{4}",
+        "- \\frac{2}{3}"
+      ],
+      "candidate_canonical": [
+        "Mul(Integer(-1), Integer(4), Pow(Integer(3), Integer(-1)))",
+        "Mul(Integer(-1), Integer(3), Pow(Integer(2), Integer(-1)))",
+        "Mul(Integer(-1), Integer(3), Pow(Integer(4), Integer(-1)))",
+        "Mul(Integer(-1), Integer(2), Pow(Integer(3), Integer(-1)))"
+      ],
+      "independent_final_index": 0,
+      "independent_correct": true,
+      "operator_final_index": 0,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": false,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "differentiate",
+          "target_latex": "\\frac{d}{d x} x",
+          "source_span_index": 0
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "source_span_index": 0
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "differentiate",
+          "target_latex": "\\frac{d}{d x} x",
+          "reason": "question_does_not_explicitly_request_this_action"
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [],
+      "operator_input_tokens": 0,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.0,
+      "operator_load_seconds": 0.0
+    },
+    {
+      "id": "math_test/algebra/200.json",
+      "subject": "algebra",
+      "gold_index": 2,
+      "question": "A triangle is formed with edges along the line $y=\\frac{2}{3}x+5$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $20$, find the sum of all possible integral values of $k$.",
+      "candidates": [
+        "-275",
+        "-400",
+        "-120",
+        "-125"
+      ],
+      "candidate_canonical": [
+        "Integer(-275)",
+        "Integer(-400)",
+        "Integer(-120)",
+        "Integer(-125)"
+      ],
+      "independent_final_index": 2,
+      "independent_correct": true,
+      "operator_final_index": 2,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": false,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "source_span_index": 1
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int k\\, dk",
+          "source_span_index": 4
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "reason": "question_does_not_explicitly_request_this_action"
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int k\\, dk",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [],
+      "operator_input_tokens": 0,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.0,
+      "operator_load_seconds": 0.0
+    },
+    {
+      "id": "math_test/geometry/281.json",
+      "subject": "geometry",
+      "gold_index": 2,
+      "question": "In a triangle with side lengths 5, 6 and $x$, what is the sum of all possible integral values of $x$?",
+      "candidates": [
+        "63",
+        "77",
+        "54",
+        "61"
+      ],
+      "candidate_canonical": [
+        "Integer(63)",
+        "Integer(77)",
+        "Integer(54)",
+        "Integer(61)"
+      ],
+      "independent_final_index": 2,
+      "independent_correct": true,
+      "operator_final_index": 2,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": false,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "source_span_index": 0
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "source_span_index": 1
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int x\\, dx",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [],
+      "operator_input_tokens": 0,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.0,
+      "operator_load_seconds": 0.0
+    },
+    {
+      "id": "math_test/intermediate_algebra/397.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 0,
+      "question": "What is the maximum degree of a polynomial of the form $\\sum_{i=0}^n a_i x^{n-i}$ with $a_i = \\pm 1$ for $0 \\leq i \\leq n, 1 \\leq n$, such that all the zeros are real?",
+      "candidates": [
+        "3",
+        "5",
+        "0",
+        "9"
+      ],
+      "candidate_canonical": [
+        "Integer(3)",
+        "Integer(5)",
+        "Integer(0)",
+        "Integer(9)"
+      ],
+      "independent_final_index": 0,
+      "independent_correct": true,
+      "operator_final_index": 0,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": false,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "summation",
+          "target_latex": "\\sum_{i=0}^{n} a_{i} x^{- i + n}",
+          "source_span_index": 0
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "summation",
+          "target_latex": "\\sum_{i=0}^{n} a_{i} x^{- i + n}",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [],
+      "operator_input_tokens": 0,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.0,
+      "operator_load_seconds": 0.0
+    },
+    {
+      "id": "math_test/intermediate_algebra/529.json",
+      "subject": "intermediate_algebra",
+      "gold_index": 2,
+      "question": "Let $f(r) = \\sum_{j=2}^{2008} \\frac{1}{j^r} = \\frac{1}{2^r}+ \\frac{1}{3^r}+ \\dots + \\frac{1}{2008^r}$. Find $\\sum_{k=2}^{\\infty} f(k)$.",
+      "candidates": [
+        "\\frac{10}{89}",
+        "-2 + 2 \\sqrt{2}",
+        "\\frac{2007}{2008}",
+        "\\frac{10201}{200}"
+      ],
+      "candidate_canonical": [
+        "Mul(Integer(10), Pow(Integer(89), Integer(-1)))",
+        "Add(Integer(-2), Mul(Integer(2), Pow(Integer(2), Rational(1, 2))))",
+        "Mul(Integer(2007), Pow(Integer(2008), Integer(-1)))",
+        "Mul(Integer(10201), Pow(Integer(200), Integer(-1)))"
+      ],
+      "independent_final_index": 2,
+      "independent_correct": true,
+      "operator_final_index": 2,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": true,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "summation",
+          "target_latex": "\\sum_{k=2}^{\\infty} f{\\left(k \\right)}",
+          "source_span_index": 1
+        }
+      ],
+      "operator_rejected_candidates": [],
+      "operator_attempts": [
+        {
+          "task": "summation",
+          "variable": null,
+          "span_index": 1,
+          "target_latex": "\\sum_{k=2}^{\\infty} f{\\left(k \\right)}",
+          "target_canonical": "Sum(Function('f')(Symbol('k')), Tuple(Symbol('k'), Integer(2), oo))",
+          "has_final_answer": false,
+          "stop_reason": "all_scored_transitions_rejected",
+          "route_source": "reader",
+          "result_plain": "Sum(f(k), (k, 2, oo))",
+          "result_canonical": "Sum(Function('f')(Symbol('k')), Tuple(Symbol('k'), Integer(2), oo))",
+          "input_tokens": 161,
+          "generated_tokens": 0,
+          "inference_seconds": 2.969,
+          "load_seconds": 0.0,
+          "verification": {
+            "status": "undetermined",
+            "label": "未完成",
+            "detail": "已逐步用 SymPy 检查；这不是形式证明，也不是独立题库准确率。"
+          },
+          "selected_problem_target": null,
+          "trace_actions": [],
+          "mapped_option_indices": [],
+          "eligible_for_override": false
+        }
+      ],
+      "operator_input_tokens": 161,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 2.969,
+      "operator_load_seconds": 0.0
+    },
+    {
+      "id": "math_test/number_theory/215.json",
+      "subject": "number_theory",
+      "gold_index": 2,
+      "question": "How many positive integers $t$ will make the expression $\\frac{19}{t}+\\frac{5}{t}$ have an integral value?",
+      "candidates": [
+        "5",
+        "4",
+        "8",
+        "6"
+      ],
+      "candidate_canonical": [
+        "Integer(5)",
+        "Integer(4)",
+        "Integer(8)",
+        "Integer(6)"
+      ],
+      "independent_final_index": 2,
+      "independent_correct": true,
+      "operator_final_index": 2,
+      "operator_correct": true,
+      "operator_changed": false,
+      "operator_attempted": false,
+      "operator_override_applied": false,
+      "operator_proposed_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int t\\, dt",
+          "source_span_index": 0
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int \\left(\\frac{5}{t} + \\frac{19}{t}\\right)\\, dt",
+          "source_span_index": 1
+        }
+      ],
+      "operator_rejected_candidates": [
+        {
+          "task": "integrate",
+          "target_latex": "\\int t\\, dt",
+          "reason": "question_does_not_explicitly_request_this_action"
+        },
+        {
+          "task": "integrate",
+          "target_latex": "\\int \\left(\\frac{5}{t} + \\frac{19}{t}\\right)\\, dt",
+          "reason": "question_does_not_explicitly_request_this_action"
+        }
+      ],
+      "operator_attempts": [],
+      "operator_input_tokens": 0,
+      "operator_generated_tokens": 0,
+      "operator_inference_seconds": 0.0,
+      "operator_load_seconds": 0.0
+    }
+  ],
+  "conclusion": {
+    "accuracy_change": "Only +1/1,000 (+0.10 percentage point); not evidence of broad improvement.",
+    "coverage": "Only 7/1,000 questions yield any structured target; after the explicit-intent guard only 2 targets execute, and 1 produces a verified unique option.",
+    "bottleneck": "The bottleneck is problem-to-formula interpretation and operator coverage, not symbolic execution speed.",
+    "interpretation": "This experiment tests ReaderPlus plus an external symbolic operator. It must not be presented as a pure Reader result or as an apples-to-apples no-tool model."
+  }
+}

@@ -1,0 +1,4833 @@
+{
+  "summary": {
+    "n": 804,
+    "max_input_tokens": 2549,
+    "pass": true
+  },
+  "rows": [
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/620.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1194
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/620.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/620.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/620.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 145
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/778.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/778.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1194
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/778.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/778.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/905.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 140
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/905.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/905.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1209
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/905.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/20.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/20.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/20.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/20.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 137
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/866.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 177
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/866.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/866.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1202
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/866.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 137
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/595.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1955
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/595.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 930
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/595.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 954
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/595.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1979
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1091.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1091.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1091.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 128
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1091.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1106.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 196
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1106.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1221
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1106.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1106.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/542.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/542.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/542.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/542.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/739.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/739.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/739.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 134
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/739.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/196.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1157
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/196.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 132
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/196.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 156
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/196.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/791.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1211
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/791.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/791.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/791.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/479.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/479.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/479.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/479.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/234.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/234.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/234.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 129
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/234.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1170.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1160
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1170.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1170.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 135
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/1170.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/765.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/765.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/765.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 141
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/algebra/765.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1164
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/258.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/258.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/258.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/258.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/54.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1383
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/54.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 358
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/54.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 378
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/54.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1403
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/273.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/273.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/273.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/273.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1203
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/103.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 325
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/103.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 301
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/103.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1326
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/103.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1350
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/459.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/459.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/459.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/459.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/15.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/15.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/15.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/15.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/82.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1164
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/82.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/82.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/82.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/51.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1277
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/51.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 209
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/51.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1233
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/51.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 253
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/215.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/215.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1238
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/215.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/215.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 213
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/444.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1258
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/444.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 273
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/444.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 233
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/444.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1298
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1218
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 147
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/416.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/416.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 175
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/416.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/416.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 135
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/400.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/400.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 146
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/400.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/400.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/37.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 246
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/37.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1243
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/37.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 218
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/37.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1271
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/327.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 2505
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/327.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 1480
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/327.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 1524
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/327.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 2549
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/424.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1230
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/424.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 233
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/424.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/424.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1258
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/120.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1208
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/120.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/120.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/120.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/426.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/426.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/426.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1223
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/426.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/97.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/97.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/97.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/97.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/440.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 257
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/440.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1262
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/440.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 237
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/440.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1282
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/452.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/452.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/452.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/452.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1222
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/32.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 182
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/32.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1207
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/32.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/counting_and_probability/32.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 142
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/173.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1278
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/173.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 281
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/173.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 253
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/173.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1306
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/450.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 327
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/450.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1352
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/450.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1332
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/450.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 307
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/19.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1456
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/19.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 431
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/19.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1412
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/19.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 387
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/65.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/65.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/65.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1232
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/65.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 208
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/198.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/198.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 135
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/198.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/198.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1160
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/201.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1449
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/201.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1477
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/201.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 452
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/201.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 424
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/381.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1329
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/381.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 286
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/381.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1309
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/381.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 306
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/56.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/56.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1263
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/56.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 238
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/56.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/85.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 379
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/85.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 419
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/85.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1404
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/85.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1444
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/454.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1547
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/454.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 523
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/454.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1571
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/454.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 547
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/231.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/231.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/231.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/231.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1175
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/304.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 310
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/304.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1315
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/304.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1335
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/304.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 290
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/204.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 2210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/204.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 1185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/204.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 1231
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/204.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 2256
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/190.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 326
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/190.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1371
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/190.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1351
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/190.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 346
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/390.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/390.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/390.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 243
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/390.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1268
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/60.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 325
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/60.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1311
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/60.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1350
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/60.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 286
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/34.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 417
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/34.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1466
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/34.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1442
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/34.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 441
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/410.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1262
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/410.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 261
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/410.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 237
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/410.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1286
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/357.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/357.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/357.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/357.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/135.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 410
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/135.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 386
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/135.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1411
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/135.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1435
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/232.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1310
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/232.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1334
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/232.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 285
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/232.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 309
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/275.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 733
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/275.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1758
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/275.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1806
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/275.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 781
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/291.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 124
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/291.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/291.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/291.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/321.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1271
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/321.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 226
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/321.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 246
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/321.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1251
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/474.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/474.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/474.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1223
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/474.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/176.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 562
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/176.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 542
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/176.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1566
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/176.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1586
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/143.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/143.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1240
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/143.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 239
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/143.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1264
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/134.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 264
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/134.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 288
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/134.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1289
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/geometry/134.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1313
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/673.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/673.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/673.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/673.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/590.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/590.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/590.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 136
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/590.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/347.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/347.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/347.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/347.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/639.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/639.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/639.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 141
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/639.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/86.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/86.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/86.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 200
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/86.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 156
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/770.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1279
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/770.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 254
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/770.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 282
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/770.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1307
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/386.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/386.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/386.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1220
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/386.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1240
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/211.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/211.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/211.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/211.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 141
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/37.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1242
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/37.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 241
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/37.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1266
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/37.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/442.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1200
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/442.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/442.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/442.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 152
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/800.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/800.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 130
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/800.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/800.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/234.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/234.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/234.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/234.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/466.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1219
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/466.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 244
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/466.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1269
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/466.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 194
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 157
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1182
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1206
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1223
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/799.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/799.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/799.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/799.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 134
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/780.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/780.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/780.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1226
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/780.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1206
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/332.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 218
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/332.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1243
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/332.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/332.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/415.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 214
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/415.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1263
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/415.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1239
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/415.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 238
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/827.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 203
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/827.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/827.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 142
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/827.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1228
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/592.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/592.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/592.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/592.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 136
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/241.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1278
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/241.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 281
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/241.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 253
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/241.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1306
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/304.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/304.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/304.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/304.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 129
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/493.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/493.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/493.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 135
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/493.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/130.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1209
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/130.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/130.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/130.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 160
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/652.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 177
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/652.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1202
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/652.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/652.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/134.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/134.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1250
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/134.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1226
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/134.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/506.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 128
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/506.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/506.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/506.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/752.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/752.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/752.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/752.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 130
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/537.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/537.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/537.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/537.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 153
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/656.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/656.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/656.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/656.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/577.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1245
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/577.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 220
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/577.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 248
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/577.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1273
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/789.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1250
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/789.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 226
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/789.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1200
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/789.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/394.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 137
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/394.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/394.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1203
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/394.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 178
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/703.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1212
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/703.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/703.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/703.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/225.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1235
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/225.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1263
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/225.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/225.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 238
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/609.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/609.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 227
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/609.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1252
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/609.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/307.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1257
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/307.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/307.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 232
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/307.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/778.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1215
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/778.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/778.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/778.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1235
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/233.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1242
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/233.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1222
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/233.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/233.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/317.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/317.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/317.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 142
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/317.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/685.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/685.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/685.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/685.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/418.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/418.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/418.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 160
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/418.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 140
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/93.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/93.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/93.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/93.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1212
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/2.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 157
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/2.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1206
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/2.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1182
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/2.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/425.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/425.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/425.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/425.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/172.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 137
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/172.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1142
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/172.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 117
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/172.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/181.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/181.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1214
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/181.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 189
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/181.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/732.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/732.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/732.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/732.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 147
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/117.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/117.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 131
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/117.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/117.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 196
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1221
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 172
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/331.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/331.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1230
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/331.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1250
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/331.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/815.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 194
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/815.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1191
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/815.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/815.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1219
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/753.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1403
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/753.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1383
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/753.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 360
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/753.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 380
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/60.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/60.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/60.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/60.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1191
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/646.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1242
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/646.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/646.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 197
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/646.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1222
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/857.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/857.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1214
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/857.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 189
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/857.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/268.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/268.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 134
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/268.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/268.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/763.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/763.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/763.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/763.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/159.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/159.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1189
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/159.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 164
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/159.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1235
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1191
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 156
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1209
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/760.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/760.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/760.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 182
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/760.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1207
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/574.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/574.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1230
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/574.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1206
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/574.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/364.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/364.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 150
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/364.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1175
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/364.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1235
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/600.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/600.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1268
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/600.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1229
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/600.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 243
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/363.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 121
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/363.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/363.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1146
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/363.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 141
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/407.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/407.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1221
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/407.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/407.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 196
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1203
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 147
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 122
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1147
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 150
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1175
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/214.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1219
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/214.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/214.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/214.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/209.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/209.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/209.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/209.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/9.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 114
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/9.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/9.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/9.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/491.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 130
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/491.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/491.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/491.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/370.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/370.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 182
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/370.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/370.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1207
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/55.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 145
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/55.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/55.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/55.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 173
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/33.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/33.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/33.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/33.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 114
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/182.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 111
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/182.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1136
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/182.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/182.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 143
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/461.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 111
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/461.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/461.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1164
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/461.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1136
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/413.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1164
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/413.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1188
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/413.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/413.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 163
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/283.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/283.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 160
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/283.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/283.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 140
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/529.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 147
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/529.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/529.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/529.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 143
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/319.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 162
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/319.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 142
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/319.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/number_theory/319.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/386.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 322
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/386.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 350
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/386.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1375
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/386.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1347
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/532.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 134
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/532.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/532.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1196
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/532.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/655.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/655.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1139
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/655.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/655.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 114
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/449.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 181
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/449.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1206
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/449.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1226
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/449.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/145.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1602
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/145.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1570
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/145.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 545
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/145.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 577
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/570.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/570.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/570.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1155
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/570.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 130
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/294.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1289
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/294.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1313
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/294.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 288
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/294.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 264
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1439
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1419
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 394
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 414
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/379.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/379.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/379.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 143
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/379.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/540.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1345
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/540.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 320
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/540.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1387
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/540.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 362
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/624.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/624.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 144
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/624.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 124
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/624.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/417.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1743
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/417.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 718
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/417.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 755
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/417.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1780
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 123
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/496.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/496.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/496.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/496.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 159
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1241
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 216
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1179
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 154
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 126
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/368.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/368.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1212
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/368.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/368.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 187
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/64.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 144
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/64.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1209
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/64.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/64.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 184
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/285.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 211
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/285.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1236
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/285.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/285.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/225.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1174
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/225.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/225.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/225.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 200
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/404.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1210
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/404.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1250
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/404.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/404.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 185
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/408.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1243
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/408.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/408.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/408.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 218
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/535.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 200
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/535.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/535.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1201
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/535.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1225
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/399.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/399.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1242
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/399.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/399.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 217
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/29.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1152
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/29.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1192
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/29.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 167
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/29.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 127
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/241.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 123
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/241.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1148
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/241.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1193
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/241.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 168
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1255
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1223
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 230
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 198
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/462.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 146
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/462.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/462.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 199
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/462.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/346.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1237
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/346.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1213
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/346.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 188
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/346.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 212
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/74.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1211
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/74.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/74.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 133
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/74.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/171.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1166
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/171.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1186
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/171.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 141
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/171.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 161
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/57.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1195
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/57.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1144
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/57.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 119
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/57.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 170
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/398.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 124
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/398.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 144
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/398.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1149
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/398.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1169
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/40.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 189
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/40.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1238
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/40.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 213
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/40.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1214
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/471.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1176
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/471.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/471.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1196
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/471.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 151
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/369.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1249
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/369.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 180
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/369.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 224
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/369.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1205
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/406.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1229
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/406.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 146
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/406.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 204
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/406.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1171
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/373.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 118
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/373.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1183
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/373.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1143
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/373.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/59.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 188
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/59.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1241
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/59.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 216
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/59.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1213
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/469.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 165
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/469.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 219
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/469.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1244
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/469.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1190
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/140.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1134
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/140.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1158
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/140.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 109
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/140.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 133
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/279.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 254
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/279.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1259
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/279.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 234
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/279.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1279
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/251.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1346
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/251.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1292
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/251.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 267
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/251.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 321
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/477.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 246
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/477.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 1271
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/477.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 1231
+    },
+    {
+      "set": "primary",
+      "question_id": "paired_math_v2/precalculus/477.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 206
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/451.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 754
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/451.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 180
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/451.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 712
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/451.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 138
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/247.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 114
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/247.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 734
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/247.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 706
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/number_theory/247.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 142
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/prealgebra/528.json",
+      "condition_id": "EMPTY_NOOPT_32",
+      "input_tokens": 147
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/prealgebra/528.json",
+      "condition_id": "EMPTY_OPT_32",
+      "input_tokens": 189
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/prealgebra/528.json",
+      "condition_id": "DRAFT_OPT_32",
+      "input_tokens": 386
+    },
+    {
+      "set": "sensitivity",
+      "question_id": "paired_math_v2/prealgebra/528.json",
+      "condition_id": "DRAFT_NOOPT_32",
+      "input_tokens": 344
+    }
+  ]
+}

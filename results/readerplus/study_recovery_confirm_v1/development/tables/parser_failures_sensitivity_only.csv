@@ -1,0 +1,3 @@
+question_id,condition_id,raw_generated_text,stop_reason
+paired_math_v2/number_theory/451.json,DRAFT_NOOPT_32,Final answer: 100100_b,eos
+paired_math_v2/number_theory/247.json,DRAFT_NOOPT_32,Final answer: 144_{62},eos

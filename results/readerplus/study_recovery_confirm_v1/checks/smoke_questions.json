@@ -1,0 +1,16 @@
+{
+  "seed": 2026110302,
+  "selection_rule": "ascending SHA256(seed|question_id) from primary 198",
+  "questions": [
+    "paired_math_v2/precalculus/398.json",
+    "paired_math_v2/geometry/60.json",
+    "paired_math_v2/number_theory/209.json",
+    "paired_math_v2/precalculus/225.json",
+    "paired_math_v2/geometry/410.json",
+    "paired_math_v2/precalculus/251.json",
+    "paired_math_v2/intermediate_algebra/418.json",
+    "paired_math_v2/precalculus/408.json",
+    "paired_math_v2/intermediate_algebra/673.json",
+    "paired_math_v2/precalculus/535.json"
+  ]
+}

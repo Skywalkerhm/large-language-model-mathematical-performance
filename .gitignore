@@ -1,0 +1,31 @@
+# credentials and local configuration
+key.rtf
+api-key.txt
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# models and large binaries
+*.safetensors
+*.bin
+*.gguf
+*.pt
+!data/latent_judgment/hidden_states.pt
+!results/latent_judgment/model/latent_k4.pt
+
+# logs and caches
+*.log
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db

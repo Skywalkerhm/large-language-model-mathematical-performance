@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-24",
+  "role": "frozen active-solve evaluation set; do not tune prompts on these answers",
+  "source": "data/independent/olympiadbench/OLYMPIADBENCH_TEXT_MATH_EN_670_STRICT_CLEAN.jsonl",
+  "output": "data/independent/olympiadbench/ACTIVE_100_NUMERIC.jsonl",
+  "seed": "20261024-active-open",
+  "source_count": 670,
+  "eligible_single_numeric_count": 504,
+  "eligible_by_subject": {
+    "algebra": 181,
+    "combinatorics": 113,
+    "geometry": 114,
+    "number_theory": 96
+  },
+  "selected_by_subject": {
+    "algebra": 36,
+    "combinatorics": 22,
+    "geometry": 23,
+    "number_theory": 19
+  },
+  "selected_allocation": {
+    "combinatorics": 22,
+    "number_theory": 19,
+    "algebra": 36,
+    "geometry": 23
+  },
+  "count": 100,
+  "output_sha256": "bba4dfa3615e771345fefc4a5402e29da4f9b1aef9ec388ae50377b0994dbb09",
+  "selection": "Stratified by subject; deterministic SHA-256 ordering within subject; only strict-clean single-answer Numerical questions.",
+  "gold_usage": "Gold answers are used only for later grading and are never included in model prompts or candidate-generation logic."
+}

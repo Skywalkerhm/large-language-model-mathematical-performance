@@ -1,0 +1,47 @@
+{
+  "study_version": "mechanism_audit_v2",
+  "phase": "P0_P1_P2",
+  "status": "automated_audit_complete_human_review_pending",
+  "seed": 2026110305,
+  "materials": 60,
+  "conditions": [
+    "O600_OPT_32",
+    "EMPTY_OPT_32",
+    "OFULL_OPT_32"
+  ],
+  "o600_equals_ofull_count": 0,
+  "prompt_sha256": {
+    "system": "c0fb4ddec76fafc9b156e43f8a4647a65b3caa0f9011f343d33459e7bc666146",
+    "initial": "d04af7feacb1f42307d8d16a3a3aeedb763accbd533cb107ac3bc013c107687e",
+    "completion": "fbdfcda01a8bb57865b9f790c79fe1ca1a1dbabc636f549d0adae1fc64174271"
+  },
+  "model_path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b",
+  "model_hash": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+  "tokenizer_hash": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "chat_template_hash": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "materials_sha256": "c64a8bb43ee04027b1576ed0c6970979e11305ffc456dad7237919ebf13ad81d",
+  "full_schedule_sha256": "e4960501a1f57bd6fad5469a5494c9ac7ecfad6ebbf32d6cee1db1307d2235af",
+  "smoke_schedule_sha256": "abf26e88c2137e152168a806404dc8335003d7aff597b428675848461e6500ca",
+  "p2_runs": 180,
+  "p2_technical_retries": 0,
+  "p3_status": "not_started_no_confirmed_mechanism_claim",
+  "human_review_pending": {
+    "cohort_dual_review": 201,
+    "material_semantic_review": 60,
+    "error_target_disagreements": 14
+  },
+  "result_sha256": {
+    "raw/p2_completion_runs.jsonl": "01EDCACAB8103D761F568C59943698AEF4E9B1FAAC2043AE53FFCF46D2FB8A93",
+    "raw/p2_smoke_runs.jsonl": "95393066C560988F6FB673AF3473DF22F7928CF8C253D0A33745C57AF84AF9AE",
+    "RESULTS_JSON.json": "A46E0EE2727AAAA9B5C6153F6868A065E76BAD27DD1C113899CAC1666C8056A5",
+    "RESULTS_CN.md": "3A583DD3CB0350357B69F7D701D9632AF6B736D5BC80AD3DE68952BA7A6E84DC",
+    "audits/cohort_audit.csv": "6491C3141A0E9D18C9D1F4228208E7EB72E7A416CEC63FA156C322134A65D3A2",
+    "audits/scorer_diff.csv": "6C3FB52FDFAE522097D507DF0F243FFA7C403FB29802B1623214202B7DCC14A8",
+    "audits/material_audit.csv": "88CB7E102649B3A5E757B1F4C49A4C99D2D9805A0D2D9B4158B6C5888414A4A2",
+    "analysis/answer_transitions.csv": "9E4B68BD44E1ECEF4FD262C8FF80CF2303E1A858823C519373C7C9212492C4DE",
+    "analysis/error_targets_blinded.csv": "B83C353E9B3FB12E8AEF480E30C1FA12E9CA7DDAE88C553589EF6D6853B527CB",
+    "tables/condition_results.csv": "0535C2305F0EBB78E61800455507474A0256D5BB07F3BB14597A8EBEBF07A5E0",
+    "tables/paired_tests.csv": "90D346EF62065D8AEF2CF9C9D86A931F9B9489EB2E2A3E0E8D785011F9279443",
+    "tables/transition_summary.csv": "4B5C1E7CF83B19E1ADA2A8C7A44754F5D3E2A6CD3C497EB904DF917B55EC1B74"
+  }
+}

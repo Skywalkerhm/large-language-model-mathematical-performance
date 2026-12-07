@@ -1,0 +1,71 @@
+{
+  "name": "ReaderPlus three-model 358 snapshot",
+  "frozen_at": "2026-10-21 Asia/Shanghai",
+  "files": [
+    {
+      "name": "DEEPSEEK_FLASH_41_TEST_358_FINAL.json",
+      "sha256": "0469376fd8b7c6a971ea4edf93a9360c128656917ec112e67c161bbb1d8306a5",
+      "bytes": 127736
+    },
+    {
+      "name": "READERPLUS_COST_BREAKDOWN.json",
+      "sha256": "e24274ea487e2d619aaa8a37e4afd89d706a6d7a19025caf8b8ea5f638c217b3",
+      "bytes": 104147
+    },
+    {
+      "name": "READERPLUS_LEAKAGE_AUDIT_SCREENSHOT.png",
+      "sha256": "6a26b7677f7d631c66a3078a1256d2500e4d37a7a0c3678d0cab32e0266a895c",
+      "bytes": 490244
+    },
+    {
+      "name": "READERPLUS_LEAKAGE_AUDIT.html",
+      "sha256": "485e27583ee976ea2233b9a1dc2a3c00dc720355996478470b5f43fbf3a3bfde",
+      "bytes": 11620
+    },
+    {
+      "name": "READERPLUS_LEAKAGE_AUDIT.json",
+      "sha256": "011e9046759d7ed69d889481d9278e51ff02cbbf1ca3b5b604f252731b186335",
+      "bytes": 14234
+    },
+    {
+      "name": "READERPLUS_TEST_358_FINAL.json",
+      "sha256": "1e2efbbdce3983af5ca330224abd5b14136cd803b05fcaf661f9ba9410a98ec3",
+      "bytes": 793751
+    },
+    {
+      "name": "READERPLUS_TEST_358_FINAL.jsonl",
+      "sha256": "9697fd29862ab788de85228f9a43eee531b3a24da4eddd073a1292b1f8478ed3",
+      "bytes": 649144
+    },
+    {
+      "name": "READERPLUS_TEST_358_NEAR_DUPLICATES.json",
+      "sha256": "3c4c7751a5646eb6226d43d8f250e4117971be6c105dc212a9c2b6777cd511f6",
+      "bytes": 223860
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_COST_ACCURACY_2MODEL.html",
+      "sha256": "b4379a93bc8d59238c5426c913ce5dea1b5bebff9e1f53f117f8dd18a05ed0b0",
+      "bytes": 19066
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_COST_ACCURACY.html",
+      "sha256": "cfda7d1540f5834473d2914faeccc1257370d03fa64630e797e0aee0445e4415",
+      "bytes": 17052
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_VS_DEEPSEEK41_COST_ACCURACY.html",
+      "sha256": "cfda7d1540f5834473d2914faeccc1257370d03fa64630e797e0aee0445e4415",
+      "bytes": 17052
+    },
+    {
+      "name": "READERPLUS_VS_NATIVE_VS_DEEPSEEK41_SCREENSHOT.png",
+      "sha256": "915095116e80bced246b769b70c7ec3c41214d49abd90c34aebeb105410f127b",
+      "bytes": 659735
+    },
+    {
+      "name": "THREE_MODEL_TEST_358_SUMMARY.json",
+      "sha256": "6ba64701304ce77ed21b2a12d2222cb738e7d1971b2659074c591aa57d59a8d9",
+      "bytes": 3431
+    }
+  ]
+}

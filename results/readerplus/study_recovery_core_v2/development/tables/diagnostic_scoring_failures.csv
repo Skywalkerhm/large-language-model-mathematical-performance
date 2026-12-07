@@ -1,0 +1,2 @@
+question_id,condition_id,raw_generated_text,submission_valid,stop_reason
+paired_math_v2/intermediate_algebra/419.json,DIAG_OPTIONS_ONLY_32,Final answer: 1. \frac{7}{25},True,eos

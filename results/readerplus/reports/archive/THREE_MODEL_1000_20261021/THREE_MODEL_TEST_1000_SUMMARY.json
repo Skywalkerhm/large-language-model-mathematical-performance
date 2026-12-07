@@ -1,0 +1,210 @@
+{
+  "task": "ReaderPlus vs 4B Native vs DeepSeek-V4.1-Flash, strict 1,000 MATH test numeric four-choice",
+  "count": 1000,
+  "models": {
+    "readerplus": {
+      "correct": 693,
+      "accuracy": 0.693,
+      "fast_correct": 415,
+      "fast_count": 548,
+      "fast_accuracy": 0.7572992700729927,
+      "slow_correct": 278,
+      "slow_count": 452,
+      "slow_accuracy": 0.6150442477876106,
+      "fallback_called": 237,
+      "fallback_applied": 167,
+      "seconds": 10113.761,
+      "input_tokens": 1619835,
+      "output_tokens": 231963,
+      "total_tokens": 1851798
+    },
+    "native_4b": {
+      "correct": 389,
+      "accuracy": 0.389,
+      "seconds": 1229.893,
+      "input_tokens": 618148,
+      "output_tokens": 16000,
+      "total_tokens": 634148
+    },
+    "deepseek_flash_41": {
+      "model_id": "deepseek-flash",
+      "model_name": "DeepSeek-V4.1-Flash-1017",
+      "single_order_correct": 677,
+      "single_order_accuracy": 0.677,
+      "four_order_correct": 736,
+      "four_order_accuracy": 0.736,
+      "seconds": 326.812,
+      "workers": 8,
+      "input_tokens": 512408,
+      "output_tokens": 5568,
+      "total_tokens": 517976,
+      "unanimous": 514
+    }
+  },
+  "pairwise": {
+    "readerplus_vs_native": {
+      "only_a": 360,
+      "only_b": 56,
+      "both": 333,
+      "neither": 251,
+      "mcnemar_exact_p": 1.8984906571158392e-55
+    },
+    "deepseek_vs_native": {
+      "only_a": 418,
+      "only_b": 71,
+      "both": 318,
+      "neither": 193,
+      "mcnemar_exact_p": 7.371078403411315e-61
+    },
+    "readerplus_vs_deepseek": {
+      "only_a": 131,
+      "only_b": 174,
+      "both": 562,
+      "neither": 133,
+      "mcnemar_exact_p": 0.01603683214039536
+    }
+  },
+  "subject": {
+    "algebra": {
+      "count": 256,
+      "readerplus": 196,
+      "native": 84,
+      "deepseek": 187
+    },
+    "counting_and_probability": {
+      "count": 75,
+      "readerplus": 46,
+      "native": 32,
+      "deepseek": 57
+    },
+    "geometry": {
+      "count": 96,
+      "readerplus": 72,
+      "native": 44,
+      "deepseek": 79
+    },
+    "intermediate_algebra": {
+      "count": 169,
+      "readerplus": 95,
+      "native": 62,
+      "deepseek": 104
+    },
+    "number_theory": {
+      "count": 133,
+      "readerplus": 82,
+      "native": 40,
+      "deepseek": 89
+    },
+    "prealgebra": {
+      "count": 198,
+      "readerplus": 157,
+      "native": 91,
+      "deepseek": 166
+    },
+    "precalculus": {
+      "count": 73,
+      "readerplus": 45,
+      "native": 36,
+      "deepseek": 54
+    }
+  },
+  "oracle_union": {
+    "readerplus_or_deepseek_correct": 867,
+    "accuracy": 0.867
+  },
+  "leakage_audit": {
+    "date": "2026-10-21",
+    "count": 1000,
+    "integrity": {
+      "unique_ids": 1000,
+      "unique_questions": 1000,
+      "id_overlap_with_train": 0,
+      "exact_question_overlap_with_train": 0,
+      "question_overlap_with_math500_source": 329,
+      "candidate_structures_valid": true,
+      "reused_old_358_count": 329,
+      "new_questions_count": 671,
+      "new_source_rows_verified": 671,
+      "output_sha256": "5b32b939519a94b5c5a9e8880693b99bbd943c63a94d537e4dda4664472b7e46"
+    },
+    "near_duplicate": {
+      "threshold": 0.8,
+      "max_jaccard": 0.7931034482758621,
+      "ge_080_count": 0,
+      "mean_best_jaccard": 0.46756466749607634,
+      "top10": [
+        [
+          0.793103,
+          "math_test/algebra/79.json",
+          "algebra:648"
+        ],
+        [
+          0.791667,
+          "test/intermediate_algebra/966.json",
+          "intermediate_algebra:767"
+        ],
+        [
+          0.790698,
+          "test/prealgebra/2057.json",
+          "prealgebra:1149"
+        ],
+        [
+          0.787879,
+          "math_test/algebra/257.json",
+          "algebra:923"
+        ],
+        [
+          0.785714,
+          "test/precalculus/1289.json",
+          "precalculus:255"
+        ],
+        [
+          0.785714,
+          "test/prealgebra/977.json",
+          "algebra:791"
+        ],
+        [
+          0.785714,
+          "test/algebra/668.json",
+          "algebra:396"
+        ],
+        [
+          0.785714,
+          "math_test/intermediate_algebra/575.json",
+          "intermediate_algebra:399"
+        ],
+        [
+          0.785714,
+          "math_test/counting_and_probability/189.json",
+          "counting_and_probability:134"
+        ],
+        [
+          0.785714,
+          "math_test/algebra/239.json",
+          "algebra:1583"
+        ]
+      ]
+    },
+    "subject_counts": {
+      "number_theory": 133,
+      "prealgebra": 198,
+      "intermediate_algebra": 169,
+      "geometry": 96,
+      "precalculus": 73,
+      "algebra": 256,
+      "counting_and_probability": 75
+    },
+    "gold_position_counts": {
+      "2": 227,
+      "3": 276,
+      "1": 244,
+      "0": 253
+    },
+    "verdict": {
+      "exact_train_leak": false,
+      "near_duplicate_ge_080": 0,
+      "pass": true
+    }
+  },
+  "note": "Strict benchmark: exact train overlap 0 and template Jaccard >=0.80 excluded. DeepSeek timing uses 8 concurrent API workers."
+}

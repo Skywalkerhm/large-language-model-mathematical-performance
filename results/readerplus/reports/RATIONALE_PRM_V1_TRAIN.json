@@ -1,0 +1,306 @@
+{
+  "selected_epoch": 3,
+  "train": {
+    "count": 4500,
+    "accuracy": 0.9946666955947876,
+    "auc": 0.9997266666666667,
+    "bce": 0.016981594264507294,
+    "positive_mean": 0.9813606142997742,
+    "negative_mean": 0.003989728167653084,
+    "by_kind": {
+      "wrong_rationale": {
+        "count": 1500,
+        "accuracy": 0.9993333220481873
+      },
+      "positive": {
+        "count": 1500,
+        "accuracy": 0.9860000014305115
+      },
+      "wrong_candidate": {
+        "count": 1500,
+        "accuracy": 0.9986666440963745
+      }
+    }
+  },
+  "validation": {
+    "count": 192,
+    "accuracy": 0.9947916865348816,
+    "auc": 1.0,
+    "bce": 0.010453754104673862,
+    "positive_mean": 0.9942224025726318,
+    "negative_mean": 0.0069572837091982365,
+    "by_kind": {
+      "wrong_rationale": {
+        "count": 64,
+        "accuracy": 0.984375
+      },
+      "positive": {
+        "count": 64,
+        "accuracy": 1.0
+      },
+      "wrong_candidate": {
+        "count": 64,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "curve": [
+    {
+      "epoch": 1,
+      "count": 192,
+      "accuracy": 0.9895833134651184,
+      "auc": 0.9998779296875,
+      "bce": 0.02926148660480976,
+      "positive_mean": 0.9956471920013428,
+      "negative_mean": 0.025751035660505295,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 0.984375
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.014232486486434937,
+      "positive_mean": 0.9973494410514832,
+      "negative_mean": 0.009706479497253895,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.010453754104673862,
+      "positive_mean": 0.9942224025726318,
+      "negative_mean": 0.0069572837091982365,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "count": 192,
+      "accuracy": 0.9895833134651184,
+      "auc": 1.0,
+      "bce": 0.04644192382693291,
+      "positive_mean": 0.9998184442520142,
+      "negative_mean": 0.027706829831004143,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 0.984375
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.019859684631228447,
+      "positive_mean": 0.9994409084320068,
+      "negative_mean": 0.009341691620647907,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.01985994540154934,
+      "positive_mean": 0.9995332360267639,
+      "negative_mean": 0.009191608056426048,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.020019423216581345,
+      "positive_mean": 0.9995962381362915,
+      "negative_mean": 0.0092209717258811,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 0.9996337890625,
+      "bce": 0.03084174357354641,
+      "positive_mean": 0.9993865489959717,
+      "negative_mean": 0.008528662845492363,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.018562734127044678,
+      "positive_mean": 0.9996185302734375,
+      "negative_mean": 0.007909750565886497,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "count": 192,
+      "accuracy": 0.9895833134651184,
+      "auc": 0.9998779296875,
+      "bce": 0.028561122715473175,
+      "positive_mean": 0.9994159936904907,
+      "negative_mean": 0.014978297054767609,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 0.984375
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "count": 192,
+      "accuracy": 0.9947916865348816,
+      "auc": 1.0,
+      "bce": 0.015649044886231422,
+      "positive_mean": 0.9987107515335083,
+      "negative_mean": 0.007808545604348183,
+      "by_kind": {
+        "wrong_rationale": {
+          "count": 64,
+          "accuracy": 0.984375
+        },
+        "positive": {
+          "count": 64,
+          "accuracy": 1.0
+        },
+        "wrong_candidate": {
+          "count": 64,
+          "accuracy": 1.0
+        }
+      }
+    }
+  ],
+  "checkpoint": "checkpoints/rationale_prm_v1_4b.pt",
+  "training_samples": 4500,
+  "validation_samples": 192,
+  "note": "Rationale-level PRM; positive = gold candidate + official solution; negatives = hard wrong candidate or wrong rationale. No external tools."
+}

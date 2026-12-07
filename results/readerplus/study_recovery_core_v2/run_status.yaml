@@ -1,0 +1,8 @@
+status: "complete"
+started_date: "2026-11-03"
+completed_date: "2026-11-03"
+smoke_runs: 100
+core_runs: 650
+diagnostic_runs: 65
+technical_retries: 0
+final_verification: "checks/final_verification.json"

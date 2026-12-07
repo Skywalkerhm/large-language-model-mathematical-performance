@@ -1,0 +1,2319 @@
+{
+  "summary": {
+    "total": 218,
+    "by_category": {
+      "genuine_difference": 114,
+      "extraction_failure": 9,
+      "truncation": 95
+    },
+    "by_class_and_category": {
+      "native_correct_reader_wrong::genuine_difference": 111,
+      "native_correct_reader_wrong::extraction_failure": 9,
+      "reader_correct_native_wrong::truncation": 95,
+      "reader_correct_native_wrong::genuine_difference": 3
+    },
+    "note": "Automated first pass. Truncation uses B-reason truncated flag / slow-path proxy; extraction_failure = no parseable final answer; genuine_difference = parseable but wrong. Human verdict still required."
+  },
+  "records": [
+    {
+      "id": "paired_math_v2/algebra/90.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/328.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/682.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/81.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/473.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/399.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/332.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/170.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/397.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/239.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/93.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/63.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/690.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/865.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/171.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/479.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/68.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/154.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/6.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/725.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/599.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/153.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/225.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/439.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/967.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/778.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/623.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/857.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/866.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/1142.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/335.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/947.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/499.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/353.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/431.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/220.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/338.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/932.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/765.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/342.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/1051.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/413.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/232.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/54.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/57.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/78.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/359.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/266.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/298.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/212.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/289.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/330.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/405.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/29.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/184.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/163.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/311.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/246.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/390.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/270.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/35.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/228.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/606.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/86.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/271.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/800.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/565.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/370.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/608.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/580.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/671.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/819.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/862.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/418.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/436.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/95.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/487.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/9.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/489.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/445.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/420.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/26.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/8.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/523.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/539.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/201.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/324.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/367.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/319.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/81.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/766.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "extraction_failure",
+      "detail": {
+        "truncated": false,
+        "parseable": false,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/695.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/758.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/177.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/814.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/841.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/655.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/235.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/95.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/528.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/826.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/470.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/276.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/570.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/257.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/516.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/450.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/102.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/657.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/193.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/781.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/624.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/764.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/466.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/361.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "slow"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/529.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/368.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/387.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/205.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/303.json",
+      "class": "native_correct_reader_wrong",
+      "wrong_system": "readerplus",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true,
+        "route": "fast"
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/863.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/95.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/125.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/169.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/308.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/366.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/32.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/372.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/13.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/6.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/320.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/845.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/419.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/350.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/540.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/206.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/131.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/27.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/822.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/288.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/474.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/220.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/582.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/620.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/20.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/190.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/algebra/756.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/258.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/90.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/273.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/65.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/15.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/37.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/327.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/120.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/426.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/counting_and_probability/397.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/450.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/19.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/65.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/201.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/440.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/56.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/85.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/231.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/204.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/190.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/34.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/410.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/357.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/100.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/291.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/474.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/geometry/94.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/566.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/673.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/347.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/780.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/415.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/827.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/241.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/130.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/134.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/537.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/656.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/816.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/577.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/703.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/225.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/609.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/307.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/378.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/50.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/364.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/502.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/intermediate_algebra/374.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/181.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "genuine_difference",
+      "detail": {
+        "truncated": false,
+        "parseable": true
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/339.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/370.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/461.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/413.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/391.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/number_theory/18.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/207.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/540.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/579.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/prealgebra/417.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/64.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/404.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/399.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/29.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/462.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/171.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/57.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/499.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/406.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/469.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    },
+    {
+      "id": "paired_math_v2/precalculus/251.json",
+      "class": "reader_correct_native_wrong",
+      "wrong_system": "native",
+      "category": "truncation",
+      "detail": {
+        "truncated": true,
+        "parseable": false
+      }
+    }
+  ]
+}

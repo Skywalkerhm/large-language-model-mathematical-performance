@@ -1,0 +1,115 @@
+{
+  "name": "ReaderPlus Independent-1024 candidate",
+  "count": 1000,
+  "candidate": {
+    "correct": 790,
+    "accuracy": 0.79,
+    "fast_correct": 415,
+    "fast_count": 548,
+    "slow_correct": 375,
+    "slow_count": 452,
+    "slow_accuracy": 0.8296460176991151,
+    "parse_failures": 111,
+    "fallback_called": 111,
+    "fallback_applied": 78,
+    "changed_records": 126,
+    "changed_correct": 106,
+    "changed_wrong": 20,
+    "native_generated_tokens": 269947,
+    "native_input_tokens": 277951,
+    "seconds": 11438.414,
+    "preloaded_pilot_records": 50
+  },
+  "baseline": {
+    "correct": 693,
+    "accuracy": 0.693,
+    "fast_correct": 415,
+    "fast_count": 548,
+    "slow_correct": 278,
+    "slow_count": 452,
+    "slow_accuracy": 0.6150442477876106
+  },
+  "comparisons": {
+    "candidate_vs_baseline": {
+      "only_a": 106,
+      "only_b": 9,
+      "both": 684,
+      "neither": 201,
+      "mcnemar_exact_p": 3.6931569697983546e-22
+    },
+    "candidate_vs_deepseek_single": {
+      "only_a": 217,
+      "only_b": 104,
+      "both": 573,
+      "neither": 106,
+      "mcnemar_exact_p": 2.6855576700429637e-10
+    },
+    "candidate_vs_native": {
+      "only_a": 445,
+      "only_b": 44,
+      "both": 345,
+      "neither": 166,
+      "mcnemar_exact_p": 1.5173296247594253e-84
+    }
+  },
+  "deepseek_single": {
+    "correct": 677,
+    "accuracy": 0.677
+  },
+  "native": {
+    "correct": 389,
+    "accuracy": 0.389
+  },
+  "subject": {
+    "algebra": {
+      "count": 256,
+      "baseline": 196,
+      "candidate": 222,
+      "deepseek_single": 175,
+      "native": 84
+    },
+    "counting_and_probability": {
+      "count": 75,
+      "baseline": 46,
+      "candidate": 52,
+      "deepseek_single": 56,
+      "native": 32
+    },
+    "geometry": {
+      "count": 96,
+      "baseline": 72,
+      "candidate": 77,
+      "deepseek_single": 69,
+      "native": 44
+    },
+    "intermediate_algebra": {
+      "count": 169,
+      "baseline": 95,
+      "candidate": 114,
+      "deepseek_single": 93,
+      "native": 62
+    },
+    "number_theory": {
+      "count": 133,
+      "baseline": 82,
+      "candidate": 104,
+      "deepseek_single": 79,
+      "native": 40
+    },
+    "prealgebra": {
+      "count": 198,
+      "baseline": 157,
+      "candidate": 168,
+      "deepseek_single": 158,
+      "native": 91
+    },
+    "precalculus": {
+      "count": 73,
+      "baseline": 45,
+      "candidate": 53,
+      "deepseek_single": 47,
+      "native": 36
+    }
+  },
+  "caveat": "The 100-question pilot records were reused; prompt and 1024-token budget were selected after seeing that pilot. This is a test-informed candidate, not an independent held-out confirmation."
+}

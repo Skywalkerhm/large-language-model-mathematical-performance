@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-27",
+  "seed": "20261028-paired-math-v2",
+  "source": "semstate_math_lab/data/raw/hendrycks_math_test",
+  "eligible_count": 2096,
+  "eligible_by_subject": {
+    "algebra": 491,
+    "counting_and_probability": 259,
+    "geometry": 206,
+    "intermediate_algebra": 330,
+    "number_theory": 251,
+    "prealgebra": 403,
+    "precalculus": 156
+  },
+  "rejected": {
+    "used_or_train_exact": 1731,
+    "not_numeric": 809,
+    "near_duplicate_train_ge_080": 263,
+    "near_duplicate_used_test_ge_080": 52,
+    "insufficient_distractors": 49
+  },
+  "development": {
+    "path": "data/paired_math_v2/DEV200.jsonl",
+    "count": 200,
+    "sha256": "4cec22fcf6b3ab7972bd9eb3fe068083c9ada0dcfd528bb1b599a5458bdafe1c",
+    "subject_counts": {
+      "algebra": 47,
+      "counting_and_probability": 25,
+      "geometry": 20,
+      "intermediate_algebra": 31,
+      "number_theory": 24,
+      "prealgebra": 38,
+      "precalculus": 15
+    }
+  },
+  "fresh_holdout": {
+    "path": "data/paired_math_v2/HOLDOUT800_SEALED.jsonl",
+    "count": 800,
+    "sha256": "17f5777aa6645d1f6d965e9272048ff29f7fa430093b3cae65c73cb0ccbc5747",
+    "subject_counts": {
+      "algebra": 187,
+      "counting_and_probability": 99,
+      "geometry": 78,
+      "intermediate_algebra": 126,
+      "number_theory": 96,
+      "prealgebra": 154,
+      "precalculus": 60
+    }
+  },
+  "protocol": {
+    "A": "question only; Native open answer",
+    "B": "question + candidates; Native chooses",
+    "C": "question + same candidates and same order; Reader chooses",
+    "same_candidates_and_order_for_B_C": true
+  },
+  "leakage_control": "Exclude exact train overlap and all previously used MATH test/MATH-500 questions; exclude template Jaccard >= 0.80 against train and development/holdout cross-split near duplicates.",
+  "holdout_gold": "gold_index and boxed_answer are in the sealed holdout file and must not be read until the protocol is frozen."
+}

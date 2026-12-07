@@ -1,0 +1,5 @@
+condition_id,n,submissions,submission_rate_pct,parsed,parse_rate_pct,correct,accuracy_pct,valid_wrong,no_valid_answer,length_stops,length_rate_pct,mean_output_tokens,mean_seconds,stop_reasons
+DRAFT_OPT_32,198,198,100.0,198,100.0,118,59.6,80,0,0,0.0,10.45,0.778,"{""eos"": 198}"
+DRAFT_NOOPT_32,198,198,100.0,196,98.99,67,33.84,129,2,1,0.51,9.86,0.75,"{""eos"": 197, ""length"": 1}"
+EMPTY_OPT_32,198,198,100.0,198,100.0,92,46.46,106,0,0,0.0,10.6,0.625,"{""eos"": 198}"
+EMPTY_NOOPT_32,198,198,100.0,197,99.49,18,9.09,179,1,1,0.51,9.44,0.577,"{""eos"": 197, ""length"": 1}"

@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "checks": {
+    "preflight_pass": true,
+    "smoke_pass": true,
+    "smoke_40": true,
+    "strict_triggers_201": true,
+    "primary_792": true,
+    "primary_keys_unique": true,
+    "primary_198_questions": true,
+    "primary_four_conditions_each": true,
+    "sensitivity_12": true,
+    "sensitivity_keys_unique": true,
+    "sensitivity_3_questions": true,
+    "sensitivity_four_conditions_each": true,
+    "development_overlap_zero": true,
+    "all_core_first_attempt": true,
+    "no_technical_retries": true,
+    "single_model_hash": true,
+    "single_tokenizer_hash": true,
+    "primary_n_198": true,
+    "sensitivity_n_201": true,
+    "gold_parse_201": true,
+    "has_preregistration": true
+  },
+  "counts": {
+    "strict_triggers": 201,
+    "smoke": 40,
+    "primary": 792,
+    "sensitivity": 12,
+    "primary_questions": 198,
+    "sensitivity_questions": 3,
+    "primary_submissions": 792,
+    "primary_length_stops": 2
+  },
+  "model_revision_hash": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+  "tokenizer_revision_hash": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "sha256": {
+    "PREREGISTRATION_CN.md": "00b8a7c77030aceebb1f36f650f92c65531a0de606cf54b46d64c63b7b957074",
+    "checks\\preflight.json": "71848ce39fa2df806149b09a1b5a94a71bded1b2f13ec8980a5edefec1f31f90",
+    "checks\\smoke_check.json": "010cae7986104da56553c22633a9265267d5f754c2e1fe7b898157d5aca9aaa9",
+    "development\\primary_runs.jsonl": "8912444d5a0d444b5bbe70484b3c9e3aea3882c0890ecdbda764b2cf9e9251f9",
+    "development\\sensitivity_runs.jsonl": "0e8ed2ee4710044a5ba17eda8c15986b14531461a7264f3f6f735fa29d5f6f9f",
+    "development\\tables\\results.json": "8b9393f86b00083fb0d034c51489fa439f6bea04876e944d0d8294f68fb666aa",
+    "development\\tables\\results.md": "95664a2818328c5d2164fe5e66f4de9848cc378d30e5dec33ffe30946d321626"
+  }
+}

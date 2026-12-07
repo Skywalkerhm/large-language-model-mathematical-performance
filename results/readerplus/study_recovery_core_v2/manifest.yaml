@@ -1,0 +1,17 @@
+study_version: "study_recovery_core_v2"
+prompt_version: "v2-terse-final-answer"
+source_study: "study_recovery_core_v1"
+source_policy: "copy questions, candidates, initial drafts, triggers and controls only"
+model_path_or_id: "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b"
+model_revision_hash: "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d"
+tokenizer_revision_hash: "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+chat_template_hash: "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+reasoning_mode: "enable_thinking=false"
+context_limit: 262144
+decoding: {"do_sample": false, "num_beams": 1, "repetition_penalty": 1.0}
+seeds: {"candidates": 2026103101, "run_order": 2026103102, "control_text": 2026103103, "bootstrap": 2026103104, "smoke": 2026103105}
+conditions: ["DRAFT_OPT_32", "DRAFT_NOOPT_32", "EMPTY_OPT_32", "EMPTY_NOOPT_32", "TEXT_OPT_32", "TEXT_NOOPT_32", "DRAFT_OPT_512", "DRAFT_NOOPT_512", "EMPTY_OPT_512", "EMPTY_NOOPT_512", "DIAG_OPTIONS_ONLY_32"]
+prompt_sha256: {"system": "c0fb4ddec76fafc9b156e43f8a4647a65b3caa0f9011f343d33459e7bc666146", "initial": "d04af7feacb1f42307d8d16a3a3aeedb763accbd533cb107ac3bc013c107687e", "completion": "fbdfcda01a8bb57865b9f790c79fe1ca1a1dbabc636f549d0adae1fc64174271"}
+data_sha256: {"development\\questions.jsonl": "f984e7c557db6d4631ec744df80a3c01ad41256f75bc8bea2438bd6c5b237a73", "development\\candidates.jsonl": "86ea9ed945a41dede09d7853bd69d2dd12390e5d2945a2bd3ba5e67cf6287503", "development\\initial_runs.jsonl": "510649bad974caa6dd855771614dc03e721be38e7aef1fe5dabe5d83b0def78d", "development\\trigger_manifest.jsonl": "eef01ab8756c698f1c30159f6d48ebfcde24a642fca64027a63a4cec287d5c9d", "development\\control_texts.jsonl": "10b749ebbac6089c378d83fa3fe1a238d315e209276c379f53ac8d6535790583", "development\\run_schedule.csv": "50c383c46610363c6e8a26c61f2d59fe556c65a31749a351fd73efa558dc50bf"}
+freeze_timestamp: "2026-11-03"
+status: "built_not_run"

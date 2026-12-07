@@ -1,0 +1,13 @@
+question_id,condition_id,material_type,options,max_new_tokens,run_order,question_order
+paired_math_v2/number_theory/451.json,DRAFT_OPT_32,draft,1,32,0,0
+paired_math_v2/number_theory/451.json,EMPTY_OPT_32,empty,1,32,1,0
+paired_math_v2/number_theory/451.json,DRAFT_NOOPT_32,draft,0,32,2,0
+paired_math_v2/number_theory/451.json,EMPTY_NOOPT_32,empty,0,32,3,0
+paired_math_v2/number_theory/247.json,EMPTY_NOOPT_32,empty,0,32,0,1
+paired_math_v2/number_theory/247.json,DRAFT_OPT_32,draft,1,32,1,1
+paired_math_v2/number_theory/247.json,DRAFT_NOOPT_32,draft,0,32,2,1
+paired_math_v2/number_theory/247.json,EMPTY_OPT_32,empty,1,32,3,1
+paired_math_v2/prealgebra/528.json,EMPTY_NOOPT_32,empty,0,32,0,2
+paired_math_v2/prealgebra/528.json,EMPTY_OPT_32,empty,1,32,1,2
+paired_math_v2/prealgebra/528.json,DRAFT_OPT_32,draft,1,32,2,2
+paired_math_v2/prealgebra/528.json,DRAFT_NOOPT_32,draft,0,32,3,2

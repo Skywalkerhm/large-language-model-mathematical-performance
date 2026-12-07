@@ -1,0 +1,170 @@
+{
+  "results": [
+    {
+      "k": 0,
+      "val_accuracy": 48.01,
+      "best_epoch": 6,
+      "train_accuracy": 58.26,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 47.35,
+      "val_accuracy_sd": 0.62,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    },
+    {
+      "k": 1,
+      "val_accuracy": 47.51,
+      "best_epoch": 20,
+      "train_accuracy": 68.28,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 47.1,
+      "val_accuracy_sd": 0.42,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    },
+    {
+      "k": 2,
+      "val_accuracy": 47.26,
+      "best_epoch": 22,
+      "train_accuracy": 65.44,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 46.85,
+      "val_accuracy_sd": 0.31,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    },
+    {
+      "k": 3,
+      "val_accuracy": 47.76,
+      "best_epoch": 17,
+      "train_accuracy": 64.19,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 47.26,
+      "val_accuracy_sd": 0.4,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    },
+    {
+      "k": 4,
+      "val_accuracy": 49.0,
+      "best_epoch": 7,
+      "train_accuracy": 58.18,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 48.42,
+      "val_accuracy_sd": 0.65,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    },
+    {
+      "k": 6,
+      "val_accuracy": 48.76,
+      "best_epoch": 14,
+      "train_accuracy": 57.85,
+      "seeds": [
+        17,
+        31,
+        47
+      ],
+      "val_accuracy_mean": 48.43,
+      "val_accuracy_sd": 0.24,
+      "config": {
+        "hidden": 256,
+        "slots": 8,
+        "layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "epochs": 200,
+        "patience": 25,
+        "rounds": "0,1,2,3,4,6",
+        "seeds": "17,31,47",
+        "n_options": 4
+      }
+    }
+  ],
+  "split": {
+    "train_questions": 599,
+    "val_questions": 201
+  }
+}

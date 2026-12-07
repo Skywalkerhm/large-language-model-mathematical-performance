@@ -1,0 +1,116 @@
+{
+  "status": "pass",
+  "total_runs": 40,
+  "expected_runs": 40,
+  "stop_reason_counts": {
+    "eos": 40
+  },
+  "conditions": [
+    {
+      "condition_id": "DRAFT_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 10,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 11.5,
+      "mean_seconds": 0.8703,
+      "passed": true,
+      "raw_samples": [
+        {
+          "question_id": "paired_math_v2/geometry/60.json",
+          "raw_generated_text": "Final answer: 2 \\sqrt{3}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/geometry/410.json",
+          "raw_generated_text": "Final answer: 72",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "DRAFT_NOOPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 6,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 10.0,
+      "mean_seconds": 0.7622,
+      "passed": true,
+      "raw_samples": [
+        {
+          "question_id": "paired_math_v2/geometry/60.json",
+          "raw_generated_text": "Final answer: 2",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/geometry/410.json",
+          "raw_generated_text": "Final answer: 72",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_OPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 6,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 11.5,
+      "mean_seconds": 0.6706,
+      "passed": true,
+      "raw_samples": [
+        {
+          "question_id": "paired_math_v2/geometry/60.json",
+          "raw_generated_text": "Final answer: 2\\sqrt{3}",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/geometry/410.json",
+          "raw_generated_text": "Final answer: 72",
+          "stop_reason": "eos"
+        }
+      ]
+    },
+    {
+      "condition_id": "EMPTY_NOOPT_32",
+      "n": 10,
+      "submissions": 10,
+      "submission_rate": 1.0,
+      "parsed": 10,
+      "correct": 0,
+      "length_stops": 0,
+      "length_rate": 0.0,
+      "mean_output_tokens": 9.8,
+      "mean_seconds": 0.5918,
+      "passed": true,
+      "raw_samples": [
+        {
+          "question_id": "paired_math_v2/geometry/60.json",
+          "raw_generated_text": "Final answer: 2",
+          "stop_reason": "eos"
+        },
+        {
+          "question_id": "paired_math_v2/geometry/410.json",
+          "raw_generated_text": "Final answer: 36",
+          "stop_reason": "eos"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "n_per_condition": 10,
+    "submission_rate_min": 0.9,
+    "length_rate_max_exclusive": 0.2
+  }
+}

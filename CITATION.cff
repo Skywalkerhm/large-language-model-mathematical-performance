@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Task presentation and execution paths shape LLM mathematical performance"
+message: "If you use this code or data, please cite the paper and this repository."
+type: software
+authors:
+  - family-names: Liu
+    given-names: Mingyan
+    email: msfocus@gmail.com
+  - family-names: Huang
+    given-names: Min
+    email: minhuang1@link.cuhk.edu.cn
+version: "1.0.0"
+date-released: "2026-12-07"
+license: Apache-2.0
+repository-code: "https://github.com/<your-org>/<your-repo>"
+abstract: "Reproducibility package for the paper on task presentation, execution paths, draft retention, and a latent-reasoning judgment base."
+keywords:
+  - large language models
+  - mathematical reasoning
+  - task presentation
+  - execution paths
+  - intermediate text
+  - judgment base

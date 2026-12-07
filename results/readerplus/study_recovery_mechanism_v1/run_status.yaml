@@ -1,0 +1,11 @@
+status: "complete"
+completed_date: "2026-11-03"
+questions: 60
+mechanism_runs: 180
+technical_retries: 0
+main_p_minus_m_pp: 5.0
+main_p: 0.375
+main_supported: false
+mechanism_status: "undetermined_material_baseline_failed"
+audit_v2_result: "mechanism_audit_v2/RESULTS_CN.md"
+final_results: "development/tables/results.json"

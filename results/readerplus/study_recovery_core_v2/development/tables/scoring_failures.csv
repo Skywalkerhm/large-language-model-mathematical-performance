@@ -1,0 +1,2 @@
+question_id,condition_id,raw_generated_text,submission_valid,stop_reason
+paired_math_v2/intermediate_algebra/518.json,TEXT_NOOPT_32,"Final answer: 2, 3, 4, 5, 6, 7, 8, 9, 10,",True,length

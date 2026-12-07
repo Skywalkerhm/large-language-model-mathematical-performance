@@ -1,0 +1,151 @@
+{
+  "requested_variants": 60,
+  "complete_pairs": 37,
+  "failed_pairs": 23,
+  "failures": [
+    {
+      "question_id": "paired_math_v2/algebra/234.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/184.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/counting_and_probability/98.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/geometry/201.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/geometry/231.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/geometry/56.json",
+      "missing": [
+        "paraphrase",
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/geometry/65.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/168.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/294.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/353.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/374.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/378.json",
+      "missing": [
+        "paraphrase",
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/384.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/458.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/807.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/intermediate_algebra/836.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/139.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/number_theory/18.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/193.json",
+      "missing": [
+        "mutation"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/prealgebra/677.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/127.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/426.json",
+      "missing": [
+        "paraphrase"
+      ]
+    },
+    {
+      "question_id": "paired_math_v2/precalculus/467.json",
+      "missing": [
+        "paraphrase"
+      ]
+    }
+  ],
+  "api_calls": 240,
+  "total_prompt_tokens": 133535,
+  "total_completion_tokens": 65909,
+  "total_api_seconds": 355.247
+}

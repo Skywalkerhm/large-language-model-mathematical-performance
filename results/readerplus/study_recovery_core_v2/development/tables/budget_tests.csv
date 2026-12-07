@@ -1,0 +1,4 @@
+comparison,test,n,mean_pp,ci95_pp,p,difference_distribution,holm_p
+G32-G512,paired_t_on_question_differences,65,0.0,"[0.0, 0.0]",1.0,"{""0"": 65}",1.0
+Delta32-Delta512,paired_t_on_question_differences,65,0.0,"[0.0, 0.0]",1.0,"{""0"": 65}",1.0
+I32-I512,paired_t_on_question_differences,65,0.0,"[0.0, 0.0]",1.0,"{""0"": 65}",1.0

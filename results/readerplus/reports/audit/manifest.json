@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-10-30 14:10:36",
+  "root": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus",
+  "data": {
+    "DEV200.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\DEV200.jsonl",
+      "exists": true,
+      "bytes": 147225,
+      "sha256": "4cec22fcf6b3ab7972bd9eb3fe068083c9ada0dcfd528bb1b599a5458bdafe1c",
+      "mtime": "2026-10-28 08:39:47",
+      "records": 200
+    },
+    "HOLDOUT800_SEALED.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\HOLDOUT800_SEALED.jsonl",
+      "exists": true,
+      "bytes": 571359,
+      "sha256": "17f5777aa6645d1f6d965e9272048ff29f7fa430093b3cae65c73cb0ccbc5747",
+      "mtime": "2026-10-28 08:39:47",
+      "records": 800
+    },
+    "PILOT20.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\PILOT20.jsonl",
+      "exists": true,
+      "bytes": 13764,
+      "sha256": "676082414ff646d40d62a81550d088661af8a3c3879198de2a6978136fa96c8f",
+      "mtime": "2026-10-28 08:40:00",
+      "records": 20
+    },
+    "SPLIT_MANIFEST.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\SPLIT_MANIFEST.json",
+      "exists": true,
+      "bytes": 1989,
+      "sha256": "fa05c764582ab4e84a2839ac4768c12b73a9c499c49f013da89f891f9402f0d3",
+      "mtime": "2026-10-28 08:39:47"
+    },
+    "PAIRED_ABC_PROTOCOL_V2.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\PAIRED_ABC_PROTOCOL_V2.json",
+      "exists": true,
+      "bytes": 1601,
+      "sha256": "d3696261ee839635662f8cb68a0186d201b835d07cb8acfd3b8dba1657a20047",
+      "mtime": "2026-10-28 08:40:05"
+    },
+    "DEV200_nearmiss.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\rq3_leakage\\DEV200_nearmiss.jsonl",
+      "exists": true,
+      "bytes": 149447,
+      "sha256": "284c095c00fa869a9cb8793424a021a1206fde9f3e8222702cfeccee6ca8bdc2",
+      "mtime": "2026-10-28 11:02:40",
+      "records": 200
+    },
+    "DEV200_leakage.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\rq3_leakage\\DEV200_leakage.jsonl",
+      "exists": true,
+      "bytes": 260605,
+      "sha256": "ade18a34091e238c1efca3d9bde2f4450a48fe3c28be3ff65d0ae5b38961a7d1",
+      "mtime": "2026-10-28 11:02:40",
+      "records": 200
+    },
+    "HOLDOUT800_nearmiss.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\rq3_leakage\\HOLDOUT800_nearmiss.jsonl",
+      "exists": true,
+      "bytes": 588399,
+      "sha256": "78a2a3d8b19038d05876187074eb3729985407f5de4818083ad58d6fe21172b7",
+      "mtime": "2026-10-28 17:10:51",
+      "records": 800
+    },
+    "HOLDOUT800_leakage.jsonl": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\data\\paired_math_v2\\rq3_leakage\\HOLDOUT800_leakage.jsonl",
+      "exists": true,
+      "bytes": 992073,
+      "sha256": "5a4e688da02449d15ee3474c6b5815d0a221e937259d98582cead9ab2c1f14b5",
+      "mtime": "2026-10-28 17:10:51",
+      "records": 800
+    }
+  },
+  "model": {
+    "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b",
+    "model_type": "qwen3_5",
+    "architectures": [
+      "Qwen3_5ForConditionalGeneration"
+    ],
+    "hidden_size": 2560,
+    "num_hidden_layers": 32,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 4,
+    "vocab_size": 248320,
+    "index": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\multi_question_decision_v1_20261014\\runtime\\models\\4b\\model.safetensors.index.json",
+      "exists": true,
+      "bytes": 76196,
+      "sha256": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+      "mtime": "2026-10-17 16:04:57"
+    }
+  },
+  "reader_checkpoint": {
+    "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\semstate_math_lab\\checkpoints\\set_math_reader_v3_4b.pt",
+    "exists": true,
+    "bytes": 5270811,
+    "sha256": "dd9ce01d60824c06a90c55184f8c44422b8c8151dd4a009e06d78f91de066caf",
+    "mtime": "2026-10-19 17:06:35"
+  },
+  "code": {
+    "run_rq3_leakage_50.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\scripts\\run_rq3_leakage_50.py",
+      "exists": true,
+      "bytes": 10961,
+      "sha256": "31e43f51b3f270629b389fe56b58e70f9b30d6388bfe1b80e298d28d0707c520",
+      "mtime": "2026-10-28 09:35:57"
+    },
+    "run_paired_abc_single.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\scripts\\run_paired_abc_single.py",
+      "exists": true,
+      "bytes": 15306,
+      "sha256": "8e004596bed803fcef60fa562aaa9cc5f6a56dcdcf04c2cbe09fb39661742899",
+      "mtime": "2026-10-28 07:52:31"
+    },
+    "run_paired_readerplus_1024.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\scripts\\run_paired_readerplus_1024.py",
+      "exists": true,
+      "bytes": 9394,
+      "sha256": "95a37be8cd2ec90df2929f5a7ccf70c5dcd2ba7acc2e2ed1958d4e4503f1557d",
+      "mtime": "2026-10-28 09:00:17"
+    },
+    "build_final_1000_report.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\scripts\\build_final_1000_report.py",
+      "exists": true,
+      "bytes": 5080,
+      "sha256": "9f64f39d9ce61c2f84df28eb5b6da247771f057bd53d235b3289c19340c470bc",
+      "mtime": "2026-10-29 21:31:05"
+    },
+    "open_math.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\src\\readerplus\\open_math.py",
+      "exists": true,
+      "bytes": 7490,
+      "sha256": "88754a1db4e62e927ed049ae845993de07b8adfb974e8cbcf68f2dc780e192b2",
+      "mtime": "2026-10-29 08:06:51"
+    },
+    "reader.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\src\\readerplus\\reader.py",
+      "exists": true,
+      "bytes": 5479,
+      "sha256": "e8a428cc187c89f8ead3a0583456f5caa9f33976ed1a13b76fa9e90e8293768b",
+      "mtime": "2026-10-28 07:52:10"
+    },
+    "generator.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\src\\readerplus\\generator.py",
+      "exists": true,
+      "bytes": 13749,
+      "sha256": "0ecbe076cf33ccc69dec82230025835beca8e0ec780f85e953720b719c02015c",
+      "mtime": "2026-10-21 11:39:56"
+    },
+    "config.py": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\src\\readerplus\\config.py",
+      "exists": true,
+      "bytes": 780,
+      "sha256": "6e37c201c8776bf7c710e741d8fb1408ec7f253860bb1f0fe5bf4e47528f8b80",
+      "mtime": "2026-10-20 16:33:50"
+    }
+  },
+  "results": {
+    "READERPLUS_RQ3_LEAKAGE_200.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_RQ3_LEAKAGE_200.json",
+      "exists": true,
+      "bytes": 1844005,
+      "sha256": "d23810b9aa7901e610c57b30ff14d3e521c6e510ee48e6de94366f391a3d676e",
+      "mtime": "2026-10-28 15:09:31"
+    },
+    "READERPLUS_HOLDOUT800_RQ3.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_HOLDOUT800_RQ3.json",
+      "exists": true,
+      "bytes": 7254741,
+      "sha256": "7abcad577d5a61237b8ec54258470fc80095d62019c17138d5479947785cdc9c",
+      "mtime": "2026-10-29 21:58:08"
+    },
+    "READERPLUS_200_READERPLUS1024_BASE.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_200_READERPLUS1024_BASE.json",
+      "exists": true,
+      "bytes": 366314,
+      "sha256": "5886a879d951a99e930ae3a4473a3db3b2b6aabe01f6ba0aa0cfb5234daa0fe2",
+      "mtime": "2026-10-28 15:54:54"
+    },
+    "READERPLUS_200_READERPLUS1024_NEAR.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_200_READERPLUS1024_NEAR.json",
+      "exists": true,
+      "bytes": 424767,
+      "sha256": "aa38f6e8e4dfbc4072709252e3ee2f7ab94c8e1d3101fd18f531f5048239c434",
+      "mtime": "2026-10-28 16:53:00"
+    },
+    "READERPLUS_HOLDOUT800_READERPLUS1024_BASE.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_HOLDOUT800_READERPLUS1024_BASE.json",
+      "exists": true,
+      "bytes": 1534679,
+      "sha256": "01d2bf10030076c4deeb68fccf1adc4fdde05b56aa46ec32a93ae47fb701ed00",
+      "mtime": "2026-10-29 01:10:12"
+    },
+    "READERPLUS_HOLDOUT800_READERPLUS1024_NEAR.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\READERPLUS_HOLDOUT800_READERPLUS1024_NEAR.json",
+      "exists": true,
+      "bytes": 1737836,
+      "sha256": "8f8aa520a1660b67dd8e1112646b846525c3074a4f1c114788f549ca33556e21",
+      "mtime": "2026-10-29 05:08:21"
+    },
+    "FINAL_1000_MODEL_COMPARISON.json": {
+      "path": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\FINAL_1000_MODEL_COMPARISON.json",
+      "exists": true,
+      "bytes": 2749,
+      "sha256": "1340c1cf314dc78686370afd51c268cb8e0cef73eb1faaf4350b5c22b05ea567",
+      "mtime": "2026-10-29 22:00:12"
+    }
+  },
+  "protocol": {
+    "A": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "finalization_tokens": 32
+    },
+    "B_direct": {
+      "max_new_tokens": 8,
+      "do_sample": false,
+      "finalization": null
+    },
+    "B_reason": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "finalization_tokens": 8
+    },
+    "C_reader_v3": {
+      "generated_tokens": 0,
+      "orders": "single (main) / four (robustness)"
+    },
+    "C_readerplus_1024": {
+      "fast_threshold": 0.4,
+      "conflict_threshold": 0.7,
+      "analysis_tokens": 96,
+      "solution_tokens": 1024,
+      "sampling": {
+        "do_sample": true,
+        "temperature": 0.7,
+        "top_p": 0.95
+      },
+      "fallback_tokens": 8
+    }
+  },
+  "notes": [
+    "No git repository in readerplus; code identified by SHA256 only.",
+    "DEV200 participated in protocol/threshold selection; it is not an independent test set.",
+    "HOLDOUT800 is the independent test set if the protocol was frozen before access."
+  ]
+}

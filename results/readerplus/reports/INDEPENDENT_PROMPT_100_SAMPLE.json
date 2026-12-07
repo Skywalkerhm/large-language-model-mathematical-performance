@@ -1,0 +1,21 @@
+{
+  "sample_size": 100,
+  "seed": "20261021",
+  "selection": "deterministic hash within each specified subject; not selected by correctness or route",
+  "subjects": {
+    "intermediate_algebra": 25,
+    "counting_and_probability": 25,
+    "number_theory": 25,
+    "precalculus": 25
+  },
+  "baseline_accuracy": 0.58,
+  "baseline_correct": 58,
+  "by_baseline_route": {
+    "fast": 50,
+    "slow": 50
+  },
+  "deepseek_single_accuracy": 0.67,
+  "deepseek_single_correct": 67,
+  "slow_questions_affected": 50,
+  "output": "C:\\Users\\Admin\\OneDrive\\app\\4bapi\\math\\readerplus\\reports\\INDEPENDENT_PROMPT_100_SAMPLE.jsonl"
+}

@@ -1,0 +1,15 @@
+{
+  "n": 60,
+  "a": "TAIL_ORIGINAL",
+  "b": "TAIL_PARAPHRASE",
+  "a_correct": 37,
+  "b_correct": 35,
+  "diff_pp": 3.33,
+  "ci95_pp": [
+    0.0,
+    8.33
+  ],
+  "n10": 2,
+  "n01": 0,
+  "p": 0.5
+}

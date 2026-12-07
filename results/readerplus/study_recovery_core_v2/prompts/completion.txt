@@ -1,0 +1,9 @@
+请根据题目和可用材料确定最终答案。
+题目：
+{question_text}
+材料：
+{material_text}
+候选答案：
+{options_text}
+只输出一行：Final answer: <数学值>
+不要输出解释、推导、步骤或其他文字。

@@ -1,0 +1,10 @@
+{
+  "requested": 60,
+  "complete_pairs": 60,
+  "failed_pairs": 0,
+  "failures": [],
+  "paraphrase_method": "protected_math_lexical_rewrite_v1",
+  "paraphrase_replacement_min": 1,
+  "paraphrase_ratio_min": 1.0,
+  "paraphrase_ratio_max": 1.0134
+}

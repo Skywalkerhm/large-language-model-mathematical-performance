@@ -1,0 +1,23 @@
+version: v2
+prompt_version: v2-terse-final-answer
+core_family:
+  - G32=A-C
+  - Delta32=A-B
+  - I32=(A-B)-(C-D)
+length_family:
+  - A-E
+  - E-C
+  - (E-F)-(C-D)
+  - (A-B)-(E-F)
+budget_family:
+  - G32-G512=(A32-C32)-(A512-C512)
+  - Delta32-Delta512=(A32-B32)-(A512-B512)
+  - I32-I512
+long_budget_family:
+  - G512=A512-C512
+  - Delta512=A512-B512
+  - I512
+binary_test: exact McNemar
+interaction_test: paired t-test on per-question differences
+interval: paired percentile bootstrap, 10000 reps, seed 2026103104
+alpha_correction: Holm within each predeclared family

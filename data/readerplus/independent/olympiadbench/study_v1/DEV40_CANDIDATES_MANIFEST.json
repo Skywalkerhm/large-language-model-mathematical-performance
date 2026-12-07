@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-27",
+  "seed": "20261027-candidates-v1",
+  "input": "data/independent/olympiadbench/study_v1/DEV40.jsonl",
+  "input_sha256": "c0b089df0544eed8328a77f2d36a201def504b87d2af539c7b3a5043421525a7",
+  "output": "data/independent/olympiadbench/study_v1/DEV40_CANDIDATES.jsonl",
+  "output_sha256": "b34614e91809062c32f870d55b039168c77456725cfa5a73237332fd8c5bb269",
+  "count": 39,
+  "conditions": [
+    "standard",
+    "adversarial",
+    "no_answer"
+  ],
+  "ordinary_pool": "semstate_math_lab/data/normalized/math_answer_reader_v1.jsonl",
+  "ordinary_pool_role": "Training-only answer values. Current question gold is used only for injected correct option and equivalence checks.",
+  "near_miss_types": [
+    "plus_one",
+    "minus_one",
+    "sign_flip",
+    "double",
+    "half",
+    "reciprocal",
+    "square"
+  ],
+  "distractor_counts": {
+    "double": 18,
+    "gold": 78,
+    "half": 20,
+    "minus_one": 16,
+    "ordinary": 117,
+    "plus_one": 20,
+    "reciprocal": 19,
+    "sign_flip": 15,
+    "square": 9
+  },
+  "rejected": {
+    "gold_latex_roundtrip_mismatch": 1
+  },
+  "checks": {
+    "all_standard_four_unique": true,
+    "all_adversarial_four_unique": true,
+    "no_answer_has_four_wrong_plus_meta": true
+  }
+}
