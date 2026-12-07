@@ -26,10 +26,6 @@ Independent OlympiadBench numeric subset used for a separate robustness check.
 - `index.jsonl`: per-example `question_id`, `subject`, `shuffle`, `label`, `gold_value`, `n_options`.
 - `meta.json`: model label, prompt hashes, example counts.
 
-## `data/pro_binary_latch`
-
-Tau2 failure-task inputs (`tau2_all_failures.json`, `tau2_fail10.json`) used for the Pro-Binary-Latch task-parsing study. These are task metadata, not raw CFPB text.
-
 ## `results/readerplus`
 
 - `reports/`: aggregate reports and per-question JSON/JSONL (RQ3, paired MATH, independent benchmarks).
@@ -43,7 +39,6 @@ Tau2 failure-task inputs (`tau2_all_failures.json`, `tau2_fail10.json`) used for
 - `reports/train_results.json`: per-round validation accuracy (three seeds).
 - `reports/evaluation.json`: bootstrap CIs and deltas vs direct readout.
 - `reports/rte_eval.json`: GLUE RTE dev accuracy for the new base.
-- `reports/rte_old_base.json`: the previous 4B judgment base on the same RTE questions.
 
 ## Field conventions
 

@@ -12,7 +12,7 @@ This release covers three lines of work that share one frozen Qwen3.5-4B backbon
 
 ```
 paper/     manuscript (DOCX + PDF)
-code/      readerplus experiments, latent-reasoning judgment base, Pro-Binary-Latch framework
+code/      readerplus experiments, latent-reasoning judgment base
 data/      processed question sets and hidden states (JSONL; no private data)
 results/   aggregate tables and per-question outputs
 docs/      reproduction guide, data notes, license notes
@@ -48,7 +48,7 @@ Draft **+9.60 pp**, candidates **+30.30 pp**, interaction **−11.62 pp** — th
 
 **Latent-reasoning judgment base (MATH 4-way, 402 held-out samples)**
 
-Direct readout 48.01%; 4 latent reasoning rounds 49.00% (Δ +1.00 pp, 95% CI [−2.74, 4.73]). On GLUE RTE dev 277: 92.42% vs 88.45% for the previous 4B judgment base.
+Direct readout 48.01%; 4 latent reasoning rounds 49.00% (Δ +1.00 pp, 95% CI [−2.74, 4.73]). On GLUE RTE dev 277 the same base reaches 92.42%.
 
 ## Reproduction
 
