@@ -1,4 +1,15 @@
-# Manuscript-to-data map
+# Manuscript v31 to data map
+
+Run `python paper/v31/S2_File/reproduce_v31.py check_v31 .` in the repository root. The input scoring files and original experiments are unchanged from 07878f830d43f29551d5fa4f3ae0a1dc6f5f5845.
+
+| Result | Scores in S2 paired.csv | Output |
+|---|---|---|
+| Table 1, four contrasts | both, draft, candidates, question | table1.csv |
+| Table 2, exploratory | rows draft minus question, columns both minus candidates | table2.csv |
+| Secondary interaction | column effect minus row effect | interaction.csv |
+| Table 3, six retention contrasts | full, beginning, end, empty | table3.csv |
+
+S1 Sections A and B cover selection and scoring. Section C reports the added 138 problems. Section D and the main order comparison use the E5 records. Sections E and F document exploratory and supplementary analyses. Section G gives the statistical implementation.
 
 Paths below are under `results/readerplus/`. Recompute them with the single command in REPRODUCE.md; regenerated paths retain the same suffix under `reproduced/workspace/readerplus/`.
 

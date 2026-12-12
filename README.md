@@ -1,8 +1,18 @@
-# Task presentation and execution paths shape large language model mathematical performance
+# Candidate answers change the value of reusing unfinished mathematical drafts in a language model
 
-**Min Huang, Mingyan Liu**
+**Min Huang and Mingyan Liu**
 
-Data, original model outputs and analysis code supporting the [preprint](https://arxiv.org/abs/2611.11102) and the [current journal-submission manuscript](paper/Manuscript_PLOS_ONE_v29.md). This release reanalyses existing calls; it adds no model experiments.
+[Manuscript v31](paper/v31/Manuscript_v31.md) · [PDF](paper/v31/Manuscript_v31.pdf) · [Word](paper/v31/Manuscript_v31.docx) · [S1 Appendix](paper/v31/S1_Appendix_v31.md) · [S2 paired data and code](paper/v31/S2_File/) · [Earlier preprint](https://arxiv.org/abs/2611.11102)
+
+In 198 problems with interrupted initial responses, retaining the draft produced 56 gains and 7 losses without candidates, and 39 gains and 13 losses with candidates. Only 26 gains were shared. The cross-tabulation is exploratory. This revision uses the same experimental records.
+
+## Reproduce Tables 1–3 and the interaction
+
+With requirements-analysis.txt installed, run the following from the repository root using a fresh output directory.
+
+    python paper/v31/S2_File/reproduce_v31.py check_v31 .
+
+The script checks the paired data against the archived records. Compare the results with [expected outputs](paper/v31/S2_File/expected/). The [table map](docs/PAPER_TABLE_MAP.md) identifies the sources of the additional comparisons.
 
 ## Reproduce the paper offline
 

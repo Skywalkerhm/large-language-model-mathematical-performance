@@ -1,7 +1,5 @@
 # Paper versions
 
-The current journal-submission manuscript is `Manuscript_PLOS_ONE_v29.docx` (editable text: `.md`), with `S1_Appendix_v27.docx` / `.md`. It is a submission manuscript, not an accepted journal article. Authors: **Min Huang, Mingyan Liu**.
+The [v31 research manuscript](v31/Manuscript_v31.md) and [S1 Appendix](v31/S1_Appendix_v31.md) are available in Word, PDF and Markdown. The [S2 supplement](v31/S2_File/) includes paired data, code and expected outputs. The manuscript is a research draft. The [posted preprint](https://arxiv.org/abs/2611.11102) retains its earlier title.
 
-The publicly posted preprint is [arXiv:2611.11102](https://arxiv.org/abs/2611.11102). Its title uses “LLM”; the journal manuscript spells out “large language model”.
-
-`archive/` preserves the earlier v19 manuscript for history; it is not the version to use for this submission. Original experimental reports are also historical records: the current manuscript controls the interpretation of the results.
+The v29 manuscript and v27 appendix remain available for provenance. Relative to the intermediate v30 draft, v31 corrects the unchanged column total in Table 2 to 146 (28 + 114 + 4). No item scores changed. The earlier v19 manuscript remains under archive/.

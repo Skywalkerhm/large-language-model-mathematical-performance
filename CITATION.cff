@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "Please cite the paper and the version of this reproducibility package used."
 type: software
-title: "Task presentation and execution paths shape large language model mathematical performance: reproducibility package"
+title: "Candidate answers change the value of reusing unfinished mathematical drafts in a language model (reproducibility package)"
 authors:
   - family-names: Huang
     given-names: Min
   - family-names: Liu
     given-names: Mingyan
-version: "1.1.0"
-date-released: "2026-12-07"
+version: "1.2.0"
+date-released: "2026-12-12"
 license: Apache-2.0
 repository-code: "https://github.com/Skywalkerhm/large-language-model-mathematical-performance"
 preferred-citation:
